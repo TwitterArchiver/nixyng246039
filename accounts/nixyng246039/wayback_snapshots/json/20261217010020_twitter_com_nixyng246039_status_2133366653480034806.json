@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2133366653480034806",
+    "created_at": "2026-12-17T01:00:20.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T02:00:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133366653480034806"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1864683364089028608",
+          "start": 3,
+          "username": "qaq_gako7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133366653480034806",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133217422467608613",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @qaq_gako7: 总有人问我化妆怎么进步的，焚决来了就是开个p图会员"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2133366653480034806",
+        "created_at": "2026-12-17T01:00:20.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T02:00:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133366653480034806"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1864683364089028608",
+              "start": 3,
+              "username": "qaq_gako7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133366653480034806",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133217422467608613",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @qaq_gako7: 总有人问我化妆怎么进步的，焚决来了就是开个p图会员"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1864683364089028608",
+        "conversation_id": "2133217422467608613",
+        "created_at": "2026-12-16T15:07:21.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T16:07:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133217422467608613"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2133217422467608613",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 307,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "总有人问我化妆怎么进步的，焚决来了就是开个p图会员"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2133366653480034806",
+        "name": "西南全球减速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 923,
+          "following_count": 896,
+          "like_count": 18465,
+          "listed_count": 0,
+          "media_count": 233,
+          "tweet_count": 6825
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-05T14:48:58.000Z",
+        "description": "07｜INFP｜💊🔪🩸｜低能量人群\n喜欢一切可爱的东西",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qaq_gako7",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qaq_gako7",
+                "start": 0,
+                "url": "https://t.co/0g2XYCkcsZ"
+              }
+            ]
+          }
+        },
+        "id": "1864683364089028608",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2133282872392077817",
+        "name": "七",
+        "pinned_tweet_id": "2133244746059628869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1864683364089028608/1795303292",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2133212800688463872/Ibts549c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 697,
+          "following_count": 386,
+          "like_count": 4351,
+          "listed_count": 0,
+          "media_count": 116,
+          "tweet_count": 1117
+        },
+        "url": "https://t.co/0g2XYCkcsZ",
+        "username": "qaq_gako7",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2109255754729533949",
+    "created_at": "2026-10-12T03:08:47.000Z",
+    "display_text_range": [
+      12,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T04:08:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109481377574076708"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1945464784763457536",
+          "start": 0,
+          "username": "KuriYasuma"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109481377574076708",
+    "in_reply_to_user_id": "1945464784763457536",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109255754729533949",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KuriYasuma 卧槽这个女孩萌死了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2109255703680651264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUWU4x5aEAAK5jM.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2109255722181840896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUWU520b0AAoLoB.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2109255737633632256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUWU6wYbcAA-87z.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2109255754729533949",
+        "created_at": "2026-10-12T03:08:47.000Z",
+        "display_text_range": [
+          12,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T04:08:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109481377574076708"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1945464784763457536",
+              "start": 0,
+              "username": "KuriYasuma"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109481377574076708",
+        "in_reply_to_user_id": "1945464784763457536",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109255754729533949",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KuriYasuma 卧槽这个女孩萌死了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109255703680651264",
+            "3_2109255722181840896",
+            "3_2109255737633632256"
+          ]
+        },
+        "author_id": "1945464784763457536",
+        "conversation_id": "2109255754729533949",
+        "created_at": "2026-10-11T12:12:14.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T13:12:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109255754729533949"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nnHU8Z5Ld5",
+              "end": 27,
+              "expanded_url": "https://x.com/KuriYasuma/status/2109255754729533949/photo/1",
+              "media_key": "3_2109255703680651264",
+              "start": 4,
+              "url": "https://t.co/nnHU8Z5Ld5"
+            },
+            {
+              "display_url": "pic.x.com/nnHU8Z5Ld5",
+              "end": 27,
+              "expanded_url": "https://x.com/KuriYasuma/status/2109255754729533949/photo/1",
+              "media_key": "3_2109255722181840896",
+              "start": 4,
+              "url": "https://t.co/nnHU8Z5Ld5"
+            },
+            {
+              "display_url": "pic.x.com/nnHU8Z5Ld5",
+              "end": 27,
+              "expanded_url": "https://x.com/KuriYasuma/status/2109255754729533949/photo/1",
+              "media_key": "3_2109255737633632256",
+              "start": 4,
+              "url": "https://t.co/nnHU8Z5Ld5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109255754729533949",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109255703680651264"
+          },
+          {
+            "media_key": "3_2109255722181840896"
+          },
+          {
+            "media_key": "3_2109255737633632256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 261,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "黑色⚫ https://t.co/nnHU8Z5Ld5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 三号机：@ovolook215 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              },
+              {
+                "end": 47,
+                "start": 36,
+                "username": "ovolook215"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2109481377574076708",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2087220625345847710",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 705,
+          "following_count": 857,
+          "like_count": 15013,
+          "listed_count": 0,
+          "media_count": 153,
+          "tweet_count": 5273
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-16T12:45:38.000Z",
+        "description": "· .  。· * ◟∗ ˙ . ℜ𝔢𝔱𝔯𝔬 𝔓𝔦𝔠𝔱𝔬𝔯𝔦𝔞𝔩 . ˙ ∗◞🗞* · 。. ·\n小碍/羊尾  我很喜欢jirakei风格\ncptsd+双向|🔪|💊|负能|碎碎念|🚬……\n女孩子互粉互fo大歡迎  看到就会回\n玩推只為發洩情绪 一个纯绿p",
+        "id": "1945464784763457536",
+        "is_identity_verified": false,
+        "location": "ai的失乐园",
+        "most_recent_tweet_id": "2109255754729533949",
+        "name": "喰碍",
+        "pinned_tweet_id": "2093527001441476662",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1945464784763457536/1787970139",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093524617856188416/4UJnraIH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 250,
+          "following_count": 185,
+          "like_count": 754,
+          "listed_count": 0,
+          "media_count": 72,
+          "tweet_count": 223
+        },
+        "url": "",
+        "username": "KuriYasuma",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

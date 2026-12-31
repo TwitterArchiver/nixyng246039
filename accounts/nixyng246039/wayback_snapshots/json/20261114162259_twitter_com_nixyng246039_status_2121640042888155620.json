@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121637868720271360",
+        "3_2121637868728709120"
+      ],
+      "media_source_tweet_id": [
+        "2121637890329379205",
+        "2121637890329379205"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "conversation_id": "2121640042888155620",
+    "created_at": "2026-11-14T16:22:59.000Z",
+    "display_text_range": [
+      0,
+      109
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T17:22:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121640042888155620"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2071537565111578624",
+          "start": 3,
+          "username": "xsxnxb7"
+        },
+        {
+          "end": 35,
+          "id": "1720098116601532416",
+          "start": 22,
+          "username": "nixyng246039"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/x14uwO1BRB",
+          "end": 109,
+          "expanded_url": "https://x.com/xsxnxb7/status/2121637890329379205/photo/1",
+          "media_key": "3_2121637868720271360",
+          "start": 86,
+          "url": "https://t.co/x14uwO1BRB"
+        },
+        {
+          "display_url": "pic.x.com/x14uwO1BRB",
+          "end": 109,
+          "expanded_url": "https://x.com/xsxnxb7/status/2121637890329379205/photo/2",
+          "media_key": "3_2121637868728709120",
+          "start": 86,
+          "url": "https://t.co/x14uwO1BRB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121640042888155620",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121637868720271360"
+      },
+      {
+        "media_key": "3_2121637868728709120"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121637890329379205",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xsxnxb7: -自介-\n名字西南@nixyng246039 一号机700fo \n出厂日期08年\n非地球物种小安卓\n有o有歌，不抽烟少喝酒\n此物种貌似性格还可以 https://t.co/x14uwO1BRB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2121637868720271360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXGSZpMWsAAdN2D.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2121637868728709120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXGSZpOXcAALS1b.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121637868720271360",
+            "3_2121637868728709120"
+          ],
+          "media_source_tweet_id": [
+            "2121637890329379205",
+            "2121637890329379205"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "conversation_id": "2121640042888155620",
+        "created_at": "2026-11-14T16:22:59.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T17:22:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121640042888155620"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2071537565111578624",
+              "start": 3,
+              "username": "xsxnxb7"
+            },
+            {
+              "end": 35,
+              "id": "1720098116601532416",
+              "start": 22,
+              "username": "nixyng246039"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/x14uwO1BRB",
+              "end": 109,
+              "expanded_url": "https://x.com/xsxnxb7/status/2121637890329379205/photo/1",
+              "media_key": "3_2121637868720271360",
+              "start": 86,
+              "url": "https://t.co/x14uwO1BRB"
+            },
+            {
+              "display_url": "pic.x.com/x14uwO1BRB",
+              "end": 109,
+              "expanded_url": "https://x.com/xsxnxb7/status/2121637890329379205/photo/2",
+              "media_key": "3_2121637868728709120",
+              "start": 86,
+              "url": "https://t.co/x14uwO1BRB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121640042888155620",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121637868720271360"
+          },
+          {
+            "media_key": "3_2121637868728709120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121637890329379205",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xsxnxb7: -自介-\n名字西南@nixyng246039 一号机700fo \n出厂日期08年\n非地球物种小安卓\n有o有歌，不抽烟少喝酒\n此物种貌似性格还可以 https://t.co/x14uwO1BRB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121637868720271360",
+            "3_2121637868728709120"
+          ]
+        },
+        "author_id": "2071537565111578624",
+        "conversation_id": "2121637890329379205",
+        "created_at": "2026-11-14T16:14:25.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T17:14:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121637890329379205"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 22,
+              "id": "1720098116601532416",
+              "start": 9,
+              "username": "nixyng246039"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/x14uwO1BRB",
+              "end": 96,
+              "expanded_url": "https://x.com/xsxnxb7/status/2121637890329379205/photo/1",
+              "media_key": "3_2121637868720271360",
+              "start": 73,
+              "url": "https://t.co/x14uwO1BRB"
+            },
+            {
+              "display_url": "pic.x.com/x14uwO1BRB",
+              "end": 96,
+              "expanded_url": "https://x.com/xsxnxb7/status/2121637890329379205/photo/2",
+              "media_key": "3_2121637868728709120",
+              "start": 73,
+              "url": "https://t.co/x14uwO1BRB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121637890329379205",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121637868720271360"
+          },
+          {
+            "media_key": "3_2121637868728709120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 19,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "-自介-\n名字西南@nixyng246039 一号机700fo \n出厂日期08年\n非地球物种小安卓\n有o有歌，不抽烟少喝酒\n此物种貌似性格还可以 https://t.co/x14uwO1BRB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2121640042888155620",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2117406164858347529",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 724,
+          "following_count": 800,
+          "like_count": 15701,
+          "listed_count": 0,
+          "media_count": 182,
+          "tweet_count": 5655
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-29T10:15:05.000Z",
+        "description": "哔哔，外星人降临/二号机：\n@nixyng246039 //互fo会查成分（友跨），直fo是喜欢你呀",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 27,
+                "start": 14,
+                "username": "nixyng246039"
+              }
+            ]
+          }
+        },
+        "id": "2071537565111578624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121639837526532371",
+        "name": "西南四号（寻回互关）",
+        "pinned_tweet_id": "2121637890329379205",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071537565111578624/1794673260",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2071538274632601600/htnqN7C6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 43,
+          "following_count": 49,
+          "like_count": 187,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 68
+        },
+        "url": "",
+        "username": "xsxnxb7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

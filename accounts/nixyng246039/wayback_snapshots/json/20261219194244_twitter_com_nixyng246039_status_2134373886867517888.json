@@ -1,0 +1,351 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2133789388714696705"
+      ],
+      "media_source_tweet_id": [
+        "2133789404514734489"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2134373886867517888",
+    "created_at": "2026-12-19T19:42:44.000Z",
+    "display_text_range": [
+      0,
+      96
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T20:42:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134373886867517888"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1441839381103345672",
+          "start": 3,
+          "username": "Geovana_yy"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/9w6oIPWe5F",
+          "end": 96,
+          "expanded_url": "https://x.com/Geovana_yy/status/2133789404514734489/video/1",
+          "media_key": "13_2133789388714696705",
+          "start": 73,
+          "url": "https://t.co/9w6oIPWe5F"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134373886867517888",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "13_2133789388714696705"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 38786
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133789404514734489",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Geovana_yy: Minha cabeça quando alguém tenta me explicar matemática: https://t.co/9w6oIPWe5F"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7708,
+        "height": 720,
+        "media_key": "13_2133789388714696705",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133789388714696705/img/4C_Hegy7SK2YWsji.jpg",
+        "public_metrics": {
+          "view_count": 650302
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133789388714696705/vid/avc1/392x270/AogX464Pn4ByDgvZ.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133789388714696705/vid/avc1/524x360/XpSS1N26-CQjJErX.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133789388714696705/vid/avc1/1050x720/B9YC-lxCfwfpHhW6.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133789388714696705/pl/ba0u6nltbbMNsK3Y.m3u8"
+          }
+        ],
+        "width": 1050
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133789388714696705"
+          ],
+          "media_source_tweet_id": [
+            "2133789404514734489"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2134373886867517888",
+        "created_at": "2026-12-19T19:42:44.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T20:42:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134373886867517888"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1441839381103345672",
+              "start": 3,
+              "username": "Geovana_yy"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9w6oIPWe5F",
+              "end": 96,
+              "expanded_url": "https://x.com/Geovana_yy/status/2133789404514734489/video/1",
+              "media_key": "13_2133789388714696705",
+              "start": 73,
+              "url": "https://t.co/9w6oIPWe5F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134373886867517888",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2133789388714696705"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 38786
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133789404514734489",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Geovana_yy: Minha cabeça quando alguém tenta me explicar matemática: https://t.co/9w6oIPWe5F"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133789388714696705"
+          ]
+        },
+        "author_id": "1441839381103345672",
+        "conversation_id": "2133789404514734489",
+        "created_at": "2026-12-18T05:00:12.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T06:00:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133789404514734489"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9w6oIPWe5F",
+              "end": 80,
+              "expanded_url": "https://x.com/Geovana_yy/status/2133789404514734489/video/1",
+              "media_key": "13_2133789388714696705",
+              "start": 57,
+              "url": "https://t.co/9w6oIPWe5F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133789404514734489",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2133789388714696705"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6312,
+          "impression_count": 2261872,
+          "like_count": 98534,
+          "quote_count": 680,
+          "reply_count": 284,
+          "retweet_count": 38786
+        },
+        "reply_settings": "everyone",
+        "text": "Minha cabeça quando alguém tenta me explicar matemática: https://t.co/9w6oIPWe5F"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2134373886867517888",
+        "name": "西南全球减速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 939,
+          "following_count": 908,
+          "like_count": 18622,
+          "listed_count": 0,
+          "media_count": 240,
+          "tweet_count": 6892
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-25T18:58:28.000Z",
+        "description": "us? a hug.",
+        "id": "1441839381103345672",
+        "is_identity_verified": false,
+        "location": "Casa do caralho ",
+        "most_recent_tweet_id": "2133951431572889629",
+        "name": "geo",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1441839381103345672/1789474627",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099834830582157312/J30bkab3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 724,
+          "following_count": 68,
+          "like_count": 1056,
+          "listed_count": 0,
+          "media_count": 97,
+          "tweet_count": 259
+        },
+        "url": "",
+        "username": "Geovana_yy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

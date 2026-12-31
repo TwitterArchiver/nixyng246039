@@ -1,0 +1,355 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128748390968393728"
+      ],
+      "media_source_tweet_id": [
+        "2128748399403175945"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "conversation_id": "2128913070374195525",
+    "created_at": "2026-12-04T18:03:23.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T19:03:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128913070374195525"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 35,
+          "start": 15,
+          "tag": "NEEDY_GIRL_OVERDOSE"
+        },
+        {
+          "end": 46,
+          "start": 36,
+          "tag": "NEEDY_pic"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1514507225829904384",
+          "start": 3,
+          "username": "jjamdal_2"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UU3KmQMtWQ",
+          "end": 70,
+          "expanded_url": "https://x.com/jjamdal_2/status/2128748399403175945/photo/1",
+          "media_key": "3_2128748390968393728",
+          "start": 47,
+          "url": "https://t.co/UU3KmQMtWQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128913070374195525",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2128748390968393728"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 71
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128748399403175945",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jjamdal_2: #NEEDY_GIRL_OVERDOSE #NEEDY_pic https://t.co/UU3KmQMtWQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1900,
+        "media_key": "3_2128748390968393728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYrVYgvbAAAKCv-.jpg",
+        "width": 1900
+      },
+      {
+        "height": 1900,
+        "media_key": "3_2128748390959972352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYrVYgtagAA9dno.jpg",
+        "width": 1900
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128748390968393728"
+          ],
+          "media_source_tweet_id": [
+            "2128748399403175945"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "conversation_id": "2128913070374195525",
+        "created_at": "2026-12-04T18:03:23.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T19:03:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128913070374195525"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 35,
+              "start": 15,
+              "tag": "NEEDY_GIRL_OVERDOSE"
+            },
+            {
+              "end": 46,
+              "start": 36,
+              "tag": "NEEDY_pic"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1514507225829904384",
+              "start": 3,
+              "username": "jjamdal_2"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UU3KmQMtWQ",
+              "end": 70,
+              "expanded_url": "https://x.com/jjamdal_2/status/2128748399403175945/photo/1",
+              "media_key": "3_2128748390968393728",
+              "start": 47,
+              "url": "https://t.co/UU3KmQMtWQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128913070374195525",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2128748390968393728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 71
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128748399403175945",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jjamdal_2: #NEEDY_GIRL_OVERDOSE #NEEDY_pic https://t.co/UU3KmQMtWQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128748390968393728",
+            "3_2128748390959972352"
+          ]
+        },
+        "author_id": "1514507225829904384",
+        "conversation_id": "2128748399403175945",
+        "created_at": "2026-12-04T07:09:03.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T08:09:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128748399403175945"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 20,
+              "start": 0,
+              "tag": "NEEDY_GIRL_OVERDOSE"
+            },
+            {
+              "end": 31,
+              "start": 21,
+              "tag": "NEEDY_pic"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UU3KmQMtWQ",
+              "end": 55,
+              "expanded_url": "https://x.com/jjamdal_2/status/2128748399403175945/photo/1",
+              "media_key": "3_2128748390968393728",
+              "start": 32,
+              "url": "https://t.co/UU3KmQMtWQ"
+            },
+            {
+              "display_url": "pic.x.com/UU3KmQMtWQ",
+              "end": 55,
+              "expanded_url": "https://x.com/jjamdal_2/status/2128748399403175945/photo/2",
+              "media_key": "3_2128748390959972352",
+              "start": 32,
+              "url": "https://t.co/UU3KmQMtWQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128748399403175945",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2128748390968393728"
+          },
+          {
+            "media_key": "3_2128748390959972352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 28,
+          "impression_count": 2386,
+          "like_count": 378,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 71
+        },
+        "reply_settings": "everyone",
+        "text": "#NEEDY_GIRL_OVERDOSE #NEEDY_pic https://t.co/UU3KmQMtWQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2128913070374195525",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 870,
+          "following_count": 852,
+          "like_count": 17490,
+          "listed_count": 0,
+          "media_count": 212,
+          "tweet_count": 6310
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-14T07:34:08.000Z",
+        "description": "그림그려요✍️/메인 트윗 봐주세요🙏",
+        "id": "1514507225829904384",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128748399403175945",
+        "name": "짬달",
+        "pinned_tweet_id": "1524715763911000068",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1514507225829904384/1776348317",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090806646914396160/9Ejvm5m4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10797,
+          "following_count": 29,
+          "like_count": 101,
+          "listed_count": 35,
+          "media_count": 561,
+          "tweet_count": 636
+        },
+        "url": "",
+        "username": "jjamdal_2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125557706572316672"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "conversation_id": "2125557720921305134",
+    "created_at": "2026-11-25T11:50:26.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T12:50:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125557720921305134"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/S2MtjfvWYF",
+          "end": 32,
+          "expanded_url": "https://x.com/nixyng246039/status/2125557720921305134/photo/1",
+          "media_key": "3_2125557706572316672",
+          "start": 9,
+          "url": "https://t.co/S2MtjfvWYF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125557720921305134",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125557706572316672"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我最讨厌的一句话 https://t.co/S2MtjfvWYF"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2125557706572316672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX9_ePHWQAAMg0D.jpg",
+        "width": 473
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125557706572316672"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "conversation_id": "2125557720921305134",
+        "created_at": "2026-11-25T11:50:26.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T12:50:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125557720921305134"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/S2MtjfvWYF",
+              "end": 32,
+              "expanded_url": "https://x.com/nixyng246039/status/2125557720921305134/photo/1",
+              "media_key": "3_2125557706572316672",
+              "start": 9,
+              "url": "https://t.co/S2MtjfvWYF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125557720921305134",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125557706572316672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我最讨厌的一句话 https://t.co/S2MtjfvWYF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2125557720921305134",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2117406164858347529",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 777,
+          "following_count": 807,
+          "like_count": 16046,
+          "listed_count": 0,
+          "media_count": 188,
+          "tweet_count": 5764
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

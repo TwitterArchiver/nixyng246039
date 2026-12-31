@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2119438584147284319",
+    "created_at": "2026-11-08T14:35:10.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T15:35:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119438584147284319"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2113655779085733890",
+          "start": 3,
+          "username": "Beatrice4Back"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119438584147284319",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119433027436912746",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Beatrice4Back: The rain only lasted less than 10 min before it stopped. But by then, everything was already over.\nJust one heavy downpo…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5166,
+        "height": 1280,
+        "media_key": "13_2119433004926009344",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119433004926009344/img/fKj6CoOyzmRqSNTd.jpg",
+        "public_metrics": {
+          "view_count": 59
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119433004926009344/vid/avc1/320x568/n2uC75VI9Z9uG7F1.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119433004926009344/vid/avc1/480x852/QZ6Z-aoq8M_AzzxU.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119433004926009344/vid/avc1/720x1280/uCGt7Moh4hFTZ8cj.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119433004926009344/pl/njHRkuGvavspsZdk.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2119438584147284319",
+        "created_at": "2026-11-08T14:35:10.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T15:35:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119438584147284319"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2113655779085733890",
+              "start": 3,
+              "username": "Beatrice4Back"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119438584147284319",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119433027436912746",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Beatrice4Back: The rain only lasted less than 10 min before it stopped. But by then, everything was already over.\nJust one heavy downpo…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119433004926009344"
+          ]
+        },
+        "author_id": "2113655779085733890",
+        "conversation_id": "2119433027436912746",
+        "created_at": "2026-11-08T14:13:05.000Z",
+        "display_text_range": [
+          0,
+          277
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T15:13:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119433027436912746"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 277,
+              "start": 269,
+              "tag": "BIGBANG"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vccwAze9hm",
+              "end": 301,
+              "expanded_url": "https://x.com/Beatrice4Back/status/2119433027436912746/video/1",
+              "media_key": "13_2119433004926009344",
+              "start": 278,
+              "url": "https://t.co/vccwAze9hm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119433027436912746",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2119433004926009344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 176,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "The rain only lasted less than 10 min before it stopped. But by then, everything was already over.\nJust one heavy downpour took away my chance to finally see you in Bangkok. 💔\nI waited so many years for this moment, only to have it taken away in a matter of minutes. 😭\n#BIGBANG https://t.co/vccwAze9hm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2119438584147284319",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2117406164858347529",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 724,
+          "following_count": 803,
+          "like_count": 15554,
+          "listed_count": 0,
+          "media_count": 179,
+          "tweet_count": 5599
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-23T15:37:24.000Z",
+        "description": "前世@Beatrice3Mint5\n重度焦虑➕重度睡眠障碍治疗中 \n166cm/40kg/腰围55cm\n互fo私",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 2,
+                "username": "Beatrice3Mint5"
+              }
+            ]
+          }
+        },
+        "id": "2113655779085733890",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119438220719161757",
+        "name": "Beatrice",
+        "pinned_tweet_id": "2113659558791127444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113655779085733890/1792772116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113656633629048833/dSG3SST7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1392,
+          "following_count": 228,
+          "like_count": 967,
+          "listed_count": 6,
+          "media_count": 31,
+          "tweet_count": 127
+        },
+        "url": "",
+        "username": "Beatrice4Back",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

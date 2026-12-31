@@ -1,0 +1,666 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125876294474928128"
+      ],
+      "media_source_tweet_id": [
+        "2125882809428693107"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2126241275871666252",
+    "created_at": "2026-11-27T09:06:38.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T10:06:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126241275871666252"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "857173942586441729",
+          "start": 3,
+          "username": "kieed23232"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/aTMXo7ZsaG",
+          "end": 39,
+          "expanded_url": "https://x.com/kieed23232/status/2125882809428693107/photo/1",
+          "media_key": "3_2125876294474928128",
+          "start": 16,
+          "url": "https://t.co/aTMXo7ZsaG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126241275871666252",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2125876294474928128"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6959
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125882809428693107",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kieed23232: https://t.co/aTMXo7ZsaG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1658,
+        "media_key": "3_2125876294474928128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYChOfiaEAA43V_.jpg",
+        "width": 1600
+      },
+      {
+        "height": 1300,
+        "media_key": "3_2125876327295369216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYChQZzaQAAn6JT.jpg",
+        "width": 1519
+      },
+      {
+        "height": 1643,
+        "media_key": "3_2125876357574082560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYChSKmawAACnyl.jpg",
+        "width": 900
+      },
+      {
+        "height": 1600,
+        "media_key": "3_2125876435265163265",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYChWsBakAEI76b.jpg",
+        "width": 1128
+      },
+      {
+        "height": 1400,
+        "media_key": "3_2125876466647007232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYChYg7bgAAOrfz.jpg",
+        "width": 1640
+      },
+      {
+        "height": 1713,
+        "media_key": "3_2125876496543952896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYChaQTasAAblO3.jpg",
+        "width": 1000
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2125876516215230464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYChbZlakAAt3Wz.jpg",
+        "width": 891
+      },
+      {
+        "height": 2500,
+        "media_key": "3_2125876545151782912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYChdFYbUAAmirL.jpg",
+        "width": 2855
+      },
+      {
+        "height": 1891,
+        "media_key": "3_2125876586230784001",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYChfeabIAEcwvj.jpg",
+        "width": 1100
+      },
+      {
+        "height": 1678,
+        "media_key": "3_2125876609320386560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYChg0bagAAry2i.jpg",
+        "width": 1000
+      },
+      {
+        "height": 1100,
+        "media_key": "3_2125876744192438273",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYChoq3asAESRgE.jpg",
+        "width": 993
+      },
+      {
+        "height": 1264,
+        "media_key": "3_2125876774970277888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYChqdhbQAA9GtU.jpg",
+        "width": 1400
+      },
+      {
+        "height": 2500,
+        "media_key": "3_2125876925608742912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYChzOsb0AAK8bz.jpg",
+        "width": 1443
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2125877033918251008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYCh5iLbwAABuxI.jpg",
+        "width": 1500
+      },
+      {
+        "height": 1765,
+        "media_key": "3_2125877086254727168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYCh8lJbAAAUPpD.jpg",
+        "width": 1700
+      },
+      {
+        "height": 1500,
+        "media_key": "3_2125877121885351937",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYCh-p4bMAEH3bp.jpg",
+        "width": 884
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125876294474928128"
+          ],
+          "media_source_tweet_id": [
+            "2125882809428693107"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126241275871666252",
+        "created_at": "2026-11-27T09:06:38.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:06:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126241275871666252"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "857173942586441729",
+              "start": 3,
+              "username": "kieed23232"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/aTMXo7ZsaG",
+              "end": 39,
+              "expanded_url": "https://x.com/kieed23232/status/2125882809428693107/photo/1",
+              "media_key": "3_2125876294474928128",
+              "start": 16,
+              "url": "https://t.co/aTMXo7ZsaG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126241275871666252",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2125876294474928128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6959
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125882809428693107",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kieed23232: https://t.co/aTMXo7ZsaG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125876294474928128",
+            "3_2125876327295369216",
+            "3_2125876357574082560",
+            "3_2125876435265163265",
+            "3_2125876466647007232",
+            "3_2125876496543952896",
+            "3_2125876516215230464",
+            "3_2125876545151782912",
+            "3_2125876586230784001",
+            "3_2125876609320386560",
+            "3_2125876744192438273",
+            "3_2125876774970277888",
+            "3_2125876925608742912",
+            "3_2125877033918251008",
+            "3_2125877086254727168",
+            "3_2125877121885351937"
+          ]
+        },
+        "author_id": "857173942586441729",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125882809428693107",
+        "created_at": "2026-11-26T09:22:13.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T10:02:52.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125877942186295319",
+          "2125882809428693107"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aTMXo7ZsaG",
+              "end": 23,
+              "expanded_url": "https://x.com/kieed23232/status/2125882809428693107/photo/1",
+              "media_key": "3_2125876294474928128",
+              "start": 0,
+              "url": "https://t.co/aTMXo7ZsaG"
+            },
+            {
+              "display_url": "pic.x.com/aTMXo7ZsaG",
+              "end": 23,
+              "expanded_url": "https://x.com/kieed23232/status/2125882809428693107/photo/2",
+              "media_key": "3_2125876327295369216",
+              "start": 0,
+              "url": "https://t.co/aTMXo7ZsaG"
+            },
+            {
+              "display_url": "pic.x.com/aTMXo7ZsaG",
+              "end": 23,
+              "expanded_url": "https://x.com/kieed23232/status/2125882809428693107/photo/3",
+              "media_key": "3_2125876357574082560",
+              "start": 0,
+              "url": "https://t.co/aTMXo7ZsaG"
+            },
+            {
+              "display_url": "pic.x.com/aTMXo7ZsaG",
+              "end": 23,
+              "expanded_url": "https://x.com/kieed23232/status/2125882809428693107/photo/4",
+              "media_key": "3_2125876435265163265",
+              "start": 0,
+              "url": "https://t.co/aTMXo7ZsaG"
+            },
+            {
+              "display_url": "pic.x.com/aTMXo7ZsaG",
+              "end": 23,
+              "expanded_url": "https://x.com/kieed23232/status/2125882809428693107/photo/5",
+              "media_key": "3_2125876466647007232",
+              "start": 0,
+              "url": "https://t.co/aTMXo7ZsaG"
+            },
+            {
+              "display_url": "pic.x.com/aTMXo7ZsaG",
+              "end": 23,
+              "expanded_url": "https://x.com/kieed23232/status/2125882809428693107/photo/6",
+              "media_key": "3_2125876496543952896",
+              "start": 0,
+              "url": "https://t.co/aTMXo7ZsaG"
+            },
+            {
+              "display_url": "pic.x.com/aTMXo7ZsaG",
+              "end": 23,
+              "expanded_url": "https://x.com/kieed23232/status/2125882809428693107/photo/7",
+              "media_key": "3_2125876516215230464",
+              "start": 0,
+              "url": "https://t.co/aTMXo7ZsaG"
+            },
+            {
+              "display_url": "pic.x.com/aTMXo7ZsaG",
+              "end": 23,
+              "expanded_url": "https://x.com/kieed23232/status/2125882809428693107/photo/8",
+              "media_key": "3_2125876545151782912",
+              "start": 0,
+              "url": "https://t.co/aTMXo7ZsaG"
+            },
+            {
+              "display_url": "pic.x.com/aTMXo7ZsaG",
+              "end": 23,
+              "expanded_url": "https://x.com/kieed23232/status/2125882809428693107/photo/9",
+              "media_key": "3_2125876586230784001",
+              "start": 0,
+              "url": "https://t.co/aTMXo7ZsaG"
+            },
+            {
+              "display_url": "pic.x.com/aTMXo7ZsaG",
+              "end": 23,
+              "expanded_url": "https://x.com/kieed23232/status/2125882809428693107/photo/10",
+              "media_key": "3_2125876609320386560",
+              "start": 0,
+              "url": "https://t.co/aTMXo7ZsaG"
+            },
+            {
+              "display_url": "pic.x.com/aTMXo7ZsaG",
+              "end": 23,
+              "expanded_url": "https://x.com/kieed23232/status/2125882809428693107/photo/11",
+              "media_key": "3_2125876744192438273",
+              "start": 0,
+              "url": "https://t.co/aTMXo7ZsaG"
+            },
+            {
+              "display_url": "pic.x.com/aTMXo7ZsaG",
+              "end": 23,
+              "expanded_url": "https://x.com/kieed23232/status/2125882809428693107/photo/12",
+              "media_key": "3_2125876774970277888",
+              "start": 0,
+              "url": "https://t.co/aTMXo7ZsaG"
+            },
+            {
+              "display_url": "pic.x.com/aTMXo7ZsaG",
+              "end": 23,
+              "expanded_url": "https://x.com/kieed23232/status/2125882809428693107/photo/13",
+              "media_key": "3_2125876925608742912",
+              "start": 0,
+              "url": "https://t.co/aTMXo7ZsaG"
+            },
+            {
+              "display_url": "pic.x.com/aTMXo7ZsaG",
+              "end": 23,
+              "expanded_url": "https://x.com/kieed23232/status/2125882809428693107/photo/14",
+              "media_key": "3_2125877033918251008",
+              "start": 0,
+              "url": "https://t.co/aTMXo7ZsaG"
+            },
+            {
+              "display_url": "pic.x.com/aTMXo7ZsaG",
+              "end": 23,
+              "expanded_url": "https://x.com/kieed23232/status/2125882809428693107/photo/15",
+              "media_key": "3_2125877086254727168",
+              "start": 0,
+              "url": "https://t.co/aTMXo7ZsaG"
+            },
+            {
+              "display_url": "pic.x.com/aTMXo7ZsaG",
+              "end": 23,
+              "expanded_url": "https://x.com/kieed23232/status/2125882809428693107/photo/16",
+              "media_key": "3_2125877121885351937",
+              "start": 0,
+              "url": "https://t.co/aTMXo7ZsaG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125882809428693107",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2125876294474928128"
+          },
+          {
+            "media_key": "3_2125876327295369216"
+          },
+          {
+            "media_key": "3_2125876357574082560"
+          },
+          {
+            "media_key": "3_2125876435265163265"
+          },
+          {
+            "media_key": "3_2125876466647007232"
+          },
+          {
+            "media_key": "3_2125876496543952896"
+          },
+          {
+            "media_key": "3_2125876516215230464"
+          },
+          {
+            "media_key": "3_2125876545151782912"
+          },
+          {
+            "media_key": "3_2125876586230784001"
+          },
+          {
+            "media_key": "3_2125876609320386560"
+          },
+          {
+            "media_key": "3_2125876744192438273"
+          },
+          {
+            "media_key": "3_2125876774970277888"
+          },
+          {
+            "media_key": "3_2125876925608742912"
+          },
+          {
+            "media_key": "3_2125877033918251008"
+          },
+          {
+            "media_key": "3_2125877086254727168"
+          },
+          {
+            "media_key": "3_2125877121885351937"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13018,
+          "impression_count": 1128143,
+          "like_count": 76398,
+          "quote_count": 93,
+          "reply_count": 57,
+          "retweet_count": 6959
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/aTMXo7ZsaG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2126241275871666252",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 796,
+          "following_count": 826,
+          "like_count": 16510,
+          "listed_count": 0,
+          "media_count": 195,
+          "tweet_count": 5906
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-04-26T10:06:08.000Z",
+        "description": "Illustrator，Hatsune Miku ♥/ Kasane Teto ♥\nNO AI🚫 didn`t use AI \nBusiness→ qq740013051@gmail.com \nbilibili: https://t.co/wLGByCsiwn",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "space.bilibili.com/25589919",
+                "end": 130,
+                "expanded_url": "https://space.bilibili.com/25589919",
+                "start": 107,
+                "url": "https://t.co/wLGByCsiwn"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/11525066",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/11525066",
+                "start": 0,
+                "url": "https://t.co/iHBM2GdjPo"
+              }
+            ]
+          }
+        },
+        "id": "857173942586441729",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125882809428693107",
+        "name": "kieed",
+        "pinned_tweet_id": "1829852267304140916",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/857173942586441729/1761822571",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/908705750075060224/ciddanZN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 374575,
+          "following_count": 661,
+          "like_count": 2093,
+          "listed_count": 2228,
+          "media_count": 292,
+          "tweet_count": 487
+        },
+        "url": "https://t.co/iHBM2GdjPo",
+        "username": "kieed23232",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

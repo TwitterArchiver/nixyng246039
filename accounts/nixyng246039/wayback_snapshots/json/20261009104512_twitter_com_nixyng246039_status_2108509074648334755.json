@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2108509074648334755",
+    "created_at": "2026-10-09T10:45:12.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T11:45:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108509074648334755"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/snozakisakura/…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/snozakisakura/status/2108433785247375545",
+          "start": 5,
+          "url": "https://t.co/KDuScaUC5Y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108509074648334755",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108433785247375545",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "下次尝尝 https://t.co/KDuScaUC5Y"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1608,
+        "media_key": "3_2108433774816178176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUKpWORasAAPE7A.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1608,
+        "media_key": "3_2108433775227252736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUKpWPzbMAA-Zlq.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2108509074648334755",
+        "created_at": "2026-10-09T10:45:12.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T11:45:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108509074648334755"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/snozakisakura/…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/snozakisakura/status/2108433785247375545",
+              "start": 5,
+              "url": "https://t.co/KDuScaUC5Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108509074648334755",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108433785247375545",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "下次尝尝 https://t.co/KDuScaUC5Y"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108433774816178176",
+            "3_2108433775227252736"
+          ]
+        },
+        "author_id": "1573704119516176384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2108433785247375545",
+        "created_at": "2026-10-09T05:46:01.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T06:46:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108433785247375545"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QitUxkPZKk",
+              "end": 35,
+              "expanded_url": "https://x.com/SnozakiSakura/status/2108433785247375545/photo/1",
+              "media_key": "3_2108433774816178176",
+              "start": 12,
+              "url": "https://t.co/QitUxkPZKk"
+            },
+            {
+              "display_url": "pic.x.com/QitUxkPZKk",
+              "end": 35,
+              "expanded_url": "https://x.com/SnozakiSakura/status/2108433785247375545/photo/1",
+              "media_key": "3_2108433775227252736",
+              "start": 12,
+              "url": "https://t.co/QitUxkPZKk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108433785247375545",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108433774816178176"
+          },
+          {
+            "media_key": "3_2108433775227252736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 346,
+          "impression_count": 192350,
+          "like_count": 5507,
+          "quote_count": 467,
+          "reply_count": 493,
+          "retweet_count": 376
+        },
+        "reply_settings": "everyone",
+        "text": "你们吃汉堡拌还是不拌？ https://t.co/QitUxkPZKk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 三号机：@ovolook215 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              },
+              {
+                "end": 47,
+                "start": 36,
+                "username": "ovolook215"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2108509074648334755",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2087220625345847710",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 692,
+          "following_count": 879,
+          "like_count": 14674,
+          "listed_count": 0,
+          "media_count": 136,
+          "tweet_count": 5065
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-24T16:01:21.000Z",
+        "description": "私は地雷系女の子です～🌸 | She/Her | 分享段子和有趣的故事 ｜Living today with the hope that tomorrow will be a little better🩷💙| 邮箱 ame@amesaku.cc",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "amesaku.cc",
+                "end": 23,
+                "expanded_url": "http://amesaku.cc",
+                "start": 0,
+                "url": "https://t.co/H1Gt3MUVE5"
+              }
+            ]
+          }
+        },
+        "id": "1573704119516176384",
+        "is_identity_verified": false,
+        "location": "魔女岛",
+        "most_recent_tweet_id": "2108496764064165979",
+        "name": "草莓泡芙🍀",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1573704119516176384/1664107354",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097264541671542784/gDDAaJwQ_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 101189,
+          "following_count": 3192,
+          "like_count": 9134,
+          "listed_count": 205,
+          "media_count": 907,
+          "tweet_count": 6084
+        },
+        "url": "https://t.co/H1Gt3MUVE5",
+        "username": "SnozakiSakura",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

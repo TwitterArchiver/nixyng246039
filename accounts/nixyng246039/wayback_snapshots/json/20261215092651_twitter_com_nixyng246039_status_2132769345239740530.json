@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2132769345239740530",
+    "created_at": "2026-12-15T09:26:51.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T10:26:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132769345239740530"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2106341570698153984",
+          "start": 3,
+          "username": "Summer_Traces"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132769345239740530",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 288
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132464042610692234",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Summer_Traces: 我一想到美国人马上就要放超级长的圣诞假而我们啥也不放就往头像上放个圣诞帽就有点生气"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2132769345239740530",
+        "created_at": "2026-12-15T09:26:51.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T10:26:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132769345239740530"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2106341570698153984",
+              "start": 3,
+              "username": "Summer_Traces"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132769345239740530",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 288
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132464042610692234",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Summer_Traces: 我一想到美国人马上就要放超级长的圣诞假而我们啥也不放就往头像上放个圣诞帽就有点生气"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2106341570698153984",
+        "conversation_id": "2132464042610692234",
+        "created_at": "2026-12-14T13:13:41.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T14:13:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132464042610692234"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132464042610692234",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 47,
+          "impression_count": 249086,
+          "like_count": 7688,
+          "quote_count": 25,
+          "reply_count": 107,
+          "retweet_count": 288
+        },
+        "reply_settings": "everyone",
+        "text": "我一想到美国人马上就要放超级长的圣诞假而我们啥也不放就往头像上放个圣诞帽就有点生气"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2132769345239740530",
+        "name": "西南全球减速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 917,
+          "following_count": 889,
+          "like_count": 18242,
+          "listed_count": 0,
+          "media_count": 229,
+          "tweet_count": 6734
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-03T11:26:17.000Z",
+        "description": "不聊骚。不看福。不看屌。不约炮。\n第二人格@sweetancd\n我只是一个脆弱的普通人。本质复制狗。我爱说啥说啥。不要骂我。如果你觉得我冒犯到了你。那我在这里跟你道歉。\n骂我的搬我帖子的全家死绝 互fo私信\n觉得我说的不对的那我只能告诉你我只是复制狗别骂我 \n我就是个网络乞丐。不扩墙内",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 21,
+                "username": "sweetancd"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kamisato49272",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kamisato49272",
+                "start": 0,
+                "url": "https://t.co/Izi36XshSf"
+              }
+            ]
+          }
+        },
+        "id": "2106341570698153984",
+        "is_identity_verified": false,
+        "location": "粪坑",
+        "most_recent_tweet_id": "2132553767027654721",
+        "name": "Kamisato",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2106341570698153984/1794077423",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119139524047745024/-m7bNFbz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 613,
+          "following_count": 283,
+          "like_count": 3812,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 771
+        },
+        "url": "https://t.co/Izi36XshSf",
+        "username": "Summer_Traces",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

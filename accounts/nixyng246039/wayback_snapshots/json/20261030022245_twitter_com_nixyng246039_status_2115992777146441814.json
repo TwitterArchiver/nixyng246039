@@ -1,0 +1,386 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      }
+    ],
+    "conversation_id": "2115992777146441814",
+    "created_at": "2026-10-30T02:22:45.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T03:22:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115992777146441814"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1880152342324293632",
+          "start": 3,
+          "username": "xiaoyi00114514"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115992777146441814",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 61
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115707938803442174",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xiaoyi00114514: 我快生日啦，想再开一次抽奖！\n一等奖：3板150mg普瑞+4板愈美x1\n二等奖：2板愈美x2\n三等奖：13.14 x1\n邮费自付\n参与方式：关注+转帖+评论\n11月13号使用grok抽奖（暗示这是我生日\n另外30mg的右美开售啦这周到货"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2115992777146441814",
+        "created_at": "2026-10-30T02:22:45.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T03:22:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115992777146441814"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1880152342324293632",
+              "start": 3,
+              "username": "xiaoyi00114514"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115992777146441814",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 61
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115707938803442174",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xiaoyi00114514: 我快生日啦，想再开一次抽奖！\n一等奖：3板150mg普瑞+4板愈美x1\n二等奖：2板愈美x2\n三等奖：13.14 x1\n邮费自付\n参与方式：关注+转帖+评论\n11月13号使用grok抽奖（暗示这是我生日\n另外30mg的右美开售啦这周到货"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1880152342324293632",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2115707938803442174",
+        "created_at": "2026-10-29T07:30:55.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T08:30:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115707938803442174"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115707938803442174",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1530,
+          "like_count": 70,
+          "quote_count": 0,
+          "reply_count": 60,
+          "retweet_count": 61
+        },
+        "reply_settings": "everyone",
+        "text": "我快生日啦，想再开一次抽奖！\n一等奖：3板150mg普瑞+4板愈美x1\n二等奖：2板愈美x2\n三等奖：13.14 x1\n邮费自付\n参与方式：关注+转帖+评论\n11月13号使用grok抽奖（暗示这是我生日\n另外30mg的右美开售啦这周到货"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2115992777146441814",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2087220625345847710",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 733,
+          "following_count": 796,
+          "like_count": 15457,
+          "listed_count": 0,
+          "media_count": 176,
+          "tweet_count": 5521
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-17T07:17:18.000Z",
+        "description": "我是亦子 消息太多回不过来了致歉。。\n我最好的朋友@JustMonika97899 @non527523328701\n私信基本都会回！\n联系不上、各种问题都可以加这个🐧3935158744\n互fo会查成分 我很温良不买问问也没关系",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 41,
+                "start": 25,
+                "username": "JustMonika97899"
+              },
+              {
+                "end": 58,
+                "start": 42,
+                "username": "non527523328701"
+              }
+            ]
+          }
+        },
+        "id": "1880152342324293632",
+        "is_identity_verified": false,
+        "location": "右美沙芬栖息之处",
+        "most_recent_tweet_id": "2115907244277805313",
+        "name": "亦子亦子❄️ （右美普瑞有售",
+        "pinned_tweet_id": "2113514027922108709",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1880152342324293632/1792147589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112106427259195392/S2w-HdT2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 530,
+          "following_count": 465,
+          "like_count": 2457,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 259
+        },
+        "url": "",
+        "username": "xiaoyi00114514",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

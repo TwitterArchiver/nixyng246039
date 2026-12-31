@@ -1,0 +1,396 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130241255825395712"
+      ],
+      "media_source_tweet_id": [
+        "2130241270270595464"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2128020396809084928",
+          "name": "テスト12月"
+        }
+      }
+    ],
+    "conversation_id": "2130381352206024878",
+    "created_at": "2026-12-08T19:17:49.000Z",
+    "display_text_range": [
+      0,
+      92
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T20:17:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130381352206024878"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2089740579643269120",
+          "start": 3,
+          "username": "guest0708_02"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/vjgXHWpJVo",
+          "end": 92,
+          "expanded_url": "https://x.com/guest0708_02/status/2130241270270595464/photo/1",
+          "media_key": "3_2130241255825395712",
+          "start": 69,
+          "url": "https://t.co/vjgXHWpJVo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130381352206024878",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2130241255825395712"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130241270270595464",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @guest0708_02: 我来乞讨了\n请助力我圈钱吧我得把家猫三百块的消炎药赚回来并且预备之后麻醉的一千块\n谢谢你们🙇🏻‍♀️ https://t.co/vjgXHWpJVo"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1885,
+        "media_key": "3_2130241255825395712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZAjIrta0AAE5Kl.jpg",
+        "width": 1065
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130241255825395712"
+          ],
+          "media_source_tweet_id": [
+            "2130241270270595464"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2130381352206024878",
+        "created_at": "2026-12-08T19:17:49.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T20:17:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130381352206024878"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2089740579643269120",
+              "start": 3,
+              "username": "guest0708_02"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vjgXHWpJVo",
+              "end": 92,
+              "expanded_url": "https://x.com/guest0708_02/status/2130241270270595464/photo/1",
+              "media_key": "3_2130241255825395712",
+              "start": 69,
+              "url": "https://t.co/vjgXHWpJVo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130381352206024878",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130241255825395712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130241270270595464",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @guest0708_02: 我来乞讨了\n请助力我圈钱吧我得把家猫三百块的消炎药赚回来并且预备之后麻醉的一千块\n谢谢你们🙇🏻‍♀️ https://t.co/vjgXHWpJVo"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130241255825395712"
+          ]
+        },
+        "author_id": "2089740579643269120",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2130241270270595464",
+        "created_at": "2026-12-08T10:01:11.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T11:01:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130241270270595464"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vjgXHWpJVo",
+              "end": 74,
+              "expanded_url": "https://x.com/guest0708_02/status/2130241270270595464/photo/1",
+              "media_key": "3_2130241255825395712",
+              "start": 51,
+              "url": "https://t.co/vjgXHWpJVo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130241270270595464",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130241255825395712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 135,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "我来乞讨了\n请助力我圈钱吧我得把家猫三百块的消炎药赚回来并且预备之后麻醉的一千块\n谢谢你们🙇🏻‍♀️ https://t.co/vjgXHWpJVo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2130381352206024878",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 908,
+          "following_count": 868,
+          "like_count": 17787,
+          "listed_count": 0,
+          "media_count": 221,
+          "tweet_count": 6513
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-18T15:50:48.000Z",
+        "description": "@guest07080279的影分身👁🙏👁V/砂/suna 都ok❤️\n中文ok  Eng/日本語/한국어…翻译器ok\n这里会发画的不健康的东西/负面⚠️有sh元素\n随时欢迎您的DM！\n我搞自设欢迎您来和我玩🫶\n\n所以也许我已经不需要幸福了。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 0,
+                "username": "guest07080279"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/guest07081",
+                "end": 23,
+                "expanded_url": "https://ngl.link/guest07081",
+                "start": 0,
+                "url": "https://t.co/fDnj33FwfV"
+              }
+            ]
+          }
+        },
+        "id": "2089740579643269120",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130241270270595464",
+        "name": "Vermilion1.1.0",
+        "pinned_tweet_id": "2106677349265863041",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089740579643269120/1788582784",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128823552275316737/v8Og12CY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 73,
+          "following_count": 55,
+          "like_count": 10886,
+          "listed_count": 0,
+          "media_count": 114,
+          "tweet_count": 773
+        },
+        "url": "https://t.co/fDnj33FwfV",
+        "username": "guest0708_02",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

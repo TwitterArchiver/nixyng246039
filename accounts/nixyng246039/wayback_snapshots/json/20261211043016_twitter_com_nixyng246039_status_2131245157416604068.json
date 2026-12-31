@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2130984009476030916",
+    "created_at": "2026-12-11T04:30:16.000Z",
+    "display_text_range": [
+      11,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T05:30:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131245157416604068"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2109664797616922624",
+          "start": 0,
+          "username": "konakoaaa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131245157416604068",
+    "in_reply_to_user_id": "2109664797616922624",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130984009476030916",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@konakoaaa 你装你妈的臭比"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1306,
+        "media_key": "3_2130983998537248768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZLGp_7asAAe2tB.jpg",
+        "width": 348
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2130984009476030916",
+        "created_at": "2026-12-11T04:30:16.000Z",
+        "display_text_range": [
+          11,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T05:30:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131245157416604068"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2109664797616922624",
+              "start": 0,
+              "username": "konakoaaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131245157416604068",
+        "in_reply_to_user_id": "2109664797616922624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130984009476030916",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@konakoaaa 你装你妈的臭比"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130983998537248768"
+          ]
+        },
+        "author_id": "2109664797616922624",
+        "conversation_id": "2130984009476030916",
+        "created_at": "2026-12-10T11:12:34.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T12:12:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130984009476030916"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YFlYZEjfNr",
+              "end": 23,
+              "expanded_url": "https://x.com/konakoaaa/status/2130984009476030916/photo/1",
+              "media_key": "3_2130983998537248768",
+              "start": 0,
+              "url": "https://t.co/YFlYZEjfNr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130984009476030916",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2130983998537248768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 999,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/YFlYZEjfNr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2131245157416604068",
+        "name": "西南全球减速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 924,
+          "following_count": 883,
+          "like_count": 17978,
+          "listed_count": 0,
+          "media_count": 227,
+          "tweet_count": 6635
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-12T15:19:09.000Z",
+        "description": "od自伤内容\n咳咳@shashatsi7",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 9,
+                "username": "shashatsi7"
+              }
+            ]
+          }
+        },
+        "id": "2109664797616922624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130985445265961024",
+        "name": "炸玉8！代目",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2109664797616922624/1791818428",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109665346114424832/62CjYBtO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 699,
+          "following_count": 310,
+          "like_count": 2776,
+          "listed_count": 2,
+          "media_count": 48,
+          "tweet_count": 1435
+        },
+        "url": "",
+        "username": "konakoaaa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

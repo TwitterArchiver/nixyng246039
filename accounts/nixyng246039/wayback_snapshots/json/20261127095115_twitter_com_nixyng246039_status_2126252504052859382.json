@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125913164454019072"
+      ],
+      "media_source_tweet_id": [
+        "2125913170430792048"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "conversation_id": "2126252504052859382",
+    "created_at": "2026-11-27T09:51:15.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T10:51:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126252504052859382"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2042157093147340800",
+          "start": 3,
+          "username": "hakune_000"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/uiS85qRjfh",
+          "end": 51,
+          "expanded_url": "https://x.com/hakune_000/status/2125913170430792048/photo/1",
+          "media_key": "3_2125913164454019072",
+          "start": 28,
+          "url": "https://t.co/uiS85qRjfh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126252504052859382",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2125913164454019072"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 440
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125913170430792048",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hakune_000: 貝印目印キーホルダー！ https://t.co/uiS85qRjfh"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125913164454019072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDCwm6bwAAIEwO.jpg",
+        "width": 1449
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125913164454019072"
+          ],
+          "media_source_tweet_id": [
+            "2125913170430792048"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "conversation_id": "2126252504052859382",
+        "created_at": "2026-11-27T09:51:15.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:51:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126252504052859382"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2042157093147340800",
+              "start": 3,
+              "username": "hakune_000"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/uiS85qRjfh",
+              "end": 51,
+              "expanded_url": "https://x.com/hakune_000/status/2125913170430792048/photo/1",
+              "media_key": "3_2125913164454019072",
+              "start": 28,
+              "url": "https://t.co/uiS85qRjfh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126252504052859382",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125913164454019072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 440
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125913170430792048",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hakune_000: 貝印目印キーホルダー！ https://t.co/uiS85qRjfh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125913164454019072"
+          ]
+        },
+        "author_id": "2042157093147340800",
+        "conversation_id": "2125913170430792048",
+        "created_at": "2026-11-26T11:22:52.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T12:22:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125913170430792048"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uiS85qRjfh",
+              "end": 35,
+              "expanded_url": "https://x.com/hakune_000/status/2125913170430792048/photo/1",
+              "media_key": "3_2125913164454019072",
+              "start": 12,
+              "url": "https://t.co/uiS85qRjfh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125913170430792048",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125913164454019072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 224,
+          "impression_count": 23856,
+          "like_count": 3624,
+          "quote_count": 16,
+          "reply_count": 5,
+          "retweet_count": 440
+        },
+        "reply_settings": "everyone",
+        "text": "貝印目印キーホルダー！ https://t.co/uiS85qRjfh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2126252504052859382",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 799,
+          "following_count": 825,
+          "like_count": 16659,
+          "listed_count": 0,
+          "media_count": 195,
+          "tweet_count": 5931
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-09T08:26:29.000Z",
+        "description": "絵や曲など！！やってます(ᐡᴗ ̫ ᴗᐡ)\n脆い可愛さ目指して日々がんばってるふりしてます",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@%E3%81%AF%E3%…",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@%E3%81%AF%E3%81%8F%E3%81%AD-y7p",
+                "start": 0,
+                "url": "https://t.co/HLsBLByoW0"
+              }
+            ]
+          }
+        },
+        "id": "2042157093147340800",
+        "is_identity_verified": false,
+        "location": "棺桶",
+        "most_recent_tweet_id": "2125984710581166466",
+        "name": "吐くね",
+        "pinned_tweet_id": "2043657545500475619",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2042157093147340800/1775954592",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049294715858931712/yYzn61As_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 744,
+          "following_count": 60,
+          "like_count": 4512,
+          "listed_count": 2,
+          "media_count": 91,
+          "tweet_count": 543
+        },
+        "url": "https://t.co/HLsBLByoW0",
+        "username": "hakune_000",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

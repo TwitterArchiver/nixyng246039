@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130229936862715905"
+      ],
+      "media_source_tweet_id": [
+        "2130229944001446292"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "conversation_id": "2130404561785627022",
+    "created_at": "2026-12-08T20:50:03.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T21:50:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130404561785627022"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1864683364089028608",
+          "start": 3,
+          "username": "qaq_gako7"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dSVZBUfGmr",
+          "end": 43,
+          "expanded_url": "https://x.com/qaq_gako7/status/2130229944001446292/photo/1",
+          "media_key": "3_2130229936862715905",
+          "start": 20,
+          "url": "https://t.co/dSVZBUfGmr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130404561785627022",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2130229936862715905"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130229944001446292",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @qaq_gako7: 你们赢了 https://t.co/dSVZBUfGmr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1260,
+        "media_key": "3_2130229936862715905",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZAY11Sa4AEjnhs.jpg",
+        "width": 1289
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130229936862715905"
+          ],
+          "media_source_tweet_id": [
+            "2130229944001446292"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "conversation_id": "2130404561785627022",
+        "created_at": "2026-12-08T20:50:03.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T21:50:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130404561785627022"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1864683364089028608",
+              "start": 3,
+              "username": "qaq_gako7"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dSVZBUfGmr",
+              "end": 43,
+              "expanded_url": "https://x.com/qaq_gako7/status/2130229944001446292/photo/1",
+              "media_key": "3_2130229936862715905",
+              "start": 20,
+              "url": "https://t.co/dSVZBUfGmr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130404561785627022",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130229936862715905"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130229944001446292",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @qaq_gako7: 你们赢了 https://t.co/dSVZBUfGmr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130229936862715905"
+          ]
+        },
+        "author_id": "1864683364089028608",
+        "conversation_id": "2130229944001446292",
+        "created_at": "2026-12-08T09:16:11.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T10:16:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130229944001446292"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dSVZBUfGmr",
+              "end": 28,
+              "expanded_url": "https://x.com/qaq_gako7/status/2130229944001446292/photo/1",
+              "media_key": "3_2130229936862715905",
+              "start": 5,
+              "url": "https://t.co/dSVZBUfGmr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130229944001446292",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130229936862715905"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1557,
+          "like_count": 61,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "你们赢了 https://t.co/dSVZBUfGmr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2130404561785627022",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 909,
+          "following_count": 870,
+          "like_count": 17860,
+          "listed_count": 0,
+          "media_count": 221,
+          "tweet_count": 6551
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-05T14:48:58.000Z",
+        "description": "07｜INFP｜💊🔪🩸｜叫我小七！\n🇭🇰🇨🇳🇬🇧🇯🇵OK｜稍微🇰🇷🇪🇸\n欢迎同类互fo一起玩喵🏳️‍⚧️🏳️‍🌈｜会查成分\n匿名⬇️\nhttps://t.co/Tc7shRCbyd",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gakoo77",
+                "end": 90,
+                "expanded_url": "https://ngl.link/gakoo77",
+                "start": 67,
+                "url": "https://t.co/Tc7shRCbyd"
+              }
+            ]
+          }
+        },
+        "id": "1864683364089028608",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2130342970729923021",
+        "name": "七",
+        "pinned_tweet_id": "2125296811783172360",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1864683364089028608/1795303292",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129254420986679296/D6gOlHfM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 501,
+          "following_count": 290,
+          "like_count": 3359,
+          "listed_count": 0,
+          "media_count": 66,
+          "tweet_count": 766
+        },
+        "url": "",
+        "username": "qaq_gako7",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2129746488620433751",
+    "created_at": "2026-12-08T19:13:39.000Z",
+    "display_text_range": [
+      15,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T20:13:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130380301830651943"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2031216746502533120",
+          "start": 0,
+          "username": "Oyama_Journal"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130380301830651943",
+    "in_reply_to_user_id": "2031216746502533120",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129746488620433751",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Oyama_Journal 幸好我的朋友全部都是一群文青病惨比"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2129746488620433751",
+        "created_at": "2026-12-08T19:13:39.000Z",
+        "display_text_range": [
+          15,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T20:13:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130380301830651943"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2031216746502533120",
+              "start": 0,
+              "username": "Oyama_Journal"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130380301830651943",
+        "in_reply_to_user_id": "2031216746502533120",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129746488620433751",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Oyama_Journal 幸好我的朋友全部都是一群文青病惨比"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2031216746502533120",
+        "conversation_id": "2129746488620433751",
+        "created_at": "2026-12-07T01:15:06.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T02:15:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129746488620433751"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129746488620433751",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 7675,
+          "like_count": 214,
+          "quote_count": 2,
+          "reply_count": 18,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "共享欧弟这个秘密的朋友才是真朋友"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2130380301830651943",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 908,
+          "following_count": 868,
+          "like_count": 17777,
+          "listed_count": 0,
+          "media_count": 221,
+          "tweet_count": 6510
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-10T03:53:28.000Z",
+        "description": "📚以禁毒、法律教育及损害减少 （harm reduction）为目的，通过非世俗及去道德的理念，追求真实的知识\n与反馈。\n\nTg频道\nhttps://t.co/hA2mF2O8UY\nDc交流群\nhttps://t.co/LUyYiEXLXn\n\n提问箱在「网址」那里",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/OyamaJournal",
+                "end": 90,
+                "expanded_url": "http://t.me/OyamaJournal",
+                "start": 67,
+                "url": "https://t.co/hA2mF2O8UY"
+              },
+              {
+                "display_url": "discord.gg/XmNt8AXCEb",
+                "end": 120,
+                "expanded_url": "http://discord.gg/XmNt8AXCEb",
+                "start": 97,
+                "url": "https://t.co/LUyYiEXLXn"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/oyama_journal",
+                "end": 23,
+                "expanded_url": "https://ngl.link/oyama_journal",
+                "start": 0,
+                "url": "https://t.co/Sfk3xJ2Br8"
+              }
+            ]
+          }
+        },
+        "id": "2031216746502533120",
+        "is_identity_verified": false,
+        "location": "在你心中",
+        "most_recent_tweet_id": "2130284481768800592",
+        "name": "+.Oyama Journal.+",
+        "pinned_tweet_id": "2126488290450972784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031216746502533120/1795957147",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129517972670849026/DkxaB0pO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5436,
+          "following_count": 7495,
+          "like_count": 1794,
+          "listed_count": 7,
+          "media_count": 78,
+          "tweet_count": 1806
+        },
+        "url": "https://t.co/Sfk3xJ2Br8",
+        "username": "Oyama_Journal",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

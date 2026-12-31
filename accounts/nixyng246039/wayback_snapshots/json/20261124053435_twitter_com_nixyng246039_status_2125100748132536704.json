@@ -1,0 +1,363 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2124868160398802945"
+      ],
+      "media_source_tweet_id": [
+        "2124868299502792754"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2125100748132536704",
+    "created_at": "2026-11-24T05:34:35.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T06:34:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125100748132536704"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2082181614822735872",
+          "start": 3,
+          "username": "Hashi_988"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/eaKRurRMcU",
+          "end": 38,
+          "expanded_url": "https://x.com/Hashi_988/status/2124868299502792754/video/1",
+          "media_key": "13_2124868160398802945",
+          "start": 15,
+          "url": "https://t.co/eaKRurRMcU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125100748132536704",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2124868160398802945"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 18
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124868299502792754",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Hashi_988: https://t.co/eaKRurRMcU"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 23730,
+        "height": 960,
+        "media_key": "13_2124868160398802945",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124868160398802945/img/KKLNQcXrxiUMb8XD.jpg",
+        "public_metrics": {
+          "view_count": 2034
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124868160398802945/vid/avc1/320x568/OrCIjcxE1JMaljDG.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124868160398802945/vid/avc1/480x852/r7sPnKA2p0AJjD7D.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124868160398802945/vid/avc1/540x960/YB9W7Xrg75PBE4nZ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124868160398802945/pl/cyliIN6gcrVHs1Ch.m3u8?v=2db"
+          }
+        ],
+        "width": 540
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124868160398802945"
+          ],
+          "media_source_tweet_id": [
+            "2124868299502792754"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125100748132536704",
+        "created_at": "2026-11-24T05:34:35.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T06:34:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125100748132536704"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2082181614822735872",
+              "start": 3,
+              "username": "Hashi_988"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/eaKRurRMcU",
+              "end": 38,
+              "expanded_url": "https://x.com/Hashi_988/status/2124868299502792754/video/1",
+              "media_key": "13_2124868160398802945",
+              "start": 15,
+              "url": "https://t.co/eaKRurRMcU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125100748132536704",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2124868160398802945"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 18
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124868299502792754",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Hashi_988: https://t.co/eaKRurRMcU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124868160398802945"
+          ]
+        },
+        "author_id": "2082181614822735872",
+        "conversation_id": "2124868299502792754",
+        "created_at": "2026-11-23T14:10:55.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T15:10:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124868299502792754"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eaKRurRMcU",
+              "end": 23,
+              "expanded_url": "https://x.com/Hashi_988/status/2124868299502792754/video/1",
+              "media_key": "13_2124868160398802945",
+              "start": 0,
+              "url": "https://t.co/eaKRurRMcU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124868299502792754",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2124868160398802945"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 3273,
+          "like_count": 110,
+          "quote_count": 2,
+          "reply_count": 3,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/eaKRurRMcU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2125100748132536704",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2117406164858347529",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 778,
+          "following_count": 799,
+          "like_count": 15779,
+          "listed_count": 0,
+          "media_count": 185,
+          "tweet_count": 5683
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-28T19:11:27.000Z",
+        "description": "any pronouns\nNever see me again\n→@breakcoreWTF 1k7fo已坠机",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 33,
+                "username": "breakcoreWTF"
+              }
+            ]
+          }
+        },
+        "id": "2082181614822735872",
+        "is_identity_verified": false,
+        "location": "(:3っ )っ",
+        "most_recent_tweet_id": "2125059672847822873",
+        "name": "箸#二世",
+        "pinned_tweet_id": "2123481707718606972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082181614822735872/1788643934",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116948579411808256/XrPlIqki_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 397,
+          "following_count": 245,
+          "like_count": 13634,
+          "listed_count": 1,
+          "media_count": 162,
+          "tweet_count": 2780
+        },
+        "url": "",
+        "username": "Hashi_988",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

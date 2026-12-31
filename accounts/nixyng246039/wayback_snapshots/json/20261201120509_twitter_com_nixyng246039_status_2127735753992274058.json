@@ -1,0 +1,360 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127136361622999040"
+      ],
+      "media_source_tweet_id": [
+        "2127136367285330136"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "conversation_id": "2127735753992274058",
+    "created_at": "2026-12-01T12:05:09.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T13:05:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127735753992274058"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2078387653154938880",
+          "start": 3,
+          "username": "xe7gomi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/tms9utTO7l",
+          "end": 44,
+          "expanded_url": "https://x.com/xe7gomi/status/2127136367285330136/photo/1",
+          "media_key": "3_2127136361622999040",
+          "start": 21,
+          "url": "https://t.co/tms9utTO7l"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127735753992274058",
+    "lang": "ko",
+    "media_metadata": [
+      {
+        "media_key": "3_2127136361622999040"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 837
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127136367285330136",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xe7gomi: 그날의 연구소 https://t.co/tms9utTO7l"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2127136361622999040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYUbQDdbEAA03No.jpg",
+        "width": 436
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127136361614565377",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYUbQDbaYAE8_x-.jpg",
+        "width": 436
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127136361543299072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYUbQDKa8AAoZfY.jpg",
+        "width": 436
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127136361614639104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYUbQDbbgAAsGb8.jpg",
+        "width": 436
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127136361622999040"
+          ],
+          "media_source_tweet_id": [
+            "2127136367285330136"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "conversation_id": "2127735753992274058",
+        "created_at": "2026-12-01T12:05:09.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T13:05:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127735753992274058"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2078387653154938880",
+              "start": 3,
+              "username": "xe7gomi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/tms9utTO7l",
+              "end": 44,
+              "expanded_url": "https://x.com/xe7gomi/status/2127136367285330136/photo/1",
+              "media_key": "3_2127136361622999040",
+              "start": 21,
+              "url": "https://t.co/tms9utTO7l"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127735753992274058",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2127136361622999040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 837
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127136367285330136",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xe7gomi: 그날의 연구소 https://t.co/tms9utTO7l"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127136361622999040",
+            "3_2127136361614565377",
+            "3_2127136361543299072",
+            "3_2127136361614639104"
+          ]
+        },
+        "author_id": "2078387653154938880",
+        "conversation_id": "2127136367285330136",
+        "created_at": "2026-11-29T20:23:24.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T21:23:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127136367285330136"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tms9utTO7l",
+              "end": 31,
+              "expanded_url": "https://x.com/xe7gomi/status/2127136367285330136/photo/1",
+              "media_key": "3_2127136361622999040",
+              "start": 8,
+              "url": "https://t.co/tms9utTO7l"
+            },
+            {
+              "display_url": "pic.x.com/tms9utTO7l",
+              "end": 31,
+              "expanded_url": "https://x.com/xe7gomi/status/2127136367285330136/photo/2",
+              "media_key": "3_2127136361614565377",
+              "start": 8,
+              "url": "https://t.co/tms9utTO7l"
+            },
+            {
+              "display_url": "pic.x.com/tms9utTO7l",
+              "end": 31,
+              "expanded_url": "https://x.com/xe7gomi/status/2127136367285330136/photo/3",
+              "media_key": "3_2127136361543299072",
+              "start": 8,
+              "url": "https://t.co/tms9utTO7l"
+            },
+            {
+              "display_url": "pic.x.com/tms9utTO7l",
+              "end": 31,
+              "expanded_url": "https://x.com/xe7gomi/status/2127136367285330136/photo/4",
+              "media_key": "3_2127136361614639104",
+              "start": 8,
+              "url": "https://t.co/tms9utTO7l"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127136367285330136",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2127136361622999040"
+          },
+          {
+            "media_key": "3_2127136361614565377"
+          },
+          {
+            "media_key": "3_2127136361543299072"
+          },
+          {
+            "media_key": "3_2127136361614639104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 351,
+          "impression_count": 40602,
+          "like_count": 1997,
+          "quote_count": 130,
+          "reply_count": 0,
+          "retweet_count": 837
+        },
+        "reply_settings": "everyone",
+        "text": "그날의 연구소 https://t.co/tms9utTO7l"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2127735753992274058",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 842,
+          "following_count": 817,
+          "like_count": 16925,
+          "listed_count": 0,
+          "media_count": 200,
+          "tweet_count": 6033
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-18T07:54:16.000Z",
+        "description": "지금 환자분에게는 응급 A-men이 필요하세요",
+        "id": "2078387653154938880",
+        "is_identity_verified": false,
+        "location": "꽃집",
+        "most_recent_tweet_id": "2127369941905203337",
+        "name": "폐곰",
+        "pinned_tweet_id": "2101387529694138764",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2078387653154938880/1788554345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125652224638615552/upPAJr61_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 173,
+          "following_count": 13,
+          "like_count": 337,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 635
+        },
+        "url": "",
+        "username": "xe7gomi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

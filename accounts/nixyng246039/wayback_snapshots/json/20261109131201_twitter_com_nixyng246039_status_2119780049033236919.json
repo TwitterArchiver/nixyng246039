@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2119780049033236919",
+    "created_at": "2026-11-09T13:12:01.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T14:12:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119780049033236919"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2010190899989622786",
+          "start": 3,
+          "username": "dddw520123"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119780049033236919",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 559
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119009093478420763",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dddw520123: 我最愚蠢的行为：总是喜欢偷偷去看影响自己情绪的东西"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2119780049033236919",
+        "created_at": "2026-11-09T13:12:01.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T14:12:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119780049033236919"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2010190899989622786",
+              "start": 3,
+              "username": "dddw520123"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119780049033236919",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 559
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119009093478420763",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dddw520123: 我最愚蠢的行为：总是喜欢偷偷去看影响自己情绪的东西"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2010190899989622786",
+        "conversation_id": "2119009093478420763",
+        "created_at": "2026-11-07T10:08:31.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T11:08:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119009093478420763"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119009093478420763",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 66,
+          "impression_count": 67941,
+          "like_count": 3828,
+          "quote_count": 45,
+          "reply_count": 110,
+          "retweet_count": 559
+        },
+        "reply_settings": "everyone",
+        "text": "我最愚蠢的行为：总是喜欢偷偷去看影响自己情绪的东西"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2119780049033236919",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2117406164858347529",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 725,
+          "following_count": 803,
+          "like_count": 15576,
+          "listed_count": 0,
+          "media_count": 178,
+          "tweet_count": 5606
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-11T03:24:04.000Z",
+        "description": "我就是个蛋，别跟蛋计较\n生活号互关＋@kkz0721\n文案可以拿 大部分都是自己找的 谢谢你们的喜欢！\n猎奇提问环节：https://t.co/xVvbNkC7tP",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 18,
+                "username": "kkz0721"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/dd46468",
+                "end": 82,
+                "expanded_url": "https://ngl.link/dd46468",
+                "start": 59,
+                "url": "https://t.co/xVvbNkC7tP"
+              }
+            ]
+          }
+        },
+        "id": "2010190899989622786",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119239402862117159",
+        "name": "蛋蛋",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2010190899989622786/1768103185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110767188298878981/11mjxVQI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 643,
+          "following_count": 24,
+          "like_count": 206,
+          "listed_count": 2,
+          "media_count": 27,
+          "tweet_count": 350
+        },
+        "url": "",
+        "username": "dddw520123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

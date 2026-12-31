@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2134941968203706736",
+    "created_at": "2026-12-22T03:58:41.000Z",
+    "display_text_range": [
+      23,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T04:58:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135223473228378603"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2110297897925533696",
+          "start": 0,
+          "username": "puruizhishen"
+        },
+        {
+          "end": 22,
+          "id": "1559704076681588736",
+          "start": 14,
+          "username": "4get_m3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135223473228378603",
+    "in_reply_to_user_id": "2110297897925533696",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134941968203706736",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@puruizhishen @4get_m3 蹲蹲！"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10976,
+        "height": 1280,
+        "media_key": "13_2134941853128818688",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2134941853128818688/img/oKDNlvhizVnI_ZUS.jpg",
+        "public_metrics": {
+          "view_count": 1057
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134941853128818688/vid/avc1/320x568/lJ3kTh3gmrJOrMDN.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134941853128818688/vid/avc1/480x852/ipw1jkz6k6q75UP1.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134941853128818688/vid/avc1/720x1280/5fkdeNL_ZapOzrDz.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2134941853128818688/pl/RYH7s_KbbDzwhsJs.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2134941968203706736",
+        "created_at": "2026-12-22T03:58:41.000Z",
+        "display_text_range": [
+          23,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T04:58:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135223473228378603"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2110297897925533696",
+              "start": 0,
+              "username": "puruizhishen"
+            },
+            {
+              "end": 22,
+              "id": "1559704076681588736",
+              "start": 14,
+              "username": "4get_m3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135223473228378603",
+        "in_reply_to_user_id": "2110297897925533696",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134941968203706736",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@puruizhishen @4get_m3 蹲蹲！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2134941853128818688"
+          ]
+        },
+        "author_id": "2110297897925533696",
+        "conversation_id": "2134941968203706736",
+        "created_at": "2026-12-21T09:20:05.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T10:20:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134941968203706736"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CZItOvHuc8",
+              "end": 156,
+              "expanded_url": "https://x.com/puruizhishen/status/2134941968203706736/video/1",
+              "media_key": "13_2134941853128818688",
+              "start": 133,
+              "url": "https://t.co/CZItOvHuc8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134941968203706736",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2134941853128818688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 3200,
+          "like_count": 136,
+          "quote_count": 0,
+          "reply_count": 120,
+          "retweet_count": 117
+        },
+        "reply_settings": "everyone",
+        "text": "宝宝们老抽奖掉了现在重新开\n活动预告23号会通知一个重大活动大家可以蹲蹲了\n给大家过一个开开心心的平安夜\n活动通知可以加主页✈️群或者🐧会有通知活动奖励\n一等奖：愈美3盒\n二等奖：愈美2盒\n三等奖：愈美1盒\n参与条件点赞评论 转帖\n24日我会在评论区随机抽取幸运儿 https://t.co/CZItOvHuc8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2135223473228378603",
+        "name": "西南全球减速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 954,
+          "following_count": 910,
+          "like_count": 18821,
+          "listed_count": 0,
+          "media_count": 241,
+          "tweet_count": 6950
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-14T09:14:26.000Z",
+        "description": "下单🐧 2740768411\n下单✈️ https://t.co/3OuznIkC21群聊\n愈美🌽零售28-30普瑞🍊零售60-65\n走量🌽最低18.5普瑞🍊45全网最低",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+tfjA5_YUEWg5Y…",
+                "end": 43,
+                "expanded_url": "https://t.me/+tfjA5_YUEWg5YjM1",
+                "start": 20,
+                "url": "https://t.co/3OuznIkC21"
+              }
+            ]
+          }
+        },
+        "id": "2110297897925533696",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2135083969834303823",
+        "name": "普瑞神🌽普瑞在售（平安夜会有活动23日公开）",
+        "pinned_tweet_id": "2134622227605926243",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2134607311188733952/TkqkQ_45_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 206,
+          "following_count": 92,
+          "like_count": 159,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 51
+        },
+        "url": "",
+        "username": "puruizhishen",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-17T00:50:21.000Z",
+        "description": "🇨🇳｜09｜♀｜日本語が苦手です、無言フオロ一失礼します🙇🏻‍♀️",
+        "id": "1559704076681588736",
+        "is_identity_verified": false,
+        "location": "いつもそばにいるよ",
+        "most_recent_tweet_id": "2135210932070662598",
+        "name": "ْ",
+        "pinned_tweet_id": "1957014657098780847",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1559704076681588736/1750489364",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118579515207090176/JdAStnYN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 83,
+          "following_count": 536,
+          "like_count": 383,
+          "listed_count": 0,
+          "media_count": 43,
+          "tweet_count": 461
+        },
+        "url": "",
+        "username": "4get_m3",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

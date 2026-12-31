@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2130355280785686920",
+    "created_at": "2026-12-09T08:26:58.000Z",
+    "display_text_range": [
+      14,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T09:26:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130579948717175034"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2112604091545444353",
+          "start": 0,
+          "username": "Yumeoibito67"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130579948717175034",
+    "in_reply_to_user_id": "2112604091545444353",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130496405571874960",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yumeoibito67 卧槽！不早说原来是这样"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2130355280785686920",
+        "created_at": "2026-12-09T08:26:58.000Z",
+        "display_text_range": [
+          14,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T09:26:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130579948717175034"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2112604091545444353",
+              "start": 0,
+              "username": "Yumeoibito67"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130579948717175034",
+        "in_reply_to_user_id": "2112604091545444353",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130496405571874960",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yumeoibito67 卧槽！不早说原来是这样"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2112604091545444353",
+        "conversation_id": "2130355280785686920",
+        "created_at": "2026-12-09T02:55:00.000Z",
+        "display_text_range": [
+          14,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T03:55:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130496405571874960"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1720098116601532416",
+              "start": 0,
+              "username": "nixyng246039"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130496405571874960",
+        "in_reply_to_user_id": "1720098116601532416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 22,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130355280785686920",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nixyng246039 西南姐姐。你可以。吃肯德基。疯狂疯狂星期四"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2130579948717175034",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 915,
+          "following_count": 872,
+          "like_count": 17871,
+          "listed_count": 0,
+          "media_count": 221,
+          "tweet_count": 6560
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-20T17:58:51.000Z",
+        "description": "大号@Yumeoibito76被炸 寻回互fo…\n＝小维|💊|🔪|非健全|顺女|友一切|不参与见证\n接白菜价纯手工米游代肝\n出售贴身原味\nqq群1124326151有审核没福利",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "Yumeoibito76"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/dBrb0T2q83"
+              }
+            ]
+          }
+        },
+        "id": "2112604091545444353",
+        "is_identity_verified": false,
+        "location": "🚪30/52/88详情看置顶",
+        "most_recent_tweet_id": "2130560938487189985",
+        "name": "维多利亚大教堂8964",
+        "pinned_tweet_id": "2120915650650812778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2112604091545444353/1795630381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115255885882970112/RD7cH7Aq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 281,
+          "following_count": 318,
+          "like_count": 4824,
+          "listed_count": 0,
+          "media_count": 90,
+          "tweet_count": 555
+        },
+        "url": "https://t.co/dBrb0T2q83",
+        "username": "Yumeoibito67",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

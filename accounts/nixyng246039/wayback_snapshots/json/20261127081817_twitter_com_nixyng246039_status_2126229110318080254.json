@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2126212348692324826",
+    "created_at": "2026-11-27T08:18:17.000Z",
+    "display_text_range": [
+      14,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T09:18:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126229110318080254"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2124721427047960576",
+          "start": 0,
+          "username": "llllovo_1221"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126229110318080254",
+    "in_reply_to_user_id": "2124721427047960576",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126226621883703658",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@llllovo_1221 后面明显是想美了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2126212348692324826",
+        "created_at": "2026-11-27T08:18:17.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:18:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126229110318080254"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2124721427047960576",
+              "start": 0,
+              "username": "llllovo_1221"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126229110318080254",
+        "in_reply_to_user_id": "2124721427047960576",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126226621883703658",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@llllovo_1221 后面明显是想美了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2124721427047960576",
+        "conversation_id": "2126212348692324826",
+        "created_at": "2026-11-27T08:08:24.000Z",
+        "display_text_range": [
+          14,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:08:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126226621883703658"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1720098116601532416",
+              "start": 0,
+              "username": "nixyng246039"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126226621883703658",
+        "in_reply_to_user_id": "1720098116601532416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126212348692324826",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nixyng246039 我在教室歌手被老师发现了，然后喊我回家给我办走读，年级主任还给我转了一千块钱"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2126229110318080254",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 796,
+          "following_count": 824,
+          "like_count": 16449,
+          "listed_count": 0,
+          "media_count": 195,
+          "tweet_count": 5887
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-23T04:30:01.000Z",
+        "description": "也许明天也许永远",
+        "id": "2124721427047960576",
+        "is_identity_verified": false,
+        "location": "活在臆想中的世界",
+        "most_recent_tweet_id": "2126228669408616721",
+        "name": "(^^)",
+        "pinned_tweet_id": "2124734956664758527",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2124721427047960576/1795410308",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126065276483735552/HYwy8oIR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9,
+          "following_count": 9,
+          "like_count": 43,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 177
+        },
+        "url": "",
+        "username": "llllovo_1221",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

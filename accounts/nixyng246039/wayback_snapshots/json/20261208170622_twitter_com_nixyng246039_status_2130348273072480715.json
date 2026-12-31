@@ -1,0 +1,212 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2130233543251161424",
+    "created_at": "2026-12-08T17:06:22.000Z",
+    "display_text_range": [
+      9,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T18:06:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130348273072480715"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2125163250828607489",
+          "start": 0,
+          "username": "0508dxm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130348273072480715",
+    "in_reply_to_user_id": "2125163250828607489",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130302543800746050",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@0508dxm 🥰🥺🥺🥺🥺"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2130302543800746050].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2130302543800746050",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2130302543800746050"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2130233543251161424",
+        "created_at": "2026-12-08T17:06:22.000Z",
+        "display_text_range": [
+          9,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T18:06:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130348273072480715"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2125163250828607489",
+              "start": 0,
+              "username": "0508dxm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130348273072480715",
+        "in_reply_to_user_id": "2125163250828607489",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130302543800746050",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0508dxm 🥰🥺🥺🥺🥺"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2130348273072480715",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 906,
+          "following_count": 868,
+          "like_count": 17713,
+          "listed_count": 0,
+          "media_count": 219,
+          "tweet_count": 6475
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-24T09:43:28.000Z",
+        "description": "巧克力/桥克力💊都回 17岁身高163 体重80斤 生理男取向男爱好男 小狗@yuda5_8964\n不提供渠道不要问我感受我所有的东西都是正规医院购买按医嘱用药\n锁推啦₌᳐･֊･₌᳐੭",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 38,
+                "username": "yuda5_8964"
+              }
+            ]
+          }
+        },
+        "id": "2125163250828607489",
+        "is_identity_verified": false,
+        "location": "距离你1.7公里",
+        "most_recent_tweet_id": "2129570024591675526",
+        "name": "蔡徐坤爱od",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2125163250828607489/1795532582",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125819816984645632/4kxekixd_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 549,
+          "following_count": 469,
+          "like_count": 1250,
+          "listed_count": 0,
+          "media_count": 47,
+          "tweet_count": 695
+        },
+        "url": "",
+        "username": "0508dxm",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

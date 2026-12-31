@@ -1,0 +1,336 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108790722027761664"
+      ],
+      "media_source_tweet_id": [
+        "2108790790835273966"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "conversation_id": "2108860796331786312",
+    "created_at": "2026-10-10T10:02:49.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T11:02:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108860796331786312"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 26,
+          "start": 12,
+          "tag": "ResidentEvilㅤ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2025573334877114368",
+          "start": 3,
+          "username": "C0dDog"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/yx8EmtbgX7",
+          "end": 63,
+          "expanded_url": "https://x.com/C0dDog/status/2108790790835273966/photo/1",
+          "media_key": "3_2108790722027761664",
+          "start": 40,
+          "url": "https://t.co/yx8EmtbgX7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108860796331786312",
+    "lang": "ko",
+    "media_metadata": [
+      {
+        "media_key": "3_2108790722027761664"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 186
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108790790835273966",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @C0dDog: #ResidentEvilㅤ \n나도 뉴비인데 어떡해 https://t.co/yx8EmtbgX7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2736,
+        "media_key": "3_2108790722027761664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUPt_SQasAAE2dB.jpg",
+        "width": 3856
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108790722027761664"
+          ],
+          "media_source_tweet_id": [
+            "2108790790835273966"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "conversation_id": "2108860796331786312",
+        "created_at": "2026-10-10T10:02:49.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T11:02:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108860796331786312"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 26,
+              "start": 12,
+              "tag": "ResidentEvilㅤ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2025573334877114368",
+              "start": 3,
+              "username": "C0dDog"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/yx8EmtbgX7",
+              "end": 63,
+              "expanded_url": "https://x.com/C0dDog/status/2108790790835273966/photo/1",
+              "media_key": "3_2108790722027761664",
+              "start": 40,
+              "url": "https://t.co/yx8EmtbgX7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108860796331786312",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2108790722027761664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 186
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108790790835273966",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @C0dDog: #ResidentEvilㅤ \n나도 뉴비인데 어떡해 https://t.co/yx8EmtbgX7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108790722027761664"
+          ]
+        },
+        "author_id": "2025573334877114368",
+        "conversation_id": "2108790790835273966",
+        "created_at": "2026-10-10T05:24:38.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T06:24:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108790790835273966"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 14,
+              "start": 0,
+              "tag": "ResidentEvilㅤ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/yx8EmtbgX7",
+              "end": 51,
+              "expanded_url": "https://x.com/C0dDog/status/2108790790835273966/photo/1",
+              "media_key": "3_2108790722027761664",
+              "start": 28,
+              "url": "https://t.co/yx8EmtbgX7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108790790835273966",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2108790722027761664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 93,
+          "impression_count": 6894,
+          "like_count": 1061,
+          "quote_count": 6,
+          "reply_count": 2,
+          "retweet_count": 186
+        },
+        "reply_settings": "everyone",
+        "text": "#ResidentEvilㅤ \n나도 뉴비인데 어떡해 https://t.co/yx8EmtbgX7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 三号机：@ovolook215 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              },
+              {
+                "end": 47,
+                "start": 36,
+                "username": "ovolook215"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2108860796331786312",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2087220625345847710",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 697,
+          "following_count": 884,
+          "like_count": 14889,
+          "listed_count": 0,
+          "media_count": 147,
+          "tweet_count": 5197
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-22T14:08:23.000Z",
+        "description": "장르방랑자 🔞 수줍음이 많아요 🐙 @ImNotLoser_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 19,
+                "username": "ImNotLoser_"
+              }
+            ]
+          }
+        },
+        "id": "2025573334877114368",
+        "is_identity_verified": false,
+        "location": "성인 여성 / H: 모기",
+        "most_recent_tweet_id": "2108837709104234616",
+        "name": "콜끼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025573334877114368/1781793276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025573740869029888/8kZgxUI4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2749,
+          "following_count": 70,
+          "like_count": 9277,
+          "listed_count": 3,
+          "media_count": 139,
+          "tweet_count": 922
+        },
+        "url": "",
+        "username": "C0dDog",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

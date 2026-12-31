@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117022755837100033"
+      ],
+      "media_source_tweet_id": [
+        "2117022761713365446"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2117098296149958797",
+    "created_at": "2026-11-02T03:35:42.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T04:35:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117098296149958797"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2040012390930972672",
+          "start": 3,
+          "username": "raincandyzu_u"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qbrbnPxHRt",
+          "end": 42,
+          "expanded_url": "https://x.com/raincandyzu_u/status/2117022761713365446/photo/1",
+          "media_key": "3_2117022755837100033",
+          "start": 19,
+          "url": "https://t.co/qbrbnPxHRt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117098296149958797",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2117022755837100033"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 451
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117022761713365446",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @raincandyzu_u: https://t.co/qbrbnPxHRt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 675,
+        "media_key": "3_2117022755837100033",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWEs-t8WwAEVvyS.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117022755837100033"
+          ],
+          "media_source_tweet_id": [
+            "2117022761713365446"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117098296149958797",
+        "created_at": "2026-11-02T03:35:42.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T04:35:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117098296149958797"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2040012390930972672",
+              "start": 3,
+              "username": "raincandyzu_u"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qbrbnPxHRt",
+              "end": 42,
+              "expanded_url": "https://x.com/raincandyzu_u/status/2117022761713365446/photo/1",
+              "media_key": "3_2117022755837100033",
+              "start": 19,
+              "url": "https://t.co/qbrbnPxHRt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117098296149958797",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2117022755837100033"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 451
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117022761713365446",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @raincandyzu_u: https://t.co/qbrbnPxHRt"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117022755837100033"
+          ]
+        },
+        "author_id": "2040012390930972672",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117022761713365446",
+        "created_at": "2026-11-01T22:35:33.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T23:35:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117022761713365446"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qbrbnPxHRt",
+              "end": 23,
+              "expanded_url": "https://x.com/raincandyzu_u/status/2117022761713365446/photo/1",
+              "media_key": "3_2117022755837100033",
+              "start": 0,
+              "url": "https://t.co/qbrbnPxHRt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117022761713365446",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2117022755837100033"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 195,
+          "impression_count": 12212,
+          "like_count": 2319,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 451
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "https://t.co/qbrbnPxHRt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2117098296149958797",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2087220625345847710",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 730,
+          "following_count": 799,
+          "like_count": 15481,
+          "listed_count": 0,
+          "media_count": 178,
+          "tweet_count": 5545
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-03T10:24:12.000Z",
+        "description": "your angel 𖹭",
+        "id": "2040012390930972672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117022822396764211",
+        "name": "☁️ ρυρ zᶻ",
+        "pinned_tweet_id": "2115521106706620740",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040012390930972672/1784790789",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094072924655267840/vaOo08sN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2212,
+          "following_count": 280,
+          "like_count": 15297,
+          "listed_count": 8,
+          "media_count": 514,
+          "tweet_count": 9780
+        },
+        "url": "",
+        "username": "raincandyzu_u",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

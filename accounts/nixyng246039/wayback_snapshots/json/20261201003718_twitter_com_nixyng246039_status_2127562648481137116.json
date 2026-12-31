@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2127451992259792896"
+      ],
+      "media_source_tweet_id": [
+        "2127452011536818420"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "conversation_id": "2127562648481137116",
+    "created_at": "2026-12-01T00:37:18.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T01:37:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127562648481137116"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2053366838248259584",
+          "start": 3,
+          "username": "Cassie2meqwq"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/5BfvOeiLEM",
+          "end": 55,
+          "expanded_url": "https://x.com/Cassie2meqwq/status/2127452011536818420/video/1",
+          "media_key": "13_2127451992259792896",
+          "start": 32,
+          "url": "https://t.co/5BfvOeiLEM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127562648481137116",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2127451992259792896"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127452011536818420",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Cassie2meqwq: 哼哼🥱这个在等对象洗澡的我 https://t.co/5BfvOeiLEM"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 1666,
+        "height": 682,
+        "media_key": "13_2127451992259792896",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127451992259792896/img/ZD5vi94qnD8NnpIZ.jpg",
+        "public_metrics": {
+          "view_count": 13
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127451992259792896/vid/avc1/320x426/7XTgB4revdfPRv5S.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127451992259792896/vid/avc1/512x682/MaYoDv9GNG9C3K5P.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2127451992259792896/pl/3rtphX7gfmRkgnSS.m3u8"
+          }
+        ],
+        "width": 512
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127451992259792896"
+          ],
+          "media_source_tweet_id": [
+            "2127452011536818420"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "conversation_id": "2127562648481137116",
+        "created_at": "2026-12-01T00:37:18.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T01:37:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127562648481137116"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2053366838248259584",
+              "start": 3,
+              "username": "Cassie2meqwq"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5BfvOeiLEM",
+              "end": 55,
+              "expanded_url": "https://x.com/Cassie2meqwq/status/2127452011536818420/video/1",
+              "media_key": "13_2127451992259792896",
+              "start": 32,
+              "url": "https://t.co/5BfvOeiLEM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127562648481137116",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2127451992259792896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127452011536818420",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Cassie2meqwq: 哼哼🥱这个在等对象洗澡的我 https://t.co/5BfvOeiLEM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127451992259792896"
+          ]
+        },
+        "author_id": "2053366838248259584",
+        "conversation_id": "2127452011536818420",
+        "created_at": "2026-11-30T17:17:40.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T18:17:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127452011536818420"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5BfvOeiLEM",
+              "end": 37,
+              "expanded_url": "https://x.com/Cassie2meqwq/status/2127452011536818420/video/1",
+              "media_key": "13_2127451992259792896",
+              "start": 14,
+              "url": "https://t.co/5BfvOeiLEM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127452011536818420",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2127451992259792896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 74,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "哼哼🥱这个在等对象洗澡的我 https://t.co/5BfvOeiLEM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2127562648481137116",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 843,
+          "following_count": 818,
+          "like_count": 16913,
+          "listed_count": 0,
+          "media_count": 199,
+          "tweet_count": 6025
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T06:50:59.000Z",
+        "description": "| 已成年| BPD | OVERDOSE | BISEXUAL | 文青病｜语言是 中韩英|查成分互fo \n号主精神病，自私自利，为发言致歉，爱你们",
+        "id": "2053366838248259584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127464335987396976",
+        "name": "丢掉那些药",
+        "pinned_tweet_id": "2057485786535313415",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053366838248259584/1779364146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057427639531638786/4bR3vvpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 190,
+          "following_count": 184,
+          "like_count": 674,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 931
+        },
+        "url": "",
+        "username": "Cassie2meqwq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125865174905303040"
+      ],
+      "media_source_tweet_id": [
+        "2125865180882202784"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "conversation_id": "2126255360021504141",
+    "created_at": "2026-11-27T10:02:36.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T11:02:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126255360021504141"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1938359056030437379",
+          "start": 3,
+          "username": "fk66664"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/i9Ky1SkaiV",
+          "end": 41,
+          "expanded_url": "https://x.com/fk66664/status/2125865180882202784/photo/1",
+          "media_key": "3_2125865174905303040",
+          "start": 18,
+          "url": "https://t.co/i9Ky1SkaiV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126255360021504141",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2125865174905303040"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 286
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125865180882202784",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @fk66664: 亜細亜組 https://t.co/i9Ky1SkaiV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1382,
+        "media_key": "3_2125865174905303040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYCXHP6asAAC1cF.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125865174905303040"
+          ],
+          "media_source_tweet_id": [
+            "2125865180882202784"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "conversation_id": "2126255360021504141",
+        "created_at": "2026-11-27T10:02:36.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T11:02:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126255360021504141"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1938359056030437379",
+              "start": 3,
+              "username": "fk66664"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/i9Ky1SkaiV",
+              "end": 41,
+              "expanded_url": "https://x.com/fk66664/status/2125865180882202784/photo/1",
+              "media_key": "3_2125865174905303040",
+              "start": 18,
+              "url": "https://t.co/i9Ky1SkaiV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126255360021504141",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125865174905303040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 286
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125865180882202784",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @fk66664: 亜細亜組 https://t.co/i9Ky1SkaiV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125865174905303040"
+          ]
+        },
+        "author_id": "1938359056030437379",
+        "conversation_id": "2125865180882202784",
+        "created_at": "2026-11-26T08:12:10.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T09:12:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125865180882202784"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/i9Ky1SkaiV",
+              "end": 28,
+              "expanded_url": "https://x.com/fk66664/status/2125865180882202784/photo/1",
+              "media_key": "3_2125865174905303040",
+              "start": 5,
+              "url": "https://t.co/i9Ky1SkaiV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125865180882202784",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125865174905303040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 174,
+          "impression_count": 19203,
+          "like_count": 2741,
+          "quote_count": 6,
+          "reply_count": 0,
+          "retweet_count": 286
+        },
+        "reply_settings": "everyone",
+        "text": "亜細亜組 https://t.co/i9Ky1SkaiV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2126255360021504141",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 799,
+          "following_count": 825,
+          "like_count": 16705,
+          "listed_count": 0,
+          "media_count": 195,
+          "tweet_count": 5932
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-26T22:11:57.000Z",
+        "description": "名前の読み方は「とうまい」です 18↑\nリトリン一読お願いします。\nhttps://t.co/8qIpWIb0D1\n雑多/腐/夢/百合\n🐥/南🇮🇹寄り🌏領\nヘ列了以外も描きます。\n鍵垢▶︎@xBqHGGCOrf65705 (基本通します)\n素敵なアイコンは@_Pyoe_ちゃんから",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 94,
+                "username": "xBqHGGCOrf65705"
+              },
+              {
+                "end": 135,
+                "start": 128,
+                "username": "_Pyoe_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "lit.link/toumaiI1d",
+                "end": 57,
+                "expanded_url": "https://lit.link/toumaiI1d",
+                "start": 34,
+                "url": "https://t.co/8qIpWIb0D1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/vmc3orgce24y24…",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/vmc3orgce24y24o?t=8UrJM2&utm_medium=url_text&utm_source=promotion",
+                "start": 0,
+                "url": "https://t.co/x4ClgKg2eT"
+              }
+            ]
+          }
+        },
+        "id": "1938359056030437379",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126252012056780817",
+        "name": "檮昧 Cu",
+        "pinned_tweet_id": "2111089682473996701",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1938359056030437379/1777653033",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079774810226511872/MGxVpYgr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 524,
+          "following_count": 792,
+          "like_count": 15782,
+          "listed_count": 2,
+          "media_count": 193,
+          "tweet_count": 1114
+        },
+        "url": "https://t.co/x4ClgKg2eT",
+        "username": "fk66664",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

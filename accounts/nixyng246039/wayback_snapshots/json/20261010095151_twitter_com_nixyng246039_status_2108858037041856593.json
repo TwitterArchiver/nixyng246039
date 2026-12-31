@@ -1,0 +1,701 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108802478309257216",
+        "3_2108802478300930048",
+        "3_2108802478363820032"
+      ],
+      "media_source_tweet_id": [
+        "2108802522047521124",
+        "2108802522047521124",
+        "2108802522047521124"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597310615553",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597218340864",
+          "name": "Video Games - Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "10045383005",
+          "name": "Resident Evil"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "10045383005",
+          "name": "Resident Evil"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "10045383005",
+          "name": "Resident Evil"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      }
+    ],
+    "conversation_id": "2108858037041856593",
+    "created_at": "2026-10-10T09:51:51.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T10:51:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108858037041856593"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 32,
+          "start": 19,
+          "tag": "ResidentEvil"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1928825307827486720",
+          "start": 3,
+          "username": "lei_rong14025"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dqBSZlhG9k",
+          "end": 56,
+          "expanded_url": "https://x.com/lei_rong14025/status/2108802522047521124/photo/1",
+          "media_key": "3_2108802478309257216",
+          "start": 33,
+          "url": "https://t.co/dqBSZlhG9k"
+        },
+        {
+          "display_url": "pic.x.com/dqBSZlhG9k",
+          "end": 56,
+          "expanded_url": "https://x.com/lei_rong14025/status/2108802522047521124/photo/1",
+          "media_key": "3_2108802478300930048",
+          "start": 33,
+          "url": "https://t.co/dqBSZlhG9k"
+        },
+        {
+          "display_url": "pic.x.com/dqBSZlhG9k",
+          "end": 56,
+          "expanded_url": "https://x.com/lei_rong14025/status/2108802522047521124/photo/1",
+          "media_key": "3_2108802478363820032",
+          "start": 33,
+          "url": "https://t.co/dqBSZlhG9k"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108858037041856593",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2108802478309257216"
+      },
+      {
+        "media_key": "3_2108802478300930048"
+      },
+      {
+        "media_key": "3_2108802478363820032"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 128
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108802522047521124",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lei_rong14025: #ResidentEvil https://t.co/dqBSZlhG9k"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1628,
+        "media_key": "3_2108802478309257216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUP4rl0WMAAD6s0.jpg",
+        "width": 1519
+      },
+      {
+        "height": 3401,
+        "media_key": "3_2108802478300930048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUP4rlyXIAA9nvE.jpg",
+        "width": 2011
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2108802478363820032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUP4rmBWwAAXzZ7.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108802478309257216",
+            "3_2108802478300930048",
+            "3_2108802478363820032"
+          ],
+          "media_source_tweet_id": [
+            "2108802522047521124",
+            "2108802522047521124",
+            "2108802522047521124"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597218340864",
+              "name": "Video Games - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "10045383005",
+              "name": "Resident Evil"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "10045383005",
+              "name": "Resident Evil"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "10045383005",
+              "name": "Resident Evil"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2108858037041856593",
+        "created_at": "2026-10-10T09:51:51.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T10:51:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108858037041856593"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 32,
+              "start": 19,
+              "tag": "ResidentEvil"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1928825307827486720",
+              "start": 3,
+              "username": "lei_rong14025"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dqBSZlhG9k",
+              "end": 56,
+              "expanded_url": "https://x.com/lei_rong14025/status/2108802522047521124/photo/1",
+              "media_key": "3_2108802478309257216",
+              "start": 33,
+              "url": "https://t.co/dqBSZlhG9k"
+            },
+            {
+              "display_url": "pic.x.com/dqBSZlhG9k",
+              "end": 56,
+              "expanded_url": "https://x.com/lei_rong14025/status/2108802522047521124/photo/1",
+              "media_key": "3_2108802478300930048",
+              "start": 33,
+              "url": "https://t.co/dqBSZlhG9k"
+            },
+            {
+              "display_url": "pic.x.com/dqBSZlhG9k",
+              "end": 56,
+              "expanded_url": "https://x.com/lei_rong14025/status/2108802522047521124/photo/1",
+              "media_key": "3_2108802478363820032",
+              "start": 33,
+              "url": "https://t.co/dqBSZlhG9k"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108858037041856593",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2108802478309257216"
+          },
+          {
+            "media_key": "3_2108802478300930048"
+          },
+          {
+            "media_key": "3_2108802478363820032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 128
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108802522047521124",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lei_rong14025: #ResidentEvil https://t.co/dqBSZlhG9k"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108802478309257216",
+            "3_2108802478300930048",
+            "3_2108802478363820032"
+          ]
+        },
+        "author_id": "1928825307827486720",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597218340864",
+              "name": "Video Games - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "10045383005",
+              "name": "Resident Evil"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "10045383005",
+              "name": "Resident Evil"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "10045383005",
+              "name": "Resident Evil"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2108802522047521124",
+        "created_at": "2026-10-10T06:11:15.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T07:11:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108802522047521124"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 13,
+              "start": 0,
+              "tag": "ResidentEvil"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dqBSZlhG9k",
+              "end": 37,
+              "expanded_url": "https://x.com/lei_rong14025/status/2108802522047521124/photo/1",
+              "media_key": "3_2108802478309257216",
+              "start": 14,
+              "url": "https://t.co/dqBSZlhG9k"
+            },
+            {
+              "display_url": "pic.x.com/dqBSZlhG9k",
+              "end": 37,
+              "expanded_url": "https://x.com/lei_rong14025/status/2108802522047521124/photo/1",
+              "media_key": "3_2108802478300930048",
+              "start": 14,
+              "url": "https://t.co/dqBSZlhG9k"
+            },
+            {
+              "display_url": "pic.x.com/dqBSZlhG9k",
+              "end": 37,
+              "expanded_url": "https://x.com/lei_rong14025/status/2108802522047521124/photo/1",
+              "media_key": "3_2108802478363820032",
+              "start": 14,
+              "url": "https://t.co/dqBSZlhG9k"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108802522047521124",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2108802478309257216"
+          },
+          {
+            "media_key": "3_2108802478300930048"
+          },
+          {
+            "media_key": "3_2108802478363820032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 108,
+          "impression_count": 7296,
+          "like_count": 1150,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 128
+        },
+        "reply_settings": "everyone",
+        "text": "#ResidentEvil https://t.co/dqBSZlhG9k"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 三号机：@ovolook215 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              },
+              {
+                "end": 47,
+                "start": 36,
+                "username": "ovolook215"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2108858037041856593",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2087220625345847710",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 697,
+          "following_count": 884,
+          "like_count": 14862,
+          "listed_count": 0,
+          "media_count": 146,
+          "tweet_count": 5190
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-31T14:46:17.000Z",
+        "description": "",
+        "id": "1928825307827486720",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108802522047521124",
+        "name": "eggggggg🥚",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1928852726441537536/CVcvdyYj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1299,
+          "following_count": 20,
+          "like_count": 2116,
+          "listed_count": 0,
+          "media_count": 92,
+          "tweet_count": 1142
+        },
+        "url": "",
+        "username": "lei_rong14025",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

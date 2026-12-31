@@ -1,0 +1,493 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125709583008346112"
+      ],
+      "media_source_tweet_id": [
+        "2125709589459140979"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1104125539877412864",
+          "name": "Miku Hatsune"
+        }
+      },
+      {
+        "domain": {
+          "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+          "id": "122",
+          "name": "Fictional Character"
+        },
+        "entity": {
+          "id": "1104125539877412864",
+          "name": "Miku Hatsune"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1104125539877412864",
+          "name": "Miku Hatsune"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1247236287485997056",
+          "name": "Vocaloid"
+        }
+      }
+    ],
+    "conversation_id": "2125886385089343904",
+    "created_at": "2026-11-26T09:36:25.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T10:36:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125886385089343904"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 30,
+          "start": 22,
+          "tag": "art_906"
+        },
+        {
+          "end": 36,
+          "start": 31,
+          "tag": "初音ミク"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2002638014863060996",
+          "start": 3,
+          "username": "si_jima_220"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/KS9cxAB84a",
+          "end": 60,
+          "expanded_url": "https://x.com/si_jima_220/status/2125709589459140979/photo/1",
+          "media_key": "3_2125709583008346112",
+          "start": 37,
+          "url": "https://t.co/KS9cxAB84a"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125886385089343904",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2125709583008346112"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 100
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125709589459140979",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @si_jima_220: ワンダー\n#art_906 #初音ミク https://t.co/KS9cxAB84a"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125709583008346112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYAJmm7bMAAnyH4.jpg",
+        "width": 1319
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125709583008309248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYAJmm7aoAABcpb.jpg",
+        "width": 1319
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125709583008346112"
+          ],
+          "media_source_tweet_id": [
+            "2125709589459140979"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+              "id": "122",
+              "name": "Fictional Character"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          }
+        ],
+        "conversation_id": "2125886385089343904",
+        "created_at": "2026-11-26T09:36:25.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T10:36:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125886385089343904"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 30,
+              "start": 22,
+              "tag": "art_906"
+            },
+            {
+              "end": 36,
+              "start": 31,
+              "tag": "初音ミク"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2002638014863060996",
+              "start": 3,
+              "username": "si_jima_220"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/KS9cxAB84a",
+              "end": 60,
+              "expanded_url": "https://x.com/si_jima_220/status/2125709589459140979/photo/1",
+              "media_key": "3_2125709583008346112",
+              "start": 37,
+              "url": "https://t.co/KS9cxAB84a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125886385089343904",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125709583008346112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 100
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125709589459140979",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @si_jima_220: ワンダー\n#art_906 #初音ミク https://t.co/KS9cxAB84a"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125709583008346112",
+            "3_2125709583008309248"
+          ]
+        },
+        "author_id": "2002638014863060996",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+              "id": "122",
+              "name": "Fictional Character"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          }
+        ],
+        "conversation_id": "2125709589459140979",
+        "created_at": "2026-11-25T21:53:54.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T22:53:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125709589459140979"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 13,
+              "start": 5,
+              "tag": "art_906"
+            },
+            {
+              "end": 19,
+              "start": 14,
+              "tag": "初音ミク"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/KS9cxAB84a",
+              "end": 43,
+              "expanded_url": "https://x.com/si_jima_220/status/2125709589459140979/photo/1",
+              "media_key": "3_2125709583008346112",
+              "start": 20,
+              "url": "https://t.co/KS9cxAB84a"
+            },
+            {
+              "display_url": "pic.x.com/KS9cxAB84a",
+              "end": 43,
+              "expanded_url": "https://x.com/si_jima_220/status/2125709589459140979/photo/2",
+              "media_key": "3_2125709583008309248",
+              "start": 20,
+              "url": "https://t.co/KS9cxAB84a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125709589459140979",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125709583008346112"
+          },
+          {
+            "media_key": "3_2125709583008309248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 82,
+          "impression_count": 4597,
+          "like_count": 626,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 100
+        },
+        "reply_settings": "everyone",
+        "text": "ワンダー\n#art_906 #初音ミク https://t.co/KS9cxAB84a"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2125886385089343904",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 788,
+          "following_count": 818,
+          "like_count": 16279,
+          "listed_count": 0,
+          "media_count": 192,
+          "tweet_count": 5829
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-21T07:11:58.000Z",
+        "description": "清書したくないです",
+        "id": "2002638014863060996",
+        "is_identity_verified": false,
+        "location": "無断転載･使用 AI学習 禁止",
+        "most_recent_tweet_id": "2125876069664465106",
+        "name": "(つ)じま",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121150589526855681/7lyo44DJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 183,
+          "following_count": 29,
+          "like_count": 329,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 91
+        },
+        "url": "",
+        "username": "si_jima_220",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,530 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2123740931056955392"
+      ],
+      "media_source_tweet_id": [
+        "2123740953399955860"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1196446161223028736",
+          "name": "Social media"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "id": "1196446161223028736",
+          "name": "Social media"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10029382357",
+          "name": "YouTube"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10029382357",
+          "name": "YouTube"
+        }
+      }
+    ],
+    "conversation_id": "2124084295249932446",
+    "created_at": "2026-11-21T10:15:34.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T11:15:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124084295249932446"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "980148853306417152",
+          "start": 3,
+          "username": "arukuremu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/jCxDrC2i0h",
+          "end": 75,
+          "expanded_url": "https://x.com/arukuremu/status/2123740953399955860/video/1",
+          "media_key": "13_2123740931056955392",
+          "start": 52,
+          "url": "https://t.co/jCxDrC2i0h"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124084295249932446",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2123740931056955392"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2825
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123740953399955860",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @arukuremu: 《ワンダー》\nYouTube 400万回再生、\nありがとうございます！！ https://t.co/jCxDrC2i0h"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5672,
+        "height": 1080,
+        "media_key": "13_2123740931056955392",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123740931056955392/img/NdDzPwk18BAKmpni.jpg",
+        "public_metrics": {
+          "view_count": 59865
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123740931056955392/vid/avc1/1440x1080/oKbOKNV7c3NP1tbM.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123740931056955392/pl/DmaikmsfAL-B5Amp.m3u8"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123740931056955392/vid/avc1/480x360/bo46zK5a_DtW-Gdb.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123740931056955392/vid/avc1/960x720/LdjjOUj3zJIOo27Y.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123740931056955392/vid/avc1/360x270/royqUXsuOPXBVZqo.mp4"
+          }
+        ],
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123740931056955392"
+          ],
+          "media_source_tweet_id": [
+            "2123740953399955860"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          }
+        ],
+        "conversation_id": "2124084295249932446",
+        "created_at": "2026-11-21T10:15:34.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T11:15:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124084295249932446"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "980148853306417152",
+              "start": 3,
+              "username": "arukuremu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jCxDrC2i0h",
+              "end": 75,
+              "expanded_url": "https://x.com/arukuremu/status/2123740953399955860/video/1",
+              "media_key": "13_2123740931056955392",
+              "start": 52,
+              "url": "https://t.co/jCxDrC2i0h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124084295249932446",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2123740931056955392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2825
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123740953399955860",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @arukuremu: 《ワンダー》\nYouTube 400万回再生、\nありがとうございます！！ https://t.co/jCxDrC2i0h"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123740931056955392"
+          ]
+        },
+        "author_id": "980148853306417152",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          }
+        ],
+        "conversation_id": "2123740953399955860",
+        "created_at": "2026-11-20T11:31:15.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T12:31:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123740953399955860"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jCxDrC2i0h",
+              "end": 60,
+              "expanded_url": "https://x.com/arukuremu/status/2123740953399955860/video/1",
+              "media_key": "13_2123740931056955392",
+              "start": 37,
+              "url": "https://t.co/jCxDrC2i0h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123740953399955860",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2123740931056955392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 978,
+          "impression_count": 156115,
+          "like_count": 13376,
+          "quote_count": 83,
+          "reply_count": 0,
+          "retweet_count": 2825
+        },
+        "reply_settings": "following",
+        "text": "《ワンダー》\nYouTube 400万回再生、\nありがとうございます！！ https://t.co/jCxDrC2i0h"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2124084295249932446",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2117406164858347529",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 719,
+          "following_count": 788,
+          "like_count": 15679,
+          "listed_count": 0,
+          "media_count": 183,
+          "tweet_count": 5653
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-03-31T18:24:31.000Z",
+        "description": "https://t.co/pUmOAg3Q08 | #art_906",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 34,
+                "start": 26,
+                "tag": "art_906"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "youtube.com/@r-906",
+                "end": 23,
+                "expanded_url": "http://youtube.com/@r-906",
+                "start": 0,
+                "url": "https://t.co/pUmOAg3Q08"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "nicovideo.jp/mylist/62414278",
+                "end": 23,
+                "expanded_url": "http://nicovideo.jp/mylist/62414278",
+                "start": 0,
+                "url": "https://t.co/cUqNRdsGK7"
+              }
+            ]
+          }
+        },
+        "id": "980148853306417152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124067026381791422",
+        "name": "r-906",
+        "pinned_tweet_id": "2108526102956351783",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/980148853306417152/1729513656",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1981589439945060352/2Vj7iP2Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 114863,
+          "following_count": 1074,
+          "like_count": 9311,
+          "listed_count": 505,
+          "media_count": 464,
+          "tweet_count": 3618
+        },
+        "url": "https://t.co/cUqNRdsGK7",
+        "username": "arukuremu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

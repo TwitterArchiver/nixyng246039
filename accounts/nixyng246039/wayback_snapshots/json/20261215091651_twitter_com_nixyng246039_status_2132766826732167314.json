@@ -1,0 +1,224 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2132766826732167314",
+    "created_at": "2026-12-15T09:16:51.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T10:16:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132766826732167314"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2126550646367322112",
+          "start": 3,
+          "username": "t9u2mg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132766826732167314",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132730283766268148",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @t9u2mg: 谁教那群傻逼馄饨肉翻墙的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2132766826732167314",
+        "created_at": "2026-12-15T09:16:51.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T10:16:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132766826732167314"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2126550646367322112",
+              "start": 3,
+              "username": "t9u2mg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132766826732167314",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132730283766268148",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @t9u2mg: 谁教那群傻逼馄饨肉翻墙的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2126550646367322112",
+        "conversation_id": "2132730283766268148",
+        "created_at": "2026-12-15T06:51:38.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T07:51:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132730283766268148"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132730283766268148",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 405,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "谁教那群傻逼馄饨肉翻墙的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2132766826732167314",
+        "name": "西南全球减速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 917,
+          "following_count": 889,
+          "like_count": 18224,
+          "listed_count": 0,
+          "media_count": 229,
+          "tweet_count": 6727
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-28T05:37:30.000Z",
+        "description": "那是食物不是爱\n11/依依随意称乎\nles oder 重度双相 adhd治疗中\nlgbt友好 暴食症\n女友@嗜中性酸性胞\n直fo就是喜欢你",
+        "id": "2126550646367322112",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132749122910433328",
+        "name": "1001",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2126550646367322112/1795844594",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126552466619797504/QKZtnGNQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 221,
+          "following_count": 314,
+          "like_count": 421,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 202
+        },
+        "url": "",
+        "username": "t9u2mg",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

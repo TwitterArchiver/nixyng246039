@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2108890199107490213",
+    "created_at": "2026-10-10T11:59:39.000Z",
+    "display_text_range": [
+      0,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T12:59:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108890199107490213"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/nixyng246039/s…",
+          "end": 46,
+          "expanded_url": "https://twitter.com/nixyng246039/status/2108872647165755490",
+          "start": 23,
+          "url": "https://t.co/6HtieZ5Z5U"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108890199107490213",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108872647165755490",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "测了，根本放不上去一碰到就痒然后我一直笑…… https://t.co/6HtieZ5Z5U"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10406,
+        "height": 1920,
+        "media_key": "13_2108872223906021376",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108872223906021376/img/J0YI-caW80Eofia2.jpg",
+        "public_metrics": {
+          "view_count": 111
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108872223906021376/pl/BW2j5dNmi1WnAqpg.m3u8"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108872223906021376/vid/avc1/480x852/Xrqb6qxFWrFw_cxg.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108872223906021376/vid/avc1/1080x1920/ThQZ3ZGwxjuNgyYG.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108872223906021376/vid/avc1/720x1280/dKVNm6fS9OMVpqxb.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108872223906021376/vid/avc1/320x568/degiK4xyFwhF5xsU.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2108890199107490213",
+        "created_at": "2026-10-10T11:59:39.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T12:59:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108890199107490213"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nixyng246039/s…",
+              "end": 46,
+              "expanded_url": "https://twitter.com/nixyng246039/status/2108872647165755490",
+              "start": 23,
+              "url": "https://t.co/6HtieZ5Z5U"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108890199107490213",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108872647165755490",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "测了，根本放不上去一碰到就痒然后我一直笑…… https://t.co/6HtieZ5Z5U"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108872223906021376"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "conversation_id": "2108872647165755490",
+        "created_at": "2026-10-10T10:49:54.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T11:49:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108872647165755490"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "357539288",
+              "start": 7,
+              "username": "rin917_8964"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sougE1eAR7",
+              "end": 43,
+              "expanded_url": "https://x.com/nixyng246039/status/2108872647165755490/video/1",
+              "media_key": "13_2108872223906021376",
+              "start": 20,
+              "url": "https://t.co/sougE1eAR7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108872647165755490",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2108872223906021376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 253,
+          "like_count": 14,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "手都给我震麻了@rin917_8964 https://t.co/sougE1eAR7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 三号机：@ovolook215 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              },
+              {
+                "end": 47,
+                "start": 36,
+                "username": "ovolook215"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2108890199107490213",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2087220625345847710",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 697,
+          "following_count": 885,
+          "like_count": 14908,
+          "listed_count": 0,
+          "media_count": 151,
+          "tweet_count": 5208
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125906385107877888"
+      ],
+      "media_source_tweet_id": [
+        "2125906551026459094"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "conversation_id": "2126212496759390596",
+    "created_at": "2026-11-27T07:12:17.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T08:12:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126212496759390596"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2040012390930972672",
+          "start": 3,
+          "username": "raincandyzu_u"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/M0YWvLYKzz",
+          "end": 42,
+          "expanded_url": "https://x.com/raincandyzu_u/status/2125906551026459094/photo/1",
+          "media_key": "3_2125906385107877888",
+          "start": 19,
+          "url": "https://t.co/M0YWvLYKzz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126212496759390596",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2125906385107877888"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 839
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125906551026459094",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @raincandyzu_u: https://t.co/M0YWvLYKzz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2125906385107877888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYC8l_4XAAATDJK.jpg",
+        "width": 800
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125906385107877888"
+          ],
+          "media_source_tweet_id": [
+            "2125906551026459094"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "conversation_id": "2126212496759390596",
+        "created_at": "2026-11-27T07:12:17.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T08:12:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126212496759390596"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2040012390930972672",
+              "start": 3,
+              "username": "raincandyzu_u"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/M0YWvLYKzz",
+              "end": 42,
+              "expanded_url": "https://x.com/raincandyzu_u/status/2125906551026459094/photo/1",
+              "media_key": "3_2125906385107877888",
+              "start": 19,
+              "url": "https://t.co/M0YWvLYKzz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126212496759390596",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2125906385107877888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 839
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125906551026459094",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @raincandyzu_u: https://t.co/M0YWvLYKzz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125906385107877888"
+          ]
+        },
+        "author_id": "2040012390930972672",
+        "conversation_id": "2125906551026459094",
+        "created_at": "2026-11-26T10:56:33.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T11:56:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125906551026459094"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/M0YWvLYKzz",
+              "end": 23,
+              "expanded_url": "https://x.com/raincandyzu_u/status/2125906551026459094/photo/1",
+              "media_key": "3_2125906385107877888",
+              "start": 0,
+              "url": "https://t.co/M0YWvLYKzz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125906551026459094",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2125906385107877888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 748,
+          "impression_count": 45075,
+          "like_count": 7195,
+          "quote_count": 7,
+          "reply_count": 1,
+          "retweet_count": 839
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "https://t.co/M0YWvLYKzz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2126212496759390596",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 796,
+          "following_count": 823,
+          "like_count": 16438,
+          "listed_count": 0,
+          "media_count": 194,
+          "tweet_count": 5878
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-03T10:24:12.000Z",
+        "description": "your angel 𖹭",
+        "id": "2040012390930972672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126208925984854183",
+        "name": "☁️ ρυρ zᶻ",
+        "pinned_tweet_id": "2121272130591768763",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040012390930972672/1784790789",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094072924655267840/vaOo08sN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2912,
+          "following_count": 288,
+          "like_count": 17338,
+          "listed_count": 8,
+          "media_count": 649,
+          "tweet_count": 11516
+        },
+        "url": "",
+        "username": "raincandyzu_u",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

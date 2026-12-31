@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119778216483119104"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "conversation_id": "2119778230274040238",
+    "created_at": "2026-11-09T13:04:48.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T14:04:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119778230274040238"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/0xsWznI6Y7",
+          "end": 33,
+          "expanded_url": "https://x.com/nixyng246039/status/2119778230274040238/photo/1",
+          "media_key": "3_2119778216483119104",
+          "start": 10,
+          "url": "https://t.co/0xsWznI6Y7"
+        },
+        {
+          "display_url": "x.com/nixyng246039/s…",
+          "end": 57,
+          "expanded_url": "https://twitter.com/nixyng246039/status/2119732202724360408",
+          "start": 34,
+          "url": "https://t.co/I8OLok1ihD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119778230274040238",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119778216483119104"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119732202724360408",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "有一个好笑的消息… https://t.co/0xsWznI6Y7 https://t.co/I8OLok1ihD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119778216483119104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWr3DowWYAAbT_4.jpg",
+        "width": 946
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119778216483119104"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "conversation_id": "2119778230274040238",
+        "created_at": "2026-11-09T13:04:48.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T14:04:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119778230274040238"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0xsWznI6Y7",
+              "end": 33,
+              "expanded_url": "https://x.com/nixyng246039/status/2119778230274040238/photo/1",
+              "media_key": "3_2119778216483119104",
+              "start": 10,
+              "url": "https://t.co/0xsWznI6Y7"
+            },
+            {
+              "display_url": "x.com/nixyng246039/s…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/nixyng246039/status/2119732202724360408",
+              "start": 34,
+              "url": "https://t.co/I8OLok1ihD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119778230274040238",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119778216483119104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119732202724360408",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "有一个好笑的消息… https://t.co/0xsWznI6Y7 https://t.co/I8OLok1ihD"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2119732202724360408",
+        "created_at": "2026-11-09T10:01:54.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T11:01:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119732202724360408"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119732202724360408",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 62,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "呃，我其实已经知道怎么解gban了……但是我就是懒得弄😋"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2119778230274040238",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2117406164858347529",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 725,
+          "following_count": 803,
+          "like_count": 15559,
+          "listed_count": 0,
+          "media_count": 180,
+          "tweet_count": 5609
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

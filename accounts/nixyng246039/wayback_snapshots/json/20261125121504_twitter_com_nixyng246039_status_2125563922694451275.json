@@ -1,0 +1,389 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2120512184144842752"
+      ],
+      "media_source_tweet_id": [
+        "2120512225920049577"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2125563922694451275",
+    "created_at": "2026-11-25T12:15:04.000Z",
+    "display_text_range": [
+      0,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T13:15:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125563922694451275"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1013526829",
+          "start": 3,
+          "username": "TGbabycost"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/agX6BBxt1U",
+          "end": 72,
+          "expanded_url": "https://x.com/TGbabycost/status/2120512225920049577/video/1",
+          "media_key": "13_2120512184144842752",
+          "start": 49,
+          "url": "https://t.co/agX6BBxt1U"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125563922694451275",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2120512184144842752"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 454
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120512225920049577",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TGbabycost: 我嗑药6年，朋友嗑死了6个，自己也已彻底失控，整日徘徊在死亡边缘 https://t.co/agX6BBxt1U"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 310433,
+        "height": 480,
+        "media_key": "13_2120512184144842752",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120512184144842752/img/QzFVURn9mRTTWUTK.jpg",
+        "public_metrics": {
+          "view_count": 1075961
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120512184144842752/vid/avc1/478x270/JD0Ap6Fhwec5jRgE.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120512184144842752/vid/avc1/638x360/lIPE5z9FeRV0c2W6.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120512184144842752/vid/avc1/852x480/WrG54Fz7J4P34SB2.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120512184144842752/pl/Uw65IqxjyDoCx7EK.m3u8"
+          }
+        ],
+        "width": 852
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120512184144842752"
+          ],
+          "media_source_tweet_id": [
+            "2120512225920049577"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125563922694451275",
+        "created_at": "2026-11-25T12:15:04.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T13:15:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125563922694451275"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1013526829",
+              "start": 3,
+              "username": "TGbabycost"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/agX6BBxt1U",
+              "end": 72,
+              "expanded_url": "https://x.com/TGbabycost/status/2120512225920049577/video/1",
+              "media_key": "13_2120512184144842752",
+              "start": 49,
+              "url": "https://t.co/agX6BBxt1U"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125563922694451275",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2120512184144842752"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 454
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120512225920049577",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TGbabycost: 我嗑药6年，朋友嗑死了6个，自己也已彻底失控，整日徘徊在死亡边缘 https://t.co/agX6BBxt1U"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120512184144842752"
+          ]
+        },
+        "author_id": "1013526829",
+        "conversation_id": "2120512225920049577",
+        "created_at": "2026-11-11T13:41:26.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T14:41:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120512225920049577"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/agX6BBxt1U",
+              "end": 56,
+              "expanded_url": "https://x.com/TGbabycost/status/2120512225920049577/video/1",
+              "media_key": "13_2120512184144842752",
+              "start": 33,
+              "url": "https://t.co/agX6BBxt1U"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120512225920049577",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2120512184144842752"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3010,
+          "impression_count": 1787348,
+          "like_count": 9650,
+          "quote_count": 25,
+          "reply_count": 229,
+          "retweet_count": 454
+        },
+        "reply_settings": "everyone",
+        "text": "我嗑药6年，朋友嗑死了6个，自己也已彻底失控，整日徘徊在死亡边缘 https://t.co/agX6BBxt1U"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2125563922694451275",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 777,
+          "following_count": 807,
+          "like_count": 16095,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 5774
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-12-15T16:26:30.000Z",
+        "description": "選錯了就選錯了，別總欺負以前的自己。他當時一個人，他站在霧裏也很迷茫。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/babycost",
+                "end": 23,
+                "expanded_url": "http://t.me/babycost",
+                "start": 0,
+                "url": "https://t.co/7SzUBiJ5EI"
+              }
+            ]
+          }
+        },
+        "id": "1013526829",
+        "is_identity_verified": true,
+        "location": "菜鸟驿站",
+        "most_recent_tweet_id": "2125482907435221136",
+        "name": "Valence",
+        "pinned_tweet_id": "2125069803215884775",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1013526829/1795537426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125264125982801921/-_WB6OWU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4123,
+          "following_count": 168,
+          "like_count": 222,
+          "listed_count": 3,
+          "media_count": 531,
+          "tweet_count": 43001
+        },
+        "url": "https://t.co/7SzUBiJ5EI",
+        "username": "TGbabycost",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

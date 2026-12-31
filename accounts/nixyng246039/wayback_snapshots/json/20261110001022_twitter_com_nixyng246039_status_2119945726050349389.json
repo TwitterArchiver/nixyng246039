@@ -1,0 +1,560 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2100629099006009344"
+      ],
+      "media_source_tweet_id": [
+        "2100629178844639485"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "description": "Onimusha (鬼武者)",
+          "id": "1034870503427588096",
+          "name": "Onimusha"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Onimusha (鬼武者)",
+          "id": "1034870503427588096",
+          "name": "Onimusha"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1201644971855499264",
+          "name": "Retro gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491897364881178624",
+          "name": "Action-adventure games"
+        }
+      }
+    ],
+    "conversation_id": "2119945726050349389",
+    "created_at": "2026-11-10T00:10:22.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T01:10:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119945726050349389"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "385382425",
+          "start": 3,
+          "username": "takeo72"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dUkkWmj5M2",
+          "end": 46,
+          "expanded_url": "https://x.com/takeo72/status/2100629178844639485/photo/1",
+          "media_key": "3_2100629099006009344",
+          "start": 23,
+          "url": "https://t.co/dUkkWmj5M2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119945726050349389",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2100629099006009344"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1188
+    },
+    "referenced_tweets": [
+      {
+        "id": "2100629178844639485",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @takeo72: 鬼武者 佐々木巌流 https://t.co/dUkkWmj5M2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2700,
+        "media_key": "3_2100629099006009344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSbvCTMaIAAX2Xu.jpg",
+        "width": 2488
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2100629099006009344"
+          ],
+          "media_source_tweet_id": [
+            "2100629178844639485"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "Onimusha (鬼武者)",
+              "id": "1034870503427588096",
+              "name": "Onimusha"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Onimusha (鬼武者)",
+              "id": "1034870503427588096",
+              "name": "Onimusha"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1201644971855499264",
+              "name": "Retro gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897364881178624",
+              "name": "Action-adventure games"
+            }
+          }
+        ],
+        "conversation_id": "2119945726050349389",
+        "created_at": "2026-11-10T00:10:22.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T01:10:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119945726050349389"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "385382425",
+              "start": 3,
+              "username": "takeo72"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dUkkWmj5M2",
+              "end": 46,
+              "expanded_url": "https://x.com/takeo72/status/2100629178844639485/photo/1",
+              "media_key": "3_2100629099006009344",
+              "start": 23,
+              "url": "https://t.co/dUkkWmj5M2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119945726050349389",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2100629099006009344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1188
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100629178844639485",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @takeo72: 鬼武者 佐々木巌流 https://t.co/dUkkWmj5M2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2100629099006009344"
+          ]
+        },
+        "author_id": "385382425",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "Onimusha (鬼武者)",
+              "id": "1034870503427588096",
+              "name": "Onimusha"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Onimusha (鬼武者)",
+              "id": "1034870503427588096",
+              "name": "Onimusha"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1201644971855499264",
+              "name": "Retro gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897364881178624",
+              "name": "Action-adventure games"
+            }
+          }
+        ],
+        "conversation_id": "2100629178844639485",
+        "created_at": "2026-09-17T16:53:18.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-17T17:53:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2100629178844639485"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dUkkWmj5M2",
+              "end": 33,
+              "expanded_url": "https://x.com/takeo72/status/2100629178844639485/photo/1",
+              "media_key": "3_2100629099006009344",
+              "start": 10,
+              "url": "https://t.co/dUkkWmj5M2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100629178844639485",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2100629099006009344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 650,
+          "impression_count": 147884,
+          "like_count": 10026,
+          "quote_count": 16,
+          "reply_count": 14,
+          "retweet_count": 1188
+        },
+        "reply_settings": "everyone",
+        "text": "鬼武者 佐々木巌流 https://t.co/dUkkWmj5M2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2119945726050349389",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2117406164858347529",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 724,
+          "following_count": 802,
+          "like_count": 15599,
+          "listed_count": 0,
+          "media_count": 178,
+          "tweet_count": 5625
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-10-05T12:05:23.000Z",
+        "description": "イラストレーター\n2021年　呪術廻戦原画集KEY ANIMATION Vol.1、Vol.2　表紙イラスト構図着彩\n2022年　呪術廻戦原画集KEY ANIMATION Vol.0　表紙イラスト構図着彩\n2025年　村上虹郎様プロフィール用イラスト担当\nご依頼 takejii645@gmail.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/takeo72645",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/takeo72645",
+                "start": 0,
+                "url": "https://t.co/X0gJh04vqQ"
+              }
+            ]
+          }
+        },
+        "id": "385382425",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119416623111295205",
+        "name": "たけじい",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/385382425/1658930056",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1621421917646491649/i2lVNnJ8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 148920,
+          "following_count": 273,
+          "like_count": 6000,
+          "listed_count": 785,
+          "media_count": 3606,
+          "tweet_count": 26199
+        },
+        "url": "https://t.co/X0gJh04vqQ",
+        "username": "takeo72",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

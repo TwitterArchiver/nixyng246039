@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2125562122801156268",
+    "created_at": "2026-11-25T12:07:55.000Z",
+    "display_text_range": [
+      0,
+      74
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T13:07:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125562122801156268"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1932018130731311105",
+          "start": 3,
+          "username": "IkTio85598"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125562122801156268",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125187585312248319",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @IkTio85598: 关于互fo的条件：简介写了一大堆介绍自己的，碎碎念多一眼看出来是精神病的，主页除了药就是想西内的，名字后面有夸旗的。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2125562122801156268",
+        "created_at": "2026-11-25T12:07:55.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T13:07:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125562122801156268"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1932018130731311105",
+              "start": 3,
+              "username": "IkTio85598"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125562122801156268",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125187585312248319",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @IkTio85598: 关于互fo的条件：简介写了一大堆介绍自己的，碎碎念多一眼看出来是精神病的，主页除了药就是想西内的，名字后面有夸旗的。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932018130731311105",
+        "conversation_id": "2125187585312248319",
+        "created_at": "2026-11-24T11:19:39.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T12:19:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125187585312248319"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125187585312248319",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 3529,
+          "like_count": 82,
+          "quote_count": 0,
+          "reply_count": 16,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "关于互fo的条件：简介写了一大堆介绍自己的，碎碎念多一眼看出来是精神病的，主页除了药就是想西内的，名字后面有夸旗的。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2125562122801156268",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2117406164858347529",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 777,
+          "following_count": 807,
+          "like_count": 16085,
+          "listed_count": 0,
+          "media_count": 188,
+          "tweet_count": 5771
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T10:13:21.000Z",
+        "description": "同等生物 我们急需一些拯救世界的帮助",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pome.vip/aa391188cb",
+                "end": 23,
+                "expanded_url": "https://www.pome.vip/aa391188cb",
+                "start": 0,
+                "url": "https://t.co/4AaWowk7GW"
+              }
+            ]
+          }
+        },
+        "id": "1932018130731311105",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125560371763347624",
+        "name": "晴天",
+        "pinned_tweet_id": "2121857758937190871",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932018130731311105/1792731343",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125211156881248256/ArymX58f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 540,
+          "following_count": 98,
+          "like_count": 1852,
+          "listed_count": 1,
+          "media_count": 91,
+          "tweet_count": 867
+        },
+        "url": "https://t.co/4AaWowk7GW",
+        "username": "IkTio85598",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,526 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130241370925494272"
+      ],
+      "media_source_tweet_id": [
+        "2130241458976563568"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      }
+    ],
+    "conversation_id": "2131245204690935864",
+    "created_at": "2026-12-11T04:30:28.000Z",
+    "display_text_range": [
+      0,
+      136
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T05:30:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131245204690935864"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2082764943179591680",
+          "start": 3,
+          "username": "Runletsrun_123"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UlMaWPIVcd",
+          "end": 136,
+          "expanded_url": "https://x.com/Runletsrun_123/status/2130241458976563568/photo/1",
+          "media_key": "3_2130241370925494272",
+          "start": 113,
+          "url": "https://t.co/UlMaWPIVcd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131245204690935864",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2130241370925494272"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 45
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130241458976563568",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Runletsrun_123: 哦我靠竟然真的百fo了开个抽奖\n抽5.2r*3\n三天之后grok开\n转评关赞参与 参与不满5人就不开了😿\n欢迎互fo！主要在这边发🔪🩸，除了空白号人机号顺直男都会回的(没回就是没看到) https://t.co/UlMaWPIVcd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4027,
+        "media_key": "3_2130241370925494272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZAjPYfa8AA0MfR.jpg",
+        "width": 3020
+      },
+      {
+        "height": 2550,
+        "media_key": "3_2130241394577203200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZAjQwmbYAAHqKA.jpg",
+        "width": 1912
+      },
+      {
+        "height": 3696,
+        "media_key": "3_2130241415481528320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZAjR-eaEAAwZU3.jpg",
+        "width": 2558
+      },
+      {
+        "height": 2420,
+        "media_key": "3_2130241436742553600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZAjTNrbkAAlxBO.jpg",
+        "width": 3224
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130241370925494272"
+          ],
+          "media_source_tweet_id": [
+            "2130241458976563568"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2131245204690935864",
+        "created_at": "2026-12-11T04:30:28.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T05:30:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131245204690935864"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2082764943179591680",
+              "start": 3,
+              "username": "Runletsrun_123"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UlMaWPIVcd",
+              "end": 136,
+              "expanded_url": "https://x.com/Runletsrun_123/status/2130241458976563568/photo/1",
+              "media_key": "3_2130241370925494272",
+              "start": 113,
+              "url": "https://t.co/UlMaWPIVcd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131245204690935864",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130241370925494272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 45
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130241458976563568",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Runletsrun_123: 哦我靠竟然真的百fo了开个抽奖\n抽5.2r*3\n三天之后grok开\n转评关赞参与 参与不满5人就不开了😿\n欢迎互fo！主要在这边发🔪🩸，除了空白号人机号顺直男都会回的(没回就是没看到) https://t.co/UlMaWPIVcd"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130241370925494272",
+            "3_2130241394577203200",
+            "3_2130241415481528320",
+            "3_2130241436742553600"
+          ]
+        },
+        "author_id": "2082764943179591680",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2130241458976563568",
+        "created_at": "2026-12-08T10:01:56.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T11:01:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130241458976563568"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UlMaWPIVcd",
+              "end": 116,
+              "expanded_url": "https://x.com/Runletsrun_123/status/2130241458976563568/photo/1",
+              "media_key": "3_2130241370925494272",
+              "start": 93,
+              "url": "https://t.co/UlMaWPIVcd"
+            },
+            {
+              "display_url": "pic.x.com/UlMaWPIVcd",
+              "end": 116,
+              "expanded_url": "https://x.com/Runletsrun_123/status/2130241458976563568/photo/2",
+              "media_key": "3_2130241394577203200",
+              "start": 93,
+              "url": "https://t.co/UlMaWPIVcd"
+            },
+            {
+              "display_url": "pic.x.com/UlMaWPIVcd",
+              "end": 116,
+              "expanded_url": "https://x.com/Runletsrun_123/status/2130241458976563568/photo/3",
+              "media_key": "3_2130241415481528320",
+              "start": 93,
+              "url": "https://t.co/UlMaWPIVcd"
+            },
+            {
+              "display_url": "pic.x.com/UlMaWPIVcd",
+              "end": 116,
+              "expanded_url": "https://x.com/Runletsrun_123/status/2130241458976563568/photo/4",
+              "media_key": "3_2130241436742553600",
+              "start": 93,
+              "url": "https://t.co/UlMaWPIVcd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130241458976563568",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130241370925494272"
+          },
+          {
+            "media_key": "3_2130241394577203200"
+          },
+          {
+            "media_key": "3_2130241415481528320"
+          },
+          {
+            "media_key": "3_2130241436742553600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1485,
+          "like_count": 68,
+          "quote_count": 2,
+          "reply_count": 44,
+          "retweet_count": 45
+        },
+        "reply_settings": "everyone",
+        "text": "哦我靠竟然真的百fo了开个抽奖\n抽5.2r*3\n三天之后grok开\n转评关赞参与 参与不满5人就不开了😿\n欢迎互fo！主要在这边发🔪🩸，除了空白号人机号顺直男都会回的(没回就是没看到) https://t.co/UlMaWPIVcd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2131245204690935864",
+        "name": "西南全球减速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 924,
+          "following_count": 883,
+          "like_count": 17979,
+          "listed_count": 0,
+          "media_count": 227,
+          "tweet_count": 6636
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-30T09:48:58.000Z",
+        "description": "我不想就这样\n                                      就这样抱着你。\n@GoodbyeRadio122",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 53,
+                "username": "GoodbyeRadio122"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/runletsrun_123…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/runletsrun_123/pix",
+                "start": 0,
+                "url": "https://t.co/YKJy3CsqaZ"
+              }
+            ]
+          }
+        },
+        "id": "2082764943179591680",
+        "is_identity_verified": false,
+        "location": "电子荒原",
+        "most_recent_tweet_id": "2131198566148476982",
+        "name": "adl123",
+        "pinned_tweet_id": "2131120740309324054",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082764943179591680/1796932930",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128670044838354944/FtDeGwjH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 151,
+          "following_count": 176,
+          "like_count": 7039,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 640
+        },
+        "url": "https://t.co/YKJy3CsqaZ",
+        "username": "Runletsrun_123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

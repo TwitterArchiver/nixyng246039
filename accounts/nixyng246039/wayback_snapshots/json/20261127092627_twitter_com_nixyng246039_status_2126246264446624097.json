@@ -1,0 +1,343 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125984783675342848"
+      ],
+      "media_source_tweet_id": [
+        "2125984790499479822"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "conversation_id": "2126246264446624097",
+    "created_at": "2026-11-27T09:26:27.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T10:26:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126246264446624097"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 16,
+          "start": 11,
+          "tag": "ニディガ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2013280960922763264",
+          "start": 3,
+          "username": "H349_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ORWGy5o5dS",
+          "end": 40,
+          "expanded_url": "https://x.com/H349_/status/2125984790499479822/photo/1",
+          "media_key": "3_2125984783675342848",
+          "start": 17,
+          "url": "https://t.co/ORWGy5o5dS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126246264446624097",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2125984783675342848"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 44
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125984790499479822",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @H349_: #ニディガ https://t.co/ORWGy5o5dS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2125984783675342848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYED5ZTawAAsGR_.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125984783675342848"
+          ],
+          "media_source_tweet_id": [
+            "2125984790499479822"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "conversation_id": "2126246264446624097",
+        "created_at": "2026-11-27T09:26:27.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:26:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126246264446624097"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 16,
+              "start": 11,
+              "tag": "ニディガ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2013280960922763264",
+              "start": 3,
+              "username": "H349_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ORWGy5o5dS",
+              "end": 40,
+              "expanded_url": "https://x.com/H349_/status/2125984790499479822/photo/1",
+              "media_key": "3_2125984783675342848",
+              "start": 17,
+              "url": "https://t.co/ORWGy5o5dS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126246264446624097",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2125984783675342848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 44
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125984790499479822",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @H349_: #ニディガ https://t.co/ORWGy5o5dS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125984783675342848"
+          ]
+        },
+        "author_id": "2013280960922763264",
+        "conversation_id": "2125984790499479822",
+        "created_at": "2026-11-26T16:07:27.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T17:07:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125984790499479822"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "ニディガ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ORWGy5o5dS",
+              "end": 29,
+              "expanded_url": "https://x.com/H349_/status/2125984790499479822/photo/1",
+              "media_key": "3_2125984783675342848",
+              "start": 6,
+              "url": "https://t.co/ORWGy5o5dS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125984790499479822",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2125984783675342848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 29,
+          "impression_count": 4142,
+          "like_count": 516,
+          "quote_count": 3,
+          "reply_count": 0,
+          "retweet_count": 44
+        },
+        "reply_settings": "everyone",
+        "text": "#ニディガ https://t.co/ORWGy5o5dS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2126246264446624097",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 797,
+          "following_count": 827,
+          "like_count": 16593,
+          "listed_count": 0,
+          "media_count": 195,
+          "tweet_count": 5925
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-19T16:02:48.000Z",
+        "description": "정트 @4_up20",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 10,
+                "start": 3,
+                "username": "4_up20"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "spin-spin.com/H349_",
+                "end": 23,
+                "expanded_url": "https://spin-spin.com/H349_",
+                "start": 0,
+                "url": "https://t.co/3Rc9DCwAEd"
+              }
+            ]
+          }
+        },
+        "id": "2013280960922763264",
+        "is_identity_verified": false,
+        "location": "갑타 비스크돌 니케",
+        "most_recent_tweet_id": "2125985090778083329",
+        "name": "헹",
+        "pinned_tweet_id": "2114976604803993837",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2013280960922763264/1769437413",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013281536443863040/3lU2ZR8f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 233,
+          "following_count": 121,
+          "like_count": 694,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 672
+        },
+        "url": "https://t.co/3Rc9DCwAEd",
+        "username": "H349_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

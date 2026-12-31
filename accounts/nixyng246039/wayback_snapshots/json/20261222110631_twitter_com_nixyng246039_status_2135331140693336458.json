@@ -1,0 +1,384 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2135314417973866496"
+      ],
+      "media_source_tweet_id": [
+        "2135314445857599571"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2135331140693336458",
+    "created_at": "2026-12-22T11:06:31.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T12:06:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135331140693336458"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1535440050020061184",
+          "start": 3,
+          "username": "sewnui"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HXCAUtMxnQ",
+          "end": 44,
+          "expanded_url": "https://x.com/sewnui/status/2135314445857599571/video/1",
+          "media_key": "13_2135314417973866496",
+          "start": 21,
+          "url": "https://t.co/HXCAUtMxnQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135331140693336458",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2135314417973866496"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 74
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135314445857599571",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sewnui: 死別 歌いました https://t.co/HXCAUtMxnQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 22943,
+        "height": 1920,
+        "media_key": "13_2135314417973866496",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135314417973866496/img/mo83ow_TUEPmKGjc.jpg",
+        "public_metrics": {
+          "view_count": 726
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2135314417973866496/pl/AANw6EAJj1SGnBCp.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2135314417973866496/vid/avc1/480x852/O-cXERy7b-zvxN5K.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2135314417973866496/vid/avc1/1080x1920/gTEVCD0sQUAyWJrr.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2135314417973866496/vid/avc1/320x568/L8cXFsljjawRMa25.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2135314417973866496/vid/avc1/720x1280/1iDeh3Q6VpnXhEuq.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2135314417973866496"
+          ],
+          "media_source_tweet_id": [
+            "2135314445857599571"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2135331140693336458",
+        "created_at": "2026-12-22T11:06:31.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T12:06:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135331140693336458"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1535440050020061184",
+              "start": 3,
+              "username": "sewnui"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HXCAUtMxnQ",
+              "end": 44,
+              "expanded_url": "https://x.com/sewnui/status/2135314445857599571/video/1",
+              "media_key": "13_2135314417973866496",
+              "start": 21,
+              "url": "https://t.co/HXCAUtMxnQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135331140693336458",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2135314417973866496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 74
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135314445857599571",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sewnui: 死別 歌いました https://t.co/HXCAUtMxnQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2135314417973866496"
+          ]
+        },
+        "author_id": "1535440050020061184",
+        "conversation_id": "2135314445857599571",
+        "created_at": "2026-12-22T10:00:10.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T11:00:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135314445857599571"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HXCAUtMxnQ",
+              "end": 32,
+              "expanded_url": "https://x.com/sewnui/status/2135314445857599571/video/1",
+              "media_key": "13_2135314417973866496",
+              "start": 9,
+              "url": "https://t.co/HXCAUtMxnQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135314445857599571",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2135314417973866496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 57,
+          "impression_count": 7615,
+          "like_count": 510,
+          "quote_count": 2,
+          "reply_count": 5,
+          "retweet_count": 74
+        },
+        "reply_settings": "everyone",
+        "text": "死別 歌いました https://t.co/HXCAUtMxnQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2135331140693336458",
+        "name": "西南全球减速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 955,
+          "following_count": 910,
+          "like_count": 18830,
+          "listed_count": 0,
+          "media_count": 242,
+          "tweet_count": 6958
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-11T01:53:45.000Z",
+        "description": "https://t.co/1uKNlN4kmo 🪡 @_inuvw fa▶︎ #nuipic",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 46,
+                "start": 39,
+                "tag": "nuipic"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 33,
+                "start": 26,
+                "username": "_inuvw"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "youtube.com/c/sewnui",
+                "end": 23,
+                "expanded_url": "https://youtube.com/c/sewnui",
+                "start": 0,
+                "url": "https://t.co/1uKNlN4kmo"
+              }
+            ]
+          }
+        },
+        "id": "1535440050020061184",
+        "is_identity_verified": false,
+        "location": "sevvnui@gmail.com",
+        "most_recent_tweet_id": "2135314445857599571",
+        "name": "nui",
+        "pinned_tweet_id": "2133879969507844237",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1535440050020061184/1792201993",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111285275456651264/MggvfQa5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13128,
+          "following_count": 37,
+          "like_count": 0,
+          "listed_count": 36,
+          "media_count": 70,
+          "tweet_count": 151
+        },
+        "url": "",
+        "username": "sewnui",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

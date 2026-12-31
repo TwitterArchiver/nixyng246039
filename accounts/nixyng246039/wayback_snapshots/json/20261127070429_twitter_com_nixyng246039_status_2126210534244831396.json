@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2125930652398977222",
+    "created_at": "2026-11-27T07:04:29.000Z",
+    "display_text_range": [
+      13,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T08:04:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126210534244831396"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1979108124985561088",
+          "start": 0,
+          "username": "eguchi_egeg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126210534244831396",
+    "in_reply_to_user_id": "1979108124985561088",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125930652398977222",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@eguchi_egeg 为什么要重伤一个键盘"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15534,
+        "height": 1280,
+        "media_key": "13_2125930595108954112",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125930595108954112/img/zbao7AzHe1ro-JOY.jpg",
+        "public_metrics": {
+          "view_count": 1724
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125930595108954112/vid/avc1/320x568/nT4VB9N8A87fDI7w.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125930595108954112/vid/avc1/480x852/XFfnx9TTic8WS9xC.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125930595108954112/vid/avc1/720x1280/_FFEc2fp7sjXiJ__.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125930595108954112/pl/IFekeLNB_BYQ86TZ.m3u8?v=793"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2125930652398977222",
+        "created_at": "2026-11-27T07:04:29.000Z",
+        "display_text_range": [
+          13,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T08:04:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126210534244831396"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1979108124985561088",
+              "start": 0,
+              "username": "eguchi_egeg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126210534244831396",
+        "in_reply_to_user_id": "1979108124985561088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125930652398977222",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@eguchi_egeg 为什么要重伤一个键盘"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125930595108954112"
+          ]
+        },
+        "author_id": "1979108124985561088",
+        "conversation_id": "2125930652398977222",
+        "created_at": "2026-11-26T12:32:20.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T13:32:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125930652398977222"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eO5oZZn2Xb",
+              "end": 37,
+              "expanded_url": "https://x.com/eguchi_egeg/status/2125930652398977222/video/1",
+              "media_key": "13_2125930595108954112",
+              "start": 14,
+              "url": "https://t.co/eO5oZZn2Xb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125930652398977222",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2125930595108954112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 3169,
+          "like_count": 45,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 2
+        },
+        "reply_settings": "other",
+        "text": "這是我同學在puq發的視頻 https://t.co/eO5oZZn2Xb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2126210534244831396",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 796,
+          "following_count": 823,
+          "like_count": 16410,
+          "listed_count": 0,
+          "media_count": 193,
+          "tweet_count": 5865
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-17T08:52:09.000Z",
+        "description": "夢想",
+        "id": "1979108124985561088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126206373239427123",
+        "name": "えぐち",
+        "pinned_tweet_id": "2122962401834512858",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1979108124985561088/1760691760",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122893377347911680/5E7p-H3G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1285,
+          "following_count": 754,
+          "like_count": 6766,
+          "listed_count": 5,
+          "media_count": 240,
+          "tweet_count": 2022
+        },
+        "url": "",
+        "username": "eguchi_egeg",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

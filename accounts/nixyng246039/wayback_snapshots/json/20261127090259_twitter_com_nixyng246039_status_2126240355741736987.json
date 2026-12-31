@@ -1,0 +1,385 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2125766961640386560"
+      ],
+      "media_source_tweet_id": [
+        "2125766979357135223"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "conversation_id": "2126240355741736987",
+    "created_at": "2026-11-27T09:02:59.000Z",
+    "display_text_range": [
+      0,
+      97
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T10:02:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126240355741736987"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2122837942913716224",
+          "start": 3,
+          "username": "tahyelxl"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/GGGkNe52jK",
+          "end": 97,
+          "expanded_url": "https://x.com/John6g8m/status/2125766979357135223/video/1",
+          "media_key": "13_2125766961640386560",
+          "start": 74,
+          "url": "https://t.co/GGGkNe52jK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126240355741736987",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "13_2125766961640386560"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 86
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126139890802774433",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tahyelxl: la sensación de no poder hablar por el nudo en la garganta  https://t.co/GGGkNe52jK"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 17275,
+        "height": 654,
+        "media_key": "13_2125766961640386560",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125766961640386560/img/wO8ryl3LC7Sl__0d.jpg",
+        "public_metrics": {
+          "view_count": 158815
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125766961640386560/vid/avc1/366x270/J3we_hZqMEe-HMQ_.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125766961640386560/vid/avc1/488x360/sRUAbBKnDhbTuose.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125766961640386560/vid/avc1/888x654/Vk5y8tZ_-vZLI3lf.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125766961640386560/pl/Vrp-CTp9K0GS57vS.m3u8"
+          }
+        ],
+        "width": 888
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125766961640386560"
+          ],
+          "media_source_tweet_id": [
+            "2125766979357135223"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "conversation_id": "2126240355741736987",
+        "created_at": "2026-11-27T09:02:59.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:02:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126240355741736987"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2122837942913716224",
+              "start": 3,
+              "username": "tahyelxl"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GGGkNe52jK",
+              "end": 97,
+              "expanded_url": "https://x.com/John6g8m/status/2125766979357135223/video/1",
+              "media_key": "13_2125766961640386560",
+              "start": 74,
+              "url": "https://t.co/GGGkNe52jK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126240355741736987",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2125766961640386560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 86
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126139890802774433",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tahyelxl: la sensación de no poder hablar por el nudo en la garganta  https://t.co/GGGkNe52jK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125766961640386560"
+          ],
+          "media_source_tweet_id": [
+            "2125766979357135223"
+          ]
+        },
+        "author_id": "2122837942913716224",
+        "conversation_id": "2126139890802774433",
+        "created_at": "2026-11-27T02:23:46.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T03:23:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126139890802774433"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GGGkNe52jK",
+              "end": 83,
+              "expanded_url": "https://x.com/John6g8m/status/2125766979357135223/video/1",
+              "media_key": "13_2125766961640386560",
+              "start": 60,
+              "url": "https://t.co/GGGkNe52jK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126139890802774433",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2125766961640386560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 4703,
+          "like_count": 297,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 86
+        },
+        "reply_settings": "everyone",
+        "text": "la sensación de no poder hablar por el nudo en la garganta  https://t.co/GGGkNe52jK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125766961640386560"
+          ]
+        },
+        "author_id": "2112108006594768896",
+        "conversation_id": "2125766979357135223",
+        "created_at": "2026-11-26T01:41:57.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T02:41:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125766979357135223"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HqjvUsV360",
+              "end": 33,
+              "expanded_url": "https://x.com/John6g8m/status/2125766979357135223/video/1",
+              "media_key": "13_2125766961640386560",
+              "start": 10,
+              "url": "https://t.co/HqjvUsV360"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125766979357135223",
+        "lang": "ru",
+        "media_metadata": [
+          {
+            "media_key": "13_2125766961640386560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 565,
+          "impression_count": 242918,
+          "like_count": 4416,
+          "quote_count": 33,
+          "reply_count": 22,
+          "retweet_count": 1080
+        },
+        "reply_settings": "everyone",
+        "text": "проснулся https://t.co/HqjvUsV360"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2126240355741736987",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 796,
+          "following_count": 825,
+          "like_count": 16499,
+          "listed_count": 0,
+          "media_count": 195,
+          "tweet_count": 5903
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-17T23:43:31.000Z",
+        "description": "me voy a volver alcholico",
+        "id": "2122837942913716224",
+        "is_identity_verified": false,
+        "location": "#19",
+        "most_recent_tweet_id": "2126148875689869588",
+        "name": "tahiel",
+        "pinned_tweet_id": "2125688982734295183",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2122837942913716224/1795728961",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126067425082761216/9uZB70BY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 166,
+          "following_count": 139,
+          "like_count": 1156,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 275
+        },
+        "url": "",
+        "username": "tahyelxl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

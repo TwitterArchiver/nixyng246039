@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130012131726688256"
+      ],
+      "media_source_tweet_id": [
+        "2130012157677039771"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2128020396809084928",
+          "name": "テスト12月"
+        }
+      }
+    ],
+    "conversation_id": "2130356589538492597",
+    "created_at": "2026-12-08T17:39:25.000Z",
+    "display_text_range": [
+      0,
+      112
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T18:39:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130356589538492597"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1987505337210114048",
+          "start": 3,
+          "username": "Ayana_1201"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/stFXEeDqII",
+          "end": 112,
+          "expanded_url": "https://x.com/Ayana_1201/status/2130012157677039771/photo/1",
+          "media_key": "3_2130012131726688256",
+          "start": 89,
+          "url": "https://t.co/stFXEeDqII"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130356589538492597",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2130012131726688256"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 11
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130012157677039771",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Ayana_1201: =早饭\n想和大家交朋友 提前感谢帮转🙇‍♀️🙇‍♀️\n最近在搞管人/海猫/歌一手/音企\n无脑的网蛆 割o一体机\n有相同的兴趣欢迎互fo😽🤲🏻💕💕 https://t.co/stFXEeDqII"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2130012131726688256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9Sv57XgAAVHTu.jpg",
+        "width": 1537
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130012131747614720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9Sv6AW0AAGgJP.jpg",
+        "width": 1537
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130012131726688256"
+          ],
+          "media_source_tweet_id": [
+            "2130012157677039771"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2130356589538492597",
+        "created_at": "2026-12-08T17:39:25.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T18:39:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130356589538492597"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1987505337210114048",
+              "start": 3,
+              "username": "Ayana_1201"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/stFXEeDqII",
+              "end": 112,
+              "expanded_url": "https://x.com/Ayana_1201/status/2130012157677039771/photo/1",
+              "media_key": "3_2130012131726688256",
+              "start": 89,
+              "url": "https://t.co/stFXEeDqII"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130356589538492597",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130012131726688256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130012157677039771",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Ayana_1201: =早饭\n想和大家交朋友 提前感谢帮转🙇‍♀️🙇‍♀️\n最近在搞管人/海猫/歌一手/音企\n无脑的网蛆 割o一体机\n有相同的兴趣欢迎互fo😽🤲🏻💕💕 https://t.co/stFXEeDqII"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130012131726688256",
+            "3_2130012131747614720"
+          ]
+        },
+        "author_id": "1987505337210114048",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2130012157677039771",
+        "created_at": "2026-12-07T18:50:46.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T19:50:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130012157677039771"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/stFXEeDqII",
+              "end": 96,
+              "expanded_url": "https://x.com/Ayana_1201/status/2130012157677039771/photo/1",
+              "media_key": "3_2130012131726688256",
+              "start": 73,
+              "url": "https://t.co/stFXEeDqII"
+            },
+            {
+              "display_url": "pic.x.com/stFXEeDqII",
+              "end": 96,
+              "expanded_url": "https://x.com/Ayana_1201/status/2130012157677039771/photo/2",
+              "media_key": "3_2130012131747614720",
+              "start": 73,
+              "url": "https://t.co/stFXEeDqII"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130012157677039771",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130012131726688256"
+          },
+          {
+            "media_key": "3_2130012131747614720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 731,
+          "like_count": 33,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "=早饭\n想和大家交朋友 提前感谢帮转🙇‍♀️🙇‍♀️\n最近在搞管人/海猫/歌一手/音企\n无脑的网蛆 割o一体机\n有相同的兴趣欢迎互fo😽🤲🏻💕💕 https://t.co/stFXEeDqII"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2130356589538492597",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 906,
+          "following_count": 869,
+          "like_count": 17720,
+          "listed_count": 0,
+          "media_count": 219,
+          "tweet_count": 6481
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-09T12:59:56.000Z",
+        "description": "od｜メンへラ|18⬆️｜直fo就是喜欢你｜绝望的管吃",
+        "id": "1987505337210114048",
+        "is_identity_verified": false,
+        "location": "终之空",
+        "most_recent_tweet_id": "2130356349494300913",
+        "name": "早饭教_official",
+        "pinned_tweet_id": "2130012157677039771",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987505337210114048/1763382375",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129272180001431552/AcP0PYa8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 253,
+          "following_count": 244,
+          "like_count": 4661,
+          "listed_count": 0,
+          "media_count": 56,
+          "tweet_count": 646
+        },
+        "url": "",
+        "username": "Ayana_1201",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

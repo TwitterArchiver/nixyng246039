@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2128942485934047232"
+      ],
+      "media_source_tweet_id": [
+        "2132269336769483256"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "conversation_id": "2132710704461590948",
+    "created_at": "2026-12-15T05:33:50.000Z",
+    "display_text_range": [
+      0,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T06:33:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132710704461590948"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1358539444362608641",
+          "start": 3,
+          "username": "mikasagrada"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Gtc4SzM2so",
+          "end": 98,
+          "expanded_url": "https://x.com/mikasagrada/status/2132269336769483256/video/1",
+          "media_key": "13_2128942485934047232",
+          "start": 75,
+          "url": "https://t.co/Gtc4SzM2so"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132710704461590948",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "13_2128942485934047232"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 23907
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132269336769483256",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mikasagrada: Vivendo em um mundo onde comida engorda e sexo engravida. https://t.co/Gtc4SzM2so"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 30138,
+        "height": 720,
+        "media_key": "13_2128942485934047232",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128942485934047232/img/WEIaB_dFtYGn1LJ3.jpg",
+        "public_metrics": {
+          "view_count": 1461117
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128942485934047232/vid/avc1/360x270/pwbagUK_Xf79tHK0.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128942485934047232/vid/avc1/480x360/SDVtNCtz_QLVdW_4.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128942485934047232/vid/avc1/960x720/1AdtiE7iiOKsG5D7.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128942485934047232/pl/43hiSkh2QlXy38MA.m3u8?tag=14&v=cfc"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128942485934047232"
+          ],
+          "media_source_tweet_id": [
+            "2132269336769483256"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "conversation_id": "2132710704461590948",
+        "created_at": "2026-12-15T05:33:50.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T06:33:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132710704461590948"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1358539444362608641",
+              "start": 3,
+              "username": "mikasagrada"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Gtc4SzM2so",
+              "end": 98,
+              "expanded_url": "https://x.com/mikasagrada/status/2132269336769483256/video/1",
+              "media_key": "13_2128942485934047232",
+              "start": 75,
+              "url": "https://t.co/Gtc4SzM2so"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132710704461590948",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2128942485934047232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 23907
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132269336769483256",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mikasagrada: Vivendo em um mundo onde comida engorda e sexo engravida. https://t.co/Gtc4SzM2so"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128942485934047232"
+          ]
+        },
+        "author_id": "1358539444362608641",
+        "conversation_id": "2132269336769483256",
+        "created_at": "2026-12-14T00:20:00.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T01:20:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132269336769483256"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Gtc4SzM2so",
+              "end": 81,
+              "expanded_url": "https://x.com/mikasagrada/status/2132269336769483256/video/1",
+              "media_key": "13_2128942485934047232",
+              "start": 58,
+              "url": "https://t.co/Gtc4SzM2so"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132269336769483256",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2128942485934047232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4275,
+          "impression_count": 2949407,
+          "like_count": 123561,
+          "quote_count": 479,
+          "reply_count": 327,
+          "retweet_count": 23907
+        },
+        "reply_settings": "everyone",
+        "text": "Vivendo em um mundo onde comida engorda e sexo engravida. https://t.co/Gtc4SzM2so"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2132710704461590948",
+        "name": "西南全球减速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 918,
+          "following_count": 890,
+          "like_count": 18161,
+          "listed_count": 0,
+          "media_count": 229,
+          "tweet_count": 6716
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-07T22:13:49.000Z",
+        "description": "Tenho uma legião de divas | segue ae divas | contato dm 📩",
+        "id": "1358539444362608641",
+        "is_identity_verified": false,
+        "location": "Beverly Hills, CA",
+        "most_recent_tweet_id": "2132671994806116413",
+        "name": "mika",
+        "pinned_tweet_id": "2067636854963233171",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1358539444362608641/1773801866",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034098419405574144/zB7RtS9O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 96650,
+          "following_count": 3,
+          "like_count": 41144,
+          "listed_count": 49,
+          "media_count": 3604,
+          "tweet_count": 5695
+        },
+        "url": "",
+        "username": "mikasagrada",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2135438894225379328"
+      ],
+      "media_source_tweet_id": [
+        "2135438937321869493"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2135498372878623028",
+    "created_at": "2026-12-22T22:11:02.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T23:11:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135498372878623028"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2075312744417632256",
+          "start": 3,
+          "username": "4ksti7"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/xNRuF6LA0C",
+          "end": 48,
+          "expanded_url": "https://x.com/4ksti7/status/2135438937321869493/video/1",
+          "media_key": "13_2135438894225379328",
+          "start": 25,
+          "url": "https://t.co/xNRuF6LA0C"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135498372878623028",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2135438894225379328"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135438937321869493",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @4ksti7: 拍了一个药区版本的。好搞 https://t.co/xNRuF6LA0C"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 14534,
+        "height": 1280,
+        "media_key": "13_2135438894225379328",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135438894225379328/img/YFj2PUmfkwHNzgMB.jpg",
+        "public_metrics": {
+          "view_count": 517
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2135438894225379328/vid/avc1/320x568/nc2M9L2W9mBnP9oR.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2135438894225379328/vid/avc1/480x852/Dj2eHnQjXFFJ3lWb.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2135438894225379328/vid/avc1/720x1280/58B0oIR529Ybnfr2.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2135438894225379328/pl/rdjK7NEcoVbgJxsc.m3u8?v=dcf"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2135438894225379328"
+          ],
+          "media_source_tweet_id": [
+            "2135438937321869493"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2135498372878623028",
+        "created_at": "2026-12-22T22:11:02.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T23:11:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135498372878623028"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2075312744417632256",
+              "start": 3,
+              "username": "4ksti7"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/xNRuF6LA0C",
+              "end": 48,
+              "expanded_url": "https://x.com/4ksti7/status/2135438937321869493/video/1",
+              "media_key": "13_2135438894225379328",
+              "start": 25,
+              "url": "https://t.co/xNRuF6LA0C"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135498372878623028",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2135438894225379328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135438937321869493",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @4ksti7: 拍了一个药区版本的。好搞 https://t.co/xNRuF6LA0C"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2135438894225379328"
+          ]
+        },
+        "author_id": "2075312744417632256",
+        "conversation_id": "2135438937321869493",
+        "created_at": "2026-12-22T18:14:51.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T19:14:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135438937321869493"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xNRuF6LA0C",
+              "end": 36,
+              "expanded_url": "https://x.com/4ksti7/status/2135438937321869493/video/1",
+              "media_key": "13_2135438894225379328",
+              "start": 13,
+              "url": "https://t.co/xNRuF6LA0C"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135438937321869493",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2135438894225379328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 990,
+          "like_count": 21,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "拍了一个药区版本的。好搞 https://t.co/xNRuF6LA0C"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2135498380629688370",
+        "name": "西南全球减速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 957,
+          "following_count": 911,
+          "like_count": 18854,
+          "listed_count": 0,
+          "media_count": 242,
+          "tweet_count": 6968
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡 \n因为od我的脑子不太好\nUWU可以给推好听的摇滚乐\nhide/の子",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2135465168373174324",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124194820650635264/_Zq8itin_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 957,
+          "following_count": 597,
+          "like_count": 7644,
+          "listed_count": 1,
+          "media_count": 115,
+          "tweet_count": 780
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

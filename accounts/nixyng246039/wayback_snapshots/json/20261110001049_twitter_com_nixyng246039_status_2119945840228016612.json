@@ -1,0 +1,612 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109448399644979200"
+      ],
+      "media_source_tweet_id": [
+        "2109448406259425397"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "description": "Onimusha (鬼武者)",
+          "id": "1034870503427588096",
+          "name": "Onimusha"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Onimusha (鬼武者)",
+          "id": "1034870503427588096",
+          "name": "Onimusha"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1201644971855499264",
+          "name": "Retro gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491897364881178624",
+          "name": "Action-adventure games"
+        }
+      }
+    ],
+    "conversation_id": "2119945840228016612",
+    "created_at": "2026-11-10T00:10:49.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T01:10:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119945840228016612"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 25,
+          "start": 16,
+          "tag": "Onimusha"
+        },
+        {
+          "end": 32,
+          "start": 26,
+          "tag": "鬼武者WS"
+        },
+        {
+          "end": 55,
+          "start": 33,
+          "tag": "OnimushaWayOfTheSword"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "902207353021358080",
+          "start": 3,
+          "username": "YuLinXD"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/GM4JgtSYuS",
+          "end": 79,
+          "expanded_url": "https://x.com/YuLinXD/status/2109448406259425397/photo/1",
+          "media_key": "3_2109448399644979200",
+          "start": 56,
+          "url": "https://t.co/GM4JgtSYuS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119945840228016612",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2109448399644979200"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 123
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109448406259425397",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @YuLinXD: ⚔️ #Onimusha #鬼武者WS #OnimushaWayOfTheSword https://t.co/GM4JgtSYuS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1490,
+        "media_key": "3_2109448399644979200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUZEJKTa8AAIPnM.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109448399644979200"
+          ],
+          "media_source_tweet_id": [
+            "2109448406259425397"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "Onimusha (鬼武者)",
+              "id": "1034870503427588096",
+              "name": "Onimusha"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Onimusha (鬼武者)",
+              "id": "1034870503427588096",
+              "name": "Onimusha"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1201644971855499264",
+              "name": "Retro gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897364881178624",
+              "name": "Action-adventure games"
+            }
+          }
+        ],
+        "conversation_id": "2119945840228016612",
+        "created_at": "2026-11-10T00:10:49.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T01:10:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119945840228016612"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 25,
+              "start": 16,
+              "tag": "Onimusha"
+            },
+            {
+              "end": 32,
+              "start": 26,
+              "tag": "鬼武者WS"
+            },
+            {
+              "end": 55,
+              "start": 33,
+              "tag": "OnimushaWayOfTheSword"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "902207353021358080",
+              "start": 3,
+              "username": "YuLinXD"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GM4JgtSYuS",
+              "end": 79,
+              "expanded_url": "https://x.com/YuLinXD/status/2109448406259425397/photo/1",
+              "media_key": "3_2109448399644979200",
+              "start": 56,
+              "url": "https://t.co/GM4JgtSYuS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119945840228016612",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2109448399644979200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 123
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109448406259425397",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @YuLinXD: ⚔️ #Onimusha #鬼武者WS #OnimushaWayOfTheSword https://t.co/GM4JgtSYuS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109448399644979200"
+          ]
+        },
+        "author_id": "902207353021358080",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "Onimusha (鬼武者)",
+              "id": "1034870503427588096",
+              "name": "Onimusha"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Onimusha (鬼武者)",
+              "id": "1034870503427588096",
+              "name": "Onimusha"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1201644971855499264",
+              "name": "Retro gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897364881178624",
+              "name": "Action-adventure games"
+            }
+          }
+        ],
+        "conversation_id": "2109448406259425397",
+        "created_at": "2026-10-12T00:57:46.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T01:57:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109448406259425397"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 12,
+              "start": 3,
+              "tag": "Onimusha"
+            },
+            {
+              "end": 19,
+              "start": 13,
+              "tag": "鬼武者WS"
+            },
+            {
+              "end": 42,
+              "start": 20,
+              "tag": "OnimushaWayOfTheSword"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GM4JgtSYuS",
+              "end": 66,
+              "expanded_url": "https://x.com/YuLinXD/status/2109448406259425397/photo/1",
+              "media_key": "3_2109448399644979200",
+              "start": 43,
+              "url": "https://t.co/GM4JgtSYuS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109448406259425397",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2109448399644979200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 68,
+          "impression_count": 16552,
+          "like_count": 952,
+          "quote_count": 3,
+          "reply_count": 0,
+          "retweet_count": 123
+        },
+        "reply_settings": "everyone",
+        "text": "⚔️ #Onimusha #鬼武者WS #OnimushaWayOfTheSword https://t.co/GM4JgtSYuS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2119945840228016612",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2117406164858347529",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 724,
+          "following_count": 802,
+          "like_count": 15602,
+          "listed_count": 0,
+          "media_count": 178,
+          "tweet_count": 5626
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-08-28T16:32:49.000Z",
+        "description": "🚫Ai",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/21340861",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/21340861",
+                "start": 0,
+                "url": "https://t.co/U7iWgF8HDf"
+              }
+            ]
+          }
+        },
+        "id": "902207353021358080",
+        "is_identity_verified": false,
+        "location": "Raccoon City",
+        "most_recent_tweet_id": "2115294856524468628",
+        "name": "KYLE.",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/902207353021358080/1766416876",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028808477335031809/CZNIwDvf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3960,
+          "following_count": 173,
+          "like_count": 884,
+          "listed_count": 26,
+          "media_count": 54,
+          "tweet_count": 112
+        },
+        "url": "https://t.co/U7iWgF8HDf",
+        "username": "YuLinXD",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2134295086708244480"
+      ],
+      "media_source_tweet_id": [
+        "2134295091737247751"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "conversation_id": "2134374753163161748",
+    "created_at": "2026-12-19T19:46:10.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T20:46:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134374753163161748"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1916856698809323520",
+          "start": 3,
+          "username": "Dyoma092_CoE"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/vHHRe7znYR",
+          "end": 41,
+          "expanded_url": "https://x.com/Dyoma092_CoE/status/2134295091737247751/photo/1",
+          "media_key": "3_2134295086708244480",
+          "start": 18,
+          "url": "https://t.co/vHHRe7znYR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134374753163161748",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2134295086708244480"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 23
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134295091737247751",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Dyoma092_CoE: https://t.co/vHHRe7znYR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1270,
+        "media_key": "3_2134295086708244480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ6KEskbQAA22bi.jpg",
+        "width": 1700
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134295086708244480"
+          ],
+          "media_source_tweet_id": [
+            "2134295091737247751"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "conversation_id": "2134374753163161748",
+        "created_at": "2026-12-19T19:46:10.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T20:46:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134374753163161748"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1916856698809323520",
+              "start": 3,
+              "username": "Dyoma092_CoE"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vHHRe7znYR",
+              "end": 41,
+              "expanded_url": "https://x.com/Dyoma092_CoE/status/2134295091737247751/photo/1",
+              "media_key": "3_2134295086708244480",
+              "start": 18,
+              "url": "https://t.co/vHHRe7znYR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134374753163161748",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2134295086708244480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 23
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134295091737247751",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Dyoma092_CoE: https://t.co/vHHRe7znYR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134295086708244480"
+          ]
+        },
+        "author_id": "1916856698809323520",
+        "conversation_id": "2134295091737247751",
+        "created_at": "2026-12-19T14:29:37.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T15:29:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134295091737247751"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vHHRe7znYR",
+              "end": 23,
+              "expanded_url": "https://x.com/Dyoma092_CoE/status/2134295091737247751/photo/1",
+              "media_key": "3_2134295086708244480",
+              "start": 0,
+              "url": "https://t.co/vHHRe7znYR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134295091737247751",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2134295086708244480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 1262,
+          "like_count": 84,
+          "quote_count": 6,
+          "reply_count": 0,
+          "retweet_count": 23
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/vHHRe7znYR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2134374753163161748",
+        "name": "西南全球减速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 939,
+          "following_count": 908,
+          "like_count": 18633,
+          "listed_count": 0,
+          "media_count": 240,
+          "tweet_count": 6895
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-28T14:07:25.000Z",
+        "description": "성인 / 세포 잡다하게 먹고 그리는 계정 / 헛소리많음\n비계: @Dyoma092_bige",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 35,
+                "username": "Dyoma092_bige"
+              }
+            ]
+          }
+        },
+        "id": "1916856698809323520",
+        "is_identity_verified": false,
+        "location": "오탐사 쓰레기통",
+        "most_recent_tweet_id": "2134320601800323409",
+        "name": "됴마",
+        "pinned_tweet_id": "1996508400025534926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1916856698809323520/1765621055",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097672149834375168/RzCxcRKQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 405,
+          "following_count": 93,
+          "like_count": 8811,
+          "listed_count": 2,
+          "media_count": 80,
+          "tweet_count": 5357
+        },
+        "url": "",
+        "username": "Dyoma092_CoE",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

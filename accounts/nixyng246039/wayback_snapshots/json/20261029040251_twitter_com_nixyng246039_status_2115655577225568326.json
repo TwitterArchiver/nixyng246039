@@ -1,0 +1,499 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115393288798945280"
+      ],
+      "media_source_tweet_id": [
+        "2115393293458751681"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026820777",
+          "name": "Android"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Mobile",
+          "id": "848985956778561538",
+          "name": "Mobile"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026820777",
+          "name": "Android"
+        }
+      }
+    ],
+    "conversation_id": "2115655577225568326",
+    "created_at": "2026-10-29T04:02:51.000Z",
+    "display_text_range": [
+      0,
+      74
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T05:02:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115655577225568326"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 32,
+          "start": 20,
+          "tag": "leonkennedy"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1089530415423967233",
+          "start": 3,
+          "username": "quantum_liang_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/d3DAcy4DiY",
+          "end": 74,
+          "expanded_url": "https://x.com/quantum_liang_/status/2115393293458751681/photo/1",
+          "media_key": "3_2115393288798945280",
+          "start": 51,
+          "url": "https://t.co/d3DAcy4DiY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115655577225568326",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2115393288798945280"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1324
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115393293458751681",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @quantum_liang_: #leonkennedy \nleon but android https://t.co/d3DAcy4DiY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1134,
+        "media_key": "3_2115393288798945280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVti_QMbQAAWVvd.jpg",
+        "width": 1230
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115393288798945280"
+          ],
+          "media_source_tweet_id": [
+            "2115393293458751681"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          }
+        ],
+        "conversation_id": "2115655577225568326",
+        "created_at": "2026-10-29T04:02:51.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T05:02:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115655577225568326"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 32,
+              "start": 20,
+              "tag": "leonkennedy"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1089530415423967233",
+              "start": 3,
+              "username": "quantum_liang_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/d3DAcy4DiY",
+              "end": 74,
+              "expanded_url": "https://x.com/quantum_liang_/status/2115393293458751681/photo/1",
+              "media_key": "3_2115393288798945280",
+              "start": 51,
+              "url": "https://t.co/d3DAcy4DiY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115655577225568326",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2115393288798945280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1324
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115393293458751681",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @quantum_liang_: #leonkennedy \nleon but android https://t.co/d3DAcy4DiY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115393288798945280"
+          ]
+        },
+        "author_id": "1089530415423967233",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          }
+        ],
+        "conversation_id": "2115393293458751681",
+        "created_at": "2026-10-28T10:40:37.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T11:40:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115393293458751681"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 12,
+              "start": 0,
+              "tag": "leonkennedy"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/d3DAcy4DiY",
+              "end": 54,
+              "expanded_url": "https://x.com/quantum_liang_/status/2115393293458751681/photo/1",
+              "media_key": "3_2115393288798945280",
+              "start": 31,
+              "url": "https://t.co/d3DAcy4DiY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115393293458751681",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2115393288798945280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 806,
+          "impression_count": 50667,
+          "like_count": 9686,
+          "quote_count": 50,
+          "reply_count": 9,
+          "retweet_count": 1324
+        },
+        "reply_settings": "everyone",
+        "text": "#leonkennedy \nleon but android https://t.co/d3DAcy4DiY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2115655577225568326",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2087220625345847710",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 737,
+          "following_count": 797,
+          "like_count": 15433,
+          "listed_count": 0,
+          "media_count": 176,
+          "tweet_count": 5504
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-01-27T14:27:48.000Z",
+        "description": "偶爾發瘋｜中/Eng 👌｜23y",
+        "id": "1089530415423967233",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115624955660611844",
+        "name": "🐟",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1089530415423967233/1660220791",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033595298455687168/ve7IMI5F_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 550,
+          "following_count": 2026,
+          "like_count": 58627,
+          "listed_count": 3,
+          "media_count": 124,
+          "tweet_count": 1769
+        },
+        "url": "",
+        "username": "quantum_liang_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

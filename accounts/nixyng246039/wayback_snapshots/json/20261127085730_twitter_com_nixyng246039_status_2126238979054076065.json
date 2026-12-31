@@ -1,0 +1,333 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121857747327328256"
+      ],
+      "media_source_tweet_id": [
+        "2121857758937190871"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "conversation_id": "2126238979054076065",
+    "created_at": "2026-11-27T08:57:30.000Z",
+    "display_text_range": [
+      0,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T09:57:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126238979054076065"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1932018130731311105",
+          "start": 3,
+          "username": "IkTio85598"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pfbZE96aoY",
+          "end": 59,
+          "expanded_url": "https://x.com/IkTio85598/status/2121857758937190871/photo/1",
+          "media_key": "3_2121857747327328256",
+          "start": 36,
+          "url": "https://t.co/pfbZE96aoY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126238979054076065",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121857747327328256"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 48
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121857758937190871",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @IkTio85598: 自介图—我想交到些新朋友，可以转转吗？ https://t.co/pfbZE96aoY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1008,
+        "media_key": "3_2121857747327328256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJaYQ1bIAAMWbF.jpg",
+        "width": 1024
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121857747318890496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJaYQzaYAAfLST.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121857747327328256"
+          ],
+          "media_source_tweet_id": [
+            "2121857758937190871"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "conversation_id": "2126238979054076065",
+        "created_at": "2026-11-27T08:57:30.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:57:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126238979054076065"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1932018130731311105",
+              "start": 3,
+              "username": "IkTio85598"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pfbZE96aoY",
+              "end": 59,
+              "expanded_url": "https://x.com/IkTio85598/status/2121857758937190871/photo/1",
+              "media_key": "3_2121857747327328256",
+              "start": 36,
+              "url": "https://t.co/pfbZE96aoY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126238979054076065",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121857747327328256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 48
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121857758937190871",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @IkTio85598: 自介图—我想交到些新朋友，可以转转吗？ https://t.co/pfbZE96aoY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121857747327328256",
+            "3_2121857747318890496"
+          ]
+        },
+        "author_id": "1932018130731311105",
+        "conversation_id": "2121857758937190871",
+        "created_at": "2026-11-15T06:48:06.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T07:48:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121857758937190871"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pfbZE96aoY",
+              "end": 43,
+              "expanded_url": "https://x.com/IkTio85598/status/2121857758937190871/photo/1",
+              "media_key": "3_2121857747327328256",
+              "start": 20,
+              "url": "https://t.co/pfbZE96aoY"
+            },
+            {
+              "display_url": "pic.x.com/pfbZE96aoY",
+              "end": 43,
+              "expanded_url": "https://x.com/IkTio85598/status/2121857758937190871/photo/2",
+              "media_key": "3_2121857747318890496",
+              "start": 20,
+              "url": "https://t.co/pfbZE96aoY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121857758937190871",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121857747327328256"
+          },
+          {
+            "media_key": "3_2121857747318890496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 14185,
+          "like_count": 82,
+          "quote_count": 2,
+          "reply_count": 13,
+          "retweet_count": 48
+        },
+        "reply_settings": "everyone",
+        "text": "自介图—我想交到些新朋友，可以转转吗？ https://t.co/pfbZE96aoY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2126238979054076065",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 796,
+          "following_count": 825,
+          "like_count": 16474,
+          "listed_count": 0,
+          "media_count": 195,
+          "tweet_count": 5897
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T10:13:21.000Z",
+        "description": "同等生物 我们急需一些拯救世界的帮助",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/pr80137",
+                "end": 23,
+                "expanded_url": "https://t.me/pr80137",
+                "start": 0,
+                "url": "https://t.co/0CNCNidqtI"
+              }
+            ]
+          }
+        },
+        "id": "1932018130731311105",
+        "is_identity_verified": false,
+        "location": "加入我的频道",
+        "most_recent_tweet_id": "2126238417210212673",
+        "name": "晴天",
+        "pinned_tweet_id": "2121857758937190871",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932018130731311105/1792731343",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125211156881248256/ArymX58f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 568,
+          "following_count": 97,
+          "like_count": 1897,
+          "listed_count": 1,
+          "media_count": 97,
+          "tweet_count": 902
+        },
+        "url": "https://t.co/0CNCNidqtI",
+        "username": "IkTio85598",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

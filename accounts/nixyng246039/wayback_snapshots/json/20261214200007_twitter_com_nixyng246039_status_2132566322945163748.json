@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132159020370993152"
+      ],
+      "media_source_tweet_id": [
+        "2132159064494964927"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2132566322945163748",
+    "created_at": "2026-12-14T20:00:07.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T21:00:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132566322945163748"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1677134962024382465",
+          "start": 3,
+          "username": "MphiomegaphiM"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/9nKnIPWZxC",
+          "end": 140,
+          "expanded_url": "https://x.com/MphiomegaphiM/status/2132159064494964927/photo/1",
+          "media_key": "3_2132159020370993152",
+          "start": 117,
+          "url": "https://t.co/9nKnIPWZxC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132566322945163748",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2132159020370993152"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 81
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132159064494964927",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MphiomegaphiM: 因为买的烟太多了抽不完所以想搞个抽奖涨涨粉。。。\n都是中免买的放心抽，绝对正品\n一等奖：爱喜香芋＊2  \n二等奖：爱喜巧克力＊3 \n三等奖：万宝路热带水果＊4\n关注转发评论，12.19gork开 https://t.co/9nKnIPWZxC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2132159020370993152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZbzVRXboAAvTMT.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132159020370993152"
+          ],
+          "media_source_tweet_id": [
+            "2132159064494964927"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2132566322945163748",
+        "created_at": "2026-12-14T20:00:07.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T21:00:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132566322945163748"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1677134962024382465",
+              "start": 3,
+              "username": "MphiomegaphiM"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9nKnIPWZxC",
+              "end": 140,
+              "expanded_url": "https://x.com/MphiomegaphiM/status/2132159064494964927/photo/1",
+              "media_key": "3_2132159020370993152",
+              "start": 117,
+              "url": "https://t.co/9nKnIPWZxC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132566322945163748",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132159020370993152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 81
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132159064494964927",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MphiomegaphiM: 因为买的烟太多了抽不完所以想搞个抽奖涨涨粉。。。\n都是中免买的放心抽，绝对正品\n一等奖：爱喜香芋＊2  \n二等奖：爱喜巧克力＊3 \n三等奖：万宝路热带水果＊4\n关注转发评论，12.19gork开 https://t.co/9nKnIPWZxC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132159020370993152"
+          ]
+        },
+        "author_id": "1677134962024382465",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2132159064494964927",
+        "created_at": "2026-12-13T17:01:49.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T18:01:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132159064494964927"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9nKnIPWZxC",
+              "end": 121,
+              "expanded_url": "https://x.com/MphiomegaphiM/status/2132159064494964927/photo/1",
+              "media_key": "3_2132159020370993152",
+              "start": 98,
+              "url": "https://t.co/9nKnIPWZxC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132159064494964927",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132159020370993152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 2967,
+          "like_count": 88,
+          "quote_count": 4,
+          "reply_count": 90,
+          "retweet_count": 81
+        },
+        "reply_settings": "everyone",
+        "text": "因为买的烟太多了抽不完所以想搞个抽奖涨涨粉。。。\n都是中免买的放心抽，绝对正品\n一等奖：爱喜香芋＊2  \n二等奖：爱喜巧克力＊3 \n三等奖：万宝路热带水果＊4\n关注转发评论，12.19gork开 https://t.co/9nKnIPWZxC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2132566322945163748",
+        "name": "西南全球减速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 919,
+          "following_count": 891,
+          "like_count": 18081,
+          "listed_count": 0,
+          "media_count": 229,
+          "tweet_count": 6699
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-07T01:59:00.000Z",
+        "description": "我是猫咪#ΦωΦ@Ma0m1pop上一世我被冻结账号，这一世我只想有个安稳的晚年\n080712大一休学中，💊｜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 8,
+                "username": "Ma0m1pop"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%CF%86%CF%89%C…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%CF%86%CF%89%CF%86/pub",
+                "start": 0,
+                "url": "https://t.co/Y26U8Ah43F"
+              }
+            ]
+          }
+        },
+        "id": "1677134962024382465",
+        "is_identity_verified": false,
+        "location": "第四维度",
+        "most_recent_tweet_id": "2132503158127722618",
+        "name": "猫咪#ΦωΦ*2.0",
+        "pinned_tweet_id": "2122409080988069970",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1677134962024382465/1795053902",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121568913641132032/-YOnjYEy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 319,
+          "following_count": 301,
+          "like_count": 270,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 307
+        },
+        "url": "https://t.co/Y26U8Ah43F",
+        "username": "MphiomegaphiM",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

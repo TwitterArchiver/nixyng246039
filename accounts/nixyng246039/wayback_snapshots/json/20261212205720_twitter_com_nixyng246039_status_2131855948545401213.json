@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2131666903555010590",
+    "created_at": "2026-12-12T20:57:20.000Z",
+    "display_text_range": [
+      8,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T21:57:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131855948545401213"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1923482826395222016",
+          "start": 0,
+          "username": "sq0mm2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131855948545401213",
+    "in_reply_to_user_id": "1923482826395222016",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131666903555010590",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sq0mm2 香就可劲造啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2131666903555010590",
+        "created_at": "2026-12-12T20:57:20.000Z",
+        "display_text_range": [
+          8,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T21:57:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131855948545401213"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1923482826395222016",
+              "start": 0,
+              "username": "sq0mm2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131855948545401213",
+        "in_reply_to_user_id": "1923482826395222016",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131666903555010590",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sq0mm2 香就可劲造啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1923482826395222016",
+        "conversation_id": "2131666903555010590",
+        "created_at": "2026-12-12T08:26:08.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T09:26:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131666903555010590"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131666903555010590",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 26,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "爹娘买十斤大苹果放烂了坤都不坤，对象买个苹果糖艾玛香啊造啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2131855948545401213",
+        "name": "西南全球减速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 917,
+          "following_count": 884,
+          "like_count": 17999,
+          "listed_count": 0,
+          "media_count": 228,
+          "tweet_count": 6655
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-16T20:57:05.000Z",
+        "description": "=总子/11年生/为了喜欢的人戒掉不良嗜好\n只是把这里当朋友圈，随意评论😚\n前世被影限，正在寻找互fo，同类互fo👌🏻",
+        "id": "1923482826395222016",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131820073350471826",
+        "name": "要钱不要吸毒2.0",
+        "pinned_tweet_id": "2130183396928389457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1923482826395222016/1796708604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130176348878671872/hXpecsGJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18,
+          "following_count": 17,
+          "like_count": 22,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 31
+        },
+        "url": "",
+        "username": "sq0mm2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

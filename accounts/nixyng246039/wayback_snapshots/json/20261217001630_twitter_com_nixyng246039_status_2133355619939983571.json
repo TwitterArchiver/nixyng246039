@@ -1,0 +1,537 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2133244740674224128"
+      ],
+      "media_source_tweet_id": [
+        "2133244746059628869"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      }
+    ],
+    "conversation_id": "2133355619939983571",
+    "created_at": "2026-12-17T00:16:30.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T01:16:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133355619939983571"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1864683364089028608",
+          "start": 3,
+          "username": "qaq_gako7"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rk3NZfL7Ar",
+          "end": 138,
+          "expanded_url": "https://x.com/qaq_gako7/status/2133244746059628869/photo/1",
+          "media_key": "3_2133244740674224128",
+          "start": 115,
+          "url": "https://t.co/rk3NZfL7Ar"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133355619939983571",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2133244740674224128"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 26
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133244746059628869",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @qaq_gako7: 新上置顶自介\n七｜07｜英国｜infp\n同类欢迎互fo 查成分\n转关评参与圣诞节开grok不抽空白三无小号\n一等奖：20r*1\n二等奖：10r*2\n三等奖：5.2*3\n原谅我没什么钱w\n谢谢你们啦🩷 https://t.co/rk3NZfL7Ar"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1914,
+        "media_key": "3_2133244740674224128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZrOygrbgAAW5G1.jpg",
+        "width": 1320
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2133244740657438720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZrOygnbYAAWg7o.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2133244740665819136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZrOygpbQAAvwXC.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2133244740674195456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZrOygrbEAAJKJ7.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2133244740661567488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZrOygoaYAAIOwx.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133244740674224128"
+          ],
+          "media_source_tweet_id": [
+            "2133244746059628869"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2133355619939983571",
+        "created_at": "2026-12-17T00:16:30.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T01:16:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133355619939983571"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1864683364089028608",
+              "start": 3,
+              "username": "qaq_gako7"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rk3NZfL7Ar",
+              "end": 138,
+              "expanded_url": "https://x.com/qaq_gako7/status/2133244746059628869/photo/1",
+              "media_key": "3_2133244740674224128",
+              "start": 115,
+              "url": "https://t.co/rk3NZfL7Ar"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133355619939983571",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133244740674224128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133244746059628869",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @qaq_gako7: 新上置顶自介\n七｜07｜英国｜infp\n同类欢迎互fo 查成分\n转关评参与圣诞节开grok不抽空白三无小号\n一等奖：20r*1\n二等奖：10r*2\n三等奖：5.2*3\n原谅我没什么钱w\n谢谢你们啦🩷 https://t.co/rk3NZfL7Ar"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133244740674224128",
+            "3_2133244740657438720",
+            "3_2133244740665819136",
+            "3_2133244740674195456",
+            "3_2133244740661567488"
+          ]
+        },
+        "author_id": "1864683364089028608",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2133244746059628869",
+        "created_at": "2026-12-16T16:55:55.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T17:55:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133244746059628869"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rk3NZfL7Ar",
+              "end": 123,
+              "expanded_url": "https://x.com/qaq_gako7/status/2133244746059628869/photo/1",
+              "media_key": "3_2133244740674224128",
+              "start": 100,
+              "url": "https://t.co/rk3NZfL7Ar"
+            },
+            {
+              "display_url": "pic.x.com/rk3NZfL7Ar",
+              "end": 123,
+              "expanded_url": "https://x.com/qaq_gako7/status/2133244746059628869/photo/2",
+              "media_key": "3_2133244740657438720",
+              "start": 100,
+              "url": "https://t.co/rk3NZfL7Ar"
+            },
+            {
+              "display_url": "pic.x.com/rk3NZfL7Ar",
+              "end": 123,
+              "expanded_url": "https://x.com/qaq_gako7/status/2133244746059628869/photo/3",
+              "media_key": "3_2133244740665819136",
+              "start": 100,
+              "url": "https://t.co/rk3NZfL7Ar"
+            },
+            {
+              "display_url": "pic.x.com/rk3NZfL7Ar",
+              "end": 123,
+              "expanded_url": "https://x.com/qaq_gako7/status/2133244746059628869/photo/4",
+              "media_key": "3_2133244740674195456",
+              "start": 100,
+              "url": "https://t.co/rk3NZfL7Ar"
+            },
+            {
+              "display_url": "pic.x.com/rk3NZfL7Ar",
+              "end": 123,
+              "expanded_url": "https://x.com/qaq_gako7/status/2133244746059628869/photo/5",
+              "media_key": "3_2133244740661567488",
+              "start": 100,
+              "url": "https://t.co/rk3NZfL7Ar"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133244746059628869",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133244740674224128"
+          },
+          {
+            "media_key": "3_2133244740657438720"
+          },
+          {
+            "media_key": "3_2133244740665819136"
+          },
+          {
+            "media_key": "3_2133244740674195456"
+          },
+          {
+            "media_key": "3_2133244740661567488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1489,
+          "like_count": 41,
+          "quote_count": 0,
+          "reply_count": 24,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "新上置顶自介\n七｜07｜英国｜infp\n同类欢迎互fo 查成分\n转关评参与圣诞节开grok不抽空白三无小号\n一等奖：20r*1\n二等奖：10r*2\n三等奖：5.2*3\n原谅我没什么钱w\n谢谢你们啦🩷 https://t.co/rk3NZfL7Ar"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2133355619939983571",
+        "name": "西南全球减速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 923,
+          "following_count": 894,
+          "like_count": 18411,
+          "listed_count": 0,
+          "media_count": 231,
+          "tweet_count": 6797
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-05T14:48:58.000Z",
+        "description": "07｜INFP｜💊🔪🩸｜低能量人群\n喜欢一切可爱的东西",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qaq_gako7",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qaq_gako7",
+                "start": 0,
+                "url": "https://t.co/0g2XYCkcsZ"
+              }
+            ]
+          }
+        },
+        "id": "1864683364089028608",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2133282872392077817",
+        "name": "七",
+        "pinned_tweet_id": "2133244746059628869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1864683364089028608/1795303292",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2133212800688463872/Ibts549c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 694,
+          "following_count": 387,
+          "like_count": 4353,
+          "listed_count": 0,
+          "media_count": 116,
+          "tweet_count": 1117
+        },
+        "url": "https://t.co/0g2XYCkcsZ",
+        "username": "qaq_gako7",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2134378405139546509",
+    "created_at": "2026-12-19T20:00:41.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T21:00:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134378405139546509"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "872464149552316416",
+          "start": 3,
+          "username": "Nmai3003"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134378405139546509",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2636
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133701405588492794",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Nmai3003: 中国行きたいけど知ってる中国語が全然なくて、このままだと小籠包にされてしまう"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2134378405139546509",
+        "created_at": "2026-12-19T20:00:41.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T21:00:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134378405139546509"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "872464149552316416",
+              "start": 3,
+              "username": "Nmai3003"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134378405139546509",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2636
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133701405588492794",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Nmai3003: 中国行きたいけど知ってる中国語が全然なくて、このままだと小籠包にされてしまう"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "872464149552316416",
+        "conversation_id": "2133701405588492794",
+        "created_at": "2026-12-17T23:10:32.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T00:10:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133701405588492794"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2133701405588492794",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3373,
+          "impression_count": 3389850,
+          "like_count": 66637,
+          "quote_count": 181,
+          "reply_count": 497,
+          "retweet_count": 2636
+        },
+        "reply_settings": "everyone",
+        "text": "中国行きたいけど知ってる中国語が全然なくて、このままだと小籠包にされてしまう"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2134378405139546509",
+        "name": "西南全球减速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 939,
+          "following_count": 909,
+          "like_count": 18666,
+          "listed_count": 0,
+          "media_count": 240,
+          "tweet_count": 6898
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-06-07T14:43:57.000Z",
+        "description": "エラ呼吸してる 昼寝してる 鶏は皮をパリパリに焼く",
+        "id": "872464149552316416",
+        "is_identity_verified": false,
+        "location": "ペットボトル",
+        "most_recent_tweet_id": "2134282588386976040",
+        "name": "ルル",
+        "pinned_tweet_id": "1708402180179550293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/872464149552316416/1612561509",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1943748558278238208/brcMSuh4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 867,
+          "following_count": 563,
+          "like_count": 23581,
+          "listed_count": 18,
+          "media_count": 9714,
+          "tweet_count": 70787
+        },
+        "url": "",
+        "username": "Nmai3003",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

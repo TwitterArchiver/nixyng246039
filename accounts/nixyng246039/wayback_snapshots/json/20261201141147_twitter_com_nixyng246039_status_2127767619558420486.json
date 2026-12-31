@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2127671830588854273",
+    "created_at": "2026-12-01T14:11:47.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T15:11:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127767619558420486"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1717787705881546752",
+          "start": 0,
+          "username": "SumishiroMossee"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127767619558420486",
+    "in_reply_to_user_id": "1717787705881546752",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127671830588854273",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SumishiroMossee 蹲蹲！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2127671830588854273",
+        "created_at": "2026-12-01T14:11:47.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T15:11:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127767619558420486"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1717787705881546752",
+              "start": 0,
+              "username": "SumishiroMossee"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127767619558420486",
+        "in_reply_to_user_id": "1717787705881546752",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127671830588854273",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SumishiroMossee 蹲蹲！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1717787705881546752",
+        "conversation_id": "2127671830588854273",
+        "created_at": "2026-12-01T07:51:09.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T08:51:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127671830588854273"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127671830588854273",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 535,
+          "like_count": 23,
+          "quote_count": 0,
+          "reply_count": 20,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "哇居然又是500帖又是30fo（？）搞个12月第一杯奶茶小抽奖吧ദ്ദി˶˃ ᵕ ˂ )✧\n一等奖：任意奶茶或折现28.88\n二等奖：想不出来了直接折现18.88，或者20内随意报销\n三等奖：8.88\nfo+赞+评论参与哇——"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2127767619558420486",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 842,
+          "following_count": 818,
+          "like_count": 16963,
+          "listed_count": 0,
+          "media_count": 202,
+          "tweet_count": 6058
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-27T06:18:24.000Z",
+        "description": "骂同事骂老板专用号，日常碎碎念，很无趣的一个人",
+        "id": "1717787705881546752",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127755187624595544",
+        "name": "墨素",
+        "pinned_tweet_id": "2127590508558209131",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1717787705881546752/1785826707",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084534402772832256/UtBRleHy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 47,
+          "following_count": 57,
+          "like_count": 580,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 541
+        },
+        "url": "",
+        "username": "SumishiroMossee",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

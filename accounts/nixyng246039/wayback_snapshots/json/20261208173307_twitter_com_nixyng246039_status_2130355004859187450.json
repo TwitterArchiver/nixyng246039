@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2130206853409784194",
+    "created_at": "2026-12-08T17:33:07.000Z",
+    "display_text_range": [
+      13,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T18:33:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130355004859187450"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1865480322978349056",
+          "start": 0,
+          "username": "CharaG51669"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130355004859187450",
+    "in_reply_to_user_id": "1865480322978349056",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130206853409784194",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CharaG51669 卧槽妈妈真的好美丽我哭了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2240,
+        "media_key": "3_2130206824955547648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZAD0iuWkAAaqhx.jpg",
+        "width": 1260
+      },
+      {
+        "height": 2240,
+        "media_key": "3_2130206838566080512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZAD1VbW0AAbr0P.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2130206853409784194",
+        "created_at": "2026-12-08T17:33:07.000Z",
+        "display_text_range": [
+          13,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T18:33:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130355004859187450"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1865480322978349056",
+              "start": 0,
+              "username": "CharaG51669"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130355004859187450",
+        "in_reply_to_user_id": "1865480322978349056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130206853409784194",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CharaG51669 卧槽妈妈真的好美丽我哭了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130206824955547648",
+            "3_2130206838566080512"
+          ]
+        },
+        "author_id": "1865480322978349056",
+        "conversation_id": "2130206853409784194",
+        "created_at": "2026-12-08T07:44:25.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T08:44:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130206853409784194"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GnApdSMrR1",
+              "end": 47,
+              "expanded_url": "https://x.com/CharaG51669/status/2130206853409784194/photo/1",
+              "media_key": "3_2130206824955547648",
+              "start": 24,
+              "url": "https://t.co/GnApdSMrR1"
+            },
+            {
+              "display_url": "pic.x.com/GnApdSMrR1",
+              "end": 47,
+              "expanded_url": "https://x.com/CharaG51669/status/2130206853409784194/photo/2",
+              "media_key": "3_2130206838566080512",
+              "start": 24,
+              "url": "https://t.co/GnApdSMrR1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130206853409784194",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130206824955547648"
+          },
+          {
+            "media_key": "3_2130206838566080512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 606,
+          "like_count": 27,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "昨天磕猛了药效中染了染头发，没漂到位不太上色🥺 https://t.co/GnApdSMrR1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2130355004859187450",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 906,
+          "following_count": 868,
+          "like_count": 17715,
+          "listed_count": 0,
+          "media_count": 219,
+          "tweet_count": 6477
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-07T19:36:09.000Z",
+        "description": "06/抑郁焦虑 /有老公/💊🔪🩸🚬\n互fo请私信💖/欢迎私信/叫我小侑就好喵\n现居深圳，欢迎小萌物们找我玩！\n不收门了可以找我退门费感谢你们\n希望你们生活幸福哦！\n别骂我我的心理素质很脆…",
+        "id": "1865480322978349056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130290559986143698",
+        "name": "OnoderaYuu（侑）",
+        "pinned_tweet_id": "2126339808033493004",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1865480322978349056/1782597114",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1865662167120564224/GiHXnwwq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 631,
+          "following_count": 499,
+          "like_count": 1694,
+          "listed_count": 0,
+          "media_count": 105,
+          "tweet_count": 1076
+        },
+        "url": "",
+        "username": "CharaG51669",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

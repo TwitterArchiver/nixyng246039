@@ -1,0 +1,355 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2135322074344566784"
+      ],
+      "media_source_tweet_id": [
+        "2135322084486316133"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2135500177867944062",
+    "created_at": "2026-12-22T22:18:12.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T23:18:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135500177867944062"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2112517952344096768",
+          "start": 3,
+          "username": "Linsu_0211"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/jGUHozZrMC",
+          "end": 39,
+          "expanded_url": "https://x.com/Linsu_0211/status/2135322084486316133/photo/1",
+          "media_key": "3_2135322074344566784",
+          "start": 16,
+          "url": "https://t.co/jGUHozZrMC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135500177867944062",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2135322074344566784"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135322084486316133",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Linsu_0211: https://t.co/jGUHozZrMC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1079,
+        "media_key": "3_2135322074344566784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaIwHPpbsAAK3mk.jpg",
+        "width": 1079
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135322074344566784"
+          ],
+          "media_source_tweet_id": [
+            "2135322084486316133"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2135500177867944062",
+        "created_at": "2026-12-22T22:18:12.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T23:18:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135500177867944062"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2112517952344096768",
+              "start": 3,
+              "username": "Linsu_0211"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jGUHozZrMC",
+              "end": 39,
+              "expanded_url": "https://x.com/Linsu_0211/status/2135322084486316133/photo/1",
+              "media_key": "3_2135322074344566784",
+              "start": 16,
+              "url": "https://t.co/jGUHozZrMC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135500177867944062",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2135322074344566784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135322084486316133",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Linsu_0211: https://t.co/jGUHozZrMC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135322074344566784"
+          ]
+        },
+        "author_id": "2112517952344096768",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2135322084486316133",
+        "created_at": "2026-12-22T10:30:31.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T11:30:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135322084486316133"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jGUHozZrMC",
+              "end": 23,
+              "expanded_url": "https://x.com/Linsu_0211/status/2135322084486316133/photo/1",
+              "media_key": "3_2135322074344566784",
+              "start": 0,
+              "url": "https://t.co/jGUHozZrMC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135322084486316133",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2135322074344566784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 439,
+          "like_count": 15,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/jGUHozZrMC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2135500177867944062",
+        "name": "西南全球减速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 957,
+          "following_count": 912,
+          "like_count": 18868,
+          "listed_count": 0,
+          "media_count": 242,
+          "tweet_count": 6972
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-20T12:16:30.000Z",
+        "description": "這裡鱗溯 女孩子互fo大歡迎 我🔪/o/高負能/嘴髒\n一切友好\n不建政。\n我接雪兔定制\n提問箱：https://t.co/xnmQv3MTvh\n抑郁/焦虑/躁狂/精分/… 治疗中\n我接伤口定制 互fo大欢迎\n🚪52 解锁好友位 不开放朋友圈 但是消息看到都会回",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/linsu_1102",
+                "end": 71,
+                "expanded_url": "https://ngl.link/linsu_1102",
+                "start": 48,
+                "url": "https://t.co/xnmQv3MTvh"
+              }
+            ]
+          }
+        },
+        "id": "2112517952344096768",
+        "is_identity_verified": false,
+        "location": "Tokyo",
+        "most_recent_tweet_id": "2135399009565209070",
+        "name": "鱗（接雪兔定制）",
+        "pinned_tweet_id": "2131974802630193503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2112517952344096768/1792498729",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132140377360805888/rSRuXpzQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 669,
+          "following_count": 95,
+          "like_count": 2900,
+          "listed_count": 1,
+          "media_count": 78,
+          "tweet_count": 591
+        },
+        "url": "",
+        "username": "Linsu_0211",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

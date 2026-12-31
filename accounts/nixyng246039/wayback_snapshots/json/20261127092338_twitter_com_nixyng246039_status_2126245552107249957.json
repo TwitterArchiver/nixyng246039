@@ -1,0 +1,340 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126213370584104960"
+      ],
+      "media_source_tweet_id": [
+        "2126213540499595356"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2126245552107249957",
+    "created_at": "2026-11-27T09:23:38.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T10:23:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126245552107249957"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1723559131846705152",
+          "start": 3,
+          "username": "cabrero_na66160"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/CtXvag0mrs",
+          "end": 52,
+          "expanded_url": "https://x.com/cabrero_na66160/status/2126213540499595356/photo/1",
+          "media_key": "3_2126213370584104960",
+          "start": 29,
+          "url": "https://t.co/CtXvag0mrs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126245552107249957",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126213370584104960"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126213540499595356",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @cabrero_na66160: 似乎有点不对劲 https://t.co/CtXvag0mrs"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 300,
+        "media_key": "3_2126213370584104960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHTy55aAAAgmEj.png",
+        "width": 607
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126213370584104960"
+          ],
+          "media_source_tweet_id": [
+            "2126213540499595356"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126245552107249957",
+        "created_at": "2026-11-27T09:23:38.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:23:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126245552107249957"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1723559131846705152",
+              "start": 3,
+              "username": "cabrero_na66160"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CtXvag0mrs",
+              "end": 52,
+              "expanded_url": "https://x.com/cabrero_na66160/status/2126213540499595356/photo/1",
+              "media_key": "3_2126213370584104960",
+              "start": 29,
+              "url": "https://t.co/CtXvag0mrs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126245552107249957",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126213370584104960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126213540499595356",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @cabrero_na66160: 似乎有点不对劲 https://t.co/CtXvag0mrs"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126213370584104960"
+          ]
+        },
+        "author_id": "1723559131846705152",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126213540499595356",
+        "created_at": "2026-11-27T07:16:25.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T08:16:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126213540499595356"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CtXvag0mrs",
+              "end": 31,
+              "expanded_url": "https://x.com/cabrero_na66160/status/2126213540499595356/photo/1",
+              "media_key": "3_2126213370584104960",
+              "start": 8,
+              "url": "https://t.co/CtXvag0mrs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126213540499595356",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126213370584104960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 67,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "似乎有点不对劲 https://t.co/CtXvag0mrs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2126245552107249957",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 797,
+          "following_count": 827,
+          "like_count": 16579,
+          "listed_count": 0,
+          "media_count": 195,
+          "tweet_count": 5920
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-12T04:31:45.000Z",
+        "description": "夏色祭单推人||不建政不搞黄 一个人在那幻想||pr戒断成功wok\n//我是小貘，一只食梦貘\n让我吃掉你的噩梦，给你一个香香软软的美梦～",
+        "id": "1723559131846705152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126213540499595356",
+        "name": "Molise🏮🏮",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723559131846705152/1749006596",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1911606973637828608/rg1-sH-1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 137,
+          "following_count": 787,
+          "like_count": 18195,
+          "listed_count": 0,
+          "media_count": 47,
+          "tweet_count": 1662
+        },
+        "url": "",
+        "username": "cabrero_na66160",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

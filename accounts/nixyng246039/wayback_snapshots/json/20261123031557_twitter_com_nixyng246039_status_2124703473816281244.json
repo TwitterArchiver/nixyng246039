@@ -1,0 +1,319 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124461696479895552"
+      ],
+      "media_source_tweet_id": [
+        "2124461705975738677"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "conversation_id": "2124703473816281244",
+    "created_at": "2026-11-23T03:15:57.000Z",
+    "display_text_range": [
+      0,
+      111
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T04:15:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124703473816281244"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2103549791204749312",
+          "start": 3,
+          "username": "AMAtztz"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2AtZcOJlRn",
+          "end": 111,
+          "expanded_url": "https://x.com/AMAtztz/status/2124461705975738677/photo/1",
+          "media_key": "3_2124461696479895552",
+          "start": 88,
+          "url": "https://t.co/2AtZcOJlRn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124703473816281244",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124461696479895552"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 118
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124461705975738677",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AMAtztz: 前世@duomihenniubi\n愈美片抽奖11.25开奖\n一等奖2盒🌽折60\n二等奖1盒🌽折30\n参与条件 点赞评论转发\n我会用ai抽奖中奖会通知 https://t.co/2AtZcOJlRn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2124461696479895552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuaqDWboAAWZk7.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124461696479895552"
+          ],
+          "media_source_tweet_id": [
+            "2124461705975738677"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "conversation_id": "2124703473816281244",
+        "created_at": "2026-11-23T03:15:57.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T04:15:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124703473816281244"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2103549791204749312",
+              "start": 3,
+              "username": "AMAtztz"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2AtZcOJlRn",
+              "end": 111,
+              "expanded_url": "https://x.com/AMAtztz/status/2124461705975738677/photo/1",
+              "media_key": "3_2124461696479895552",
+              "start": 88,
+              "url": "https://t.co/2AtZcOJlRn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124703473816281244",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124461696479895552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 118
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124461705975738677",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AMAtztz: 前世@duomihenniubi\n愈美片抽奖11.25开奖\n一等奖2盒🌽折60\n二等奖1盒🌽折30\n参与条件 点赞评论转发\n我会用ai抽奖中奖会通知 https://t.co/2AtZcOJlRn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124461696479895552"
+          ]
+        },
+        "author_id": "2103549791204749312",
+        "conversation_id": "2124461705975738677",
+        "created_at": "2026-11-22T11:15:15.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T12:15:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124461705975738677"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2AtZcOJlRn",
+              "end": 98,
+              "expanded_url": "https://x.com/AMAtztz/status/2124461705975738677/photo/1",
+              "media_key": "3_2124461696479895552",
+              "start": 75,
+              "url": "https://t.co/2AtZcOJlRn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124461705975738677",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124461696479895552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 6155,
+          "like_count": 157,
+          "quote_count": 4,
+          "reply_count": 131,
+          "retweet_count": 118
+        },
+        "reply_settings": "everyone",
+        "text": "前世@duomihenniubi\n愈美片抽奖11.25开奖\n一等奖2盒🌽折60\n二等奖1盒🌽折30\n参与条件 点赞评论转发\n我会用ai抽奖中奖会通知 https://t.co/2AtZcOJlRn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2124703473816281244",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2117406164858347529",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 777,
+          "following_count": 799,
+          "like_count": 15750,
+          "listed_count": 0,
+          "media_count": 185,
+          "tweet_count": 5677
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-25T18:20:02.000Z",
+        "description": "愈美片🌽普瑞巴林🍊批发零售拼团价全网最低\n百盒团🌽20 🍊普50\n🐧2740768411 前世@duomihenniubi\n✈️https://t.co/4MVZ6clKvc",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 47,
+                "username": "duomihenniubi"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/+tfjA5_YUEWg5Y…",
+                "end": 87,
+                "expanded_url": "https://t.me/+tfjA5_YUEWg5YjM1",
+                "start": 64,
+                "url": "https://t.co/4MVZ6clKvc"
+              }
+            ]
+          }
+        },
+        "id": "2103549791204749312",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124549181289398431",
+        "name": "普瑞神（愈美🌽普瑞巴林）",
+        "pinned_tweet_id": "2124460995158683805",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103549791204749312/1790360499",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103550435437273088/nJi-WqK0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 138,
+          "following_count": 232,
+          "like_count": 373,
+          "listed_count": 1,
+          "media_count": 4,
+          "tweet_count": 44
+        },
+        "url": "",
+        "username": "AMAtztz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

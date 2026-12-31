@@ -1,0 +1,485 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126995623190859776"
+      ],
+      "media_source_tweet_id": [
+        "2126996366857765238"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "conversation_id": "2135331884146245770",
+    "created_at": "2026-12-22T11:09:28.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T12:09:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135331884146245770"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1520376162434052096",
+          "start": 3,
+          "username": "seitokainoana"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/SNJ8e6ULho",
+          "end": 53,
+          "expanded_url": "https://x.com/seitokainoana/status/2126996366857765238/photo/1",
+          "media_key": "3_2126995623190859776",
+          "start": 30,
+          "url": "https://t.co/SNJ8e6ULho"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135331884146245770",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2126995623190859776"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1323
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126996366857765238",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @seitokainoana: 寒いから雪遊びする話 https://t.co/SNJ8e6ULho"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1128,
+        "media_key": "3_2126995623190859776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSbP_8aEAANYX5.png",
+        "width": 781
+      },
+      {
+        "height": 1125,
+        "media_key": "3_2126995672750780416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSbS4kacAApACK.jpg",
+        "width": 786
+      },
+      {
+        "height": 1216,
+        "media_key": "3_2126995723657060352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSbV2NaoAAguiJ.png",
+        "width": 835
+      },
+      {
+        "height": 1237,
+        "media_key": "3_2126995779965571072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSbZH-aUAAt_ts.png",
+        "width": 856
+      },
+      {
+        "height": 1225,
+        "media_key": "3_2126995824957878272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSbbvlacAAyAd3.png",
+        "width": 850
+      },
+      {
+        "height": 1098,
+        "media_key": "3_2126995897653612544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSbf-ZbUAAH29g.png",
+        "width": 775
+      },
+      {
+        "height": 1122,
+        "media_key": "3_2126996005371674625",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSbmPragAENKHP.png",
+        "width": 783
+      },
+      {
+        "height": 1125,
+        "media_key": "3_2126996071415234560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSbqFtbQAA465b.png",
+        "width": 777
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126995623190859776"
+          ],
+          "media_source_tweet_id": [
+            "2126996366857765238"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "conversation_id": "2135331884146245770",
+        "created_at": "2026-12-22T11:09:28.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T12:09:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135331884146245770"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1520376162434052096",
+              "start": 3,
+              "username": "seitokainoana"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SNJ8e6ULho",
+              "end": 53,
+              "expanded_url": "https://x.com/seitokainoana/status/2126996366857765238/photo/1",
+              "media_key": "3_2126995623190859776",
+              "start": 30,
+              "url": "https://t.co/SNJ8e6ULho"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135331884146245770",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126995623190859776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1323
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126996366857765238",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @seitokainoana: 寒いから雪遊びする話 https://t.co/SNJ8e6ULho"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126995623190859776",
+            "3_2126995672750780416",
+            "3_2126995723657060352",
+            "3_2126995779965571072",
+            "3_2126995824957878272",
+            "3_2126995897653612544",
+            "3_2126996005371674625",
+            "3_2126996071415234560"
+          ]
+        },
+        "author_id": "1520376162434052096",
+        "conversation_id": "2126996366857765238",
+        "created_at": "2026-11-29T11:07:06.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T12:07:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126996366857765238"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SNJ8e6ULho",
+              "end": 34,
+              "expanded_url": "https://x.com/seitokainoana/status/2126996366857765238/photo/1",
+              "media_key": "3_2126995623190859776",
+              "start": 11,
+              "url": "https://t.co/SNJ8e6ULho"
+            },
+            {
+              "display_url": "pic.x.com/SNJ8e6ULho",
+              "end": 34,
+              "expanded_url": "https://x.com/seitokainoana/status/2126996366857765238/photo/2",
+              "media_key": "3_2126995672750780416",
+              "start": 11,
+              "url": "https://t.co/SNJ8e6ULho"
+            },
+            {
+              "display_url": "pic.x.com/SNJ8e6ULho",
+              "end": 34,
+              "expanded_url": "https://x.com/seitokainoana/status/2126996366857765238/photo/3",
+              "media_key": "3_2126995723657060352",
+              "start": 11,
+              "url": "https://t.co/SNJ8e6ULho"
+            },
+            {
+              "display_url": "pic.x.com/SNJ8e6ULho",
+              "end": 34,
+              "expanded_url": "https://x.com/seitokainoana/status/2126996366857765238/photo/4",
+              "media_key": "3_2126995779965571072",
+              "start": 11,
+              "url": "https://t.co/SNJ8e6ULho"
+            },
+            {
+              "display_url": "pic.x.com/SNJ8e6ULho",
+              "end": 34,
+              "expanded_url": "https://x.com/seitokainoana/status/2126996366857765238/photo/5",
+              "media_key": "3_2126995824957878272",
+              "start": 11,
+              "url": "https://t.co/SNJ8e6ULho"
+            },
+            {
+              "display_url": "pic.x.com/SNJ8e6ULho",
+              "end": 34,
+              "expanded_url": "https://x.com/seitokainoana/status/2126996366857765238/photo/6",
+              "media_key": "3_2126995897653612544",
+              "start": 11,
+              "url": "https://t.co/SNJ8e6ULho"
+            },
+            {
+              "display_url": "pic.x.com/SNJ8e6ULho",
+              "end": 34,
+              "expanded_url": "https://x.com/seitokainoana/status/2126996366857765238/photo/7",
+              "media_key": "3_2126996005371674625",
+              "start": 11,
+              "url": "https://t.co/SNJ8e6ULho"
+            },
+            {
+              "display_url": "pic.x.com/SNJ8e6ULho",
+              "end": 34,
+              "expanded_url": "https://x.com/seitokainoana/status/2126996366857765238/photo/8",
+              "media_key": "3_2126996071415234560",
+              "start": 11,
+              "url": "https://t.co/SNJ8e6ULho"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126996366857765238",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126995623190859776"
+          },
+          {
+            "media_key": "3_2126995672750780416"
+          },
+          {
+            "media_key": "3_2126995723657060352"
+          },
+          {
+            "media_key": "3_2126995779965571072"
+          },
+          {
+            "media_key": "3_2126995824957878272"
+          },
+          {
+            "media_key": "3_2126995897653612544"
+          },
+          {
+            "media_key": "3_2126996005371674625"
+          },
+          {
+            "media_key": "3_2126996071415234560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2195,
+          "impression_count": 1192537,
+          "like_count": 18913,
+          "quote_count": 46,
+          "reply_count": 36,
+          "retweet_count": 1323
+        },
+        "reply_settings": "everyone",
+        "text": "寒いから雪遊びする話 https://t.co/SNJ8e6ULho"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7 //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudOjCp"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2135331884146245770",
+        "name": "西南全球减速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 955,
+          "following_count": 911,
+          "like_count": 18842,
+          "listed_count": 0,
+          "media_count": 242,
+          "tweet_count": 6963
+        },
+        "url": "https://t.co/vmOxudOjCp",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1809182267144843265/hujCcEyv_bigger.png",
+          "description": "週刊少年マガジン公式",
+          "url": "https://twitter.com/shonenmagazine1",
+          "user_id": [
+            "773818781785350144"
+          ]
+        },
+        "created_at": "2022-04-30T12:15:11.000Z",
+        "description": "週マガ『生徒会にも穴はある！』公式アカ！ \n略称は「生穴る」「せいちょかい」とか。\n運営は担当の平塚と一宮です。\n\n🍩第1巻 ⇒ https://t.co/IkKVIO9ywa\n🍩第14巻 ⇒ https://t.co/d3vDQ72kEe\n🍩アニメ公式 ⇒ @nama_anaru",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 141,
+                "start": 130,
+                "username": "nama_anaru"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "amzn.asia/d/02Gj2GsI",
+                "end": 88,
+                "expanded_url": "https://amzn.asia/d/02Gj2GsI",
+                "start": 65,
+                "url": "https://t.co/IkKVIO9ywa"
+              },
+              {
+                "display_url": "link.amazon/B05QvPPZ8",
+                "end": 120,
+                "expanded_url": "http://link.amazon/B05QvPPZ8",
+                "start": 97,
+                "url": "https://t.co/d3vDQ72kEe"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pocket.shonenmagazine.com/episode/326975…",
+                "end": 23,
+                "expanded_url": "https://pocket.shonenmagazine.com/episode/3269754496893564293",
+                "start": 0,
+                "url": "https://t.co/lFUtcppzzu"
+              }
+            ]
+          }
+        },
+        "id": "1520376162434052096",
+        "is_identity_verified": false,
+        "location": "▼▼ 試し読みは下記リンクから！！▼▼",
+        "most_recent_tweet_id": "2135223294517514278",
+        "name": "『生徒会にも穴はある！』公式【TVアニメ放送中！！】",
+        "pinned_tweet_id": "2132853199253938672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1520376162434052096/1687355048",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1520376280780505088/c-KV9BTU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 405875,
+          "following_count": 3814,
+          "like_count": 117304,
+          "listed_count": 1099,
+          "media_count": 1669,
+          "tweet_count": 8250
+        },
+        "url": "https://t.co/lFUtcppzzu",
+        "username": "seitokainoana",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

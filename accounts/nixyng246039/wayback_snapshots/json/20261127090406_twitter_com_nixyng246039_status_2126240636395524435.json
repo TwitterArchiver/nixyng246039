@@ -1,0 +1,453 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125911682379862016"
+      ],
+      "media_source_tweet_id": [
+        "2125911743029514442"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "conversation_id": "2126240636395524435",
+    "created_at": "2026-11-27T09:04:06.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T10:04:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126240636395524435"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1409027984506372097",
+          "start": 3,
+          "username": "lolitesapphire"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Xb754yenbF",
+          "end": 53,
+          "expanded_url": "https://x.com/lolitesapphire/status/2125911743029514442/photo/1",
+          "media_key": "3_2125911682379862016",
+          "start": 30,
+          "url": "https://t.co/Xb754yenbF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126240636395524435",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125911682379862016"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 44
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125911743029514442",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lolitesapphire: 委托朋友进行了翻译 https://t.co/Xb754yenbF"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 736,
+        "media_key": "3_2125911682379862016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDBaVwa0AADcyM.jpg",
+        "width": 660
+      },
+      {
+        "height": 840,
+        "media_key": "3_2125911689740910592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDBaxLbgAA2mBl.jpg",
+        "width": 660
+      },
+      {
+        "height": 840,
+        "media_key": "3_2125911698314022913",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDBbRHa0AEPE3j.jpg",
+        "width": 660
+      },
+      {
+        "height": 460,
+        "media_key": "3_2125911708288143360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDBb2Rb0AAS21A.jpg",
+        "width": 660
+      },
+      {
+        "height": 552,
+        "media_key": "3_2125911714306945025",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDBcMsbcAEWOme.jpg",
+        "width": 660
+      },
+      {
+        "height": 588,
+        "media_key": "3_2125911720971661312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDBclha8AA6gm_.jpg",
+        "width": 660
+      },
+      {
+        "height": 844,
+        "media_key": "3_2125911727485435904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDBc9ybQAAv-F_.jpg",
+        "width": 660
+      },
+      {
+        "height": 896,
+        "media_key": "3_2125911735379152896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDBdbMb0AAk_bp.jpg",
+        "width": 660
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125911682379862016"
+          ],
+          "media_source_tweet_id": [
+            "2125911743029514442"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "conversation_id": "2126240636395524435",
+        "created_at": "2026-11-27T09:04:06.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:04:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126240636395524435"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1409027984506372097",
+              "start": 3,
+              "username": "lolitesapphire"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Xb754yenbF",
+              "end": 53,
+              "expanded_url": "https://x.com/lolitesapphire/status/2125911743029514442/photo/1",
+              "media_key": "3_2125911682379862016",
+              "start": 30,
+              "url": "https://t.co/Xb754yenbF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126240636395524435",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125911682379862016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 44
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125911743029514442",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lolitesapphire: 委托朋友进行了翻译 https://t.co/Xb754yenbF"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125911682379862016",
+            "3_2125911689740910592",
+            "3_2125911698314022913",
+            "3_2125911708288143360",
+            "3_2125911714306945025",
+            "3_2125911720971661312",
+            "3_2125911727485435904",
+            "3_2125911735379152896"
+          ]
+        },
+        "author_id": "1409027984506372097",
+        "conversation_id": "2125911743029514442",
+        "created_at": "2026-11-26T11:17:11.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T12:17:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125911743029514442"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Xb754yenbF",
+              "end": 33,
+              "expanded_url": "https://x.com/lolitesapphire/status/2125911743029514442/photo/1",
+              "media_key": "3_2125911682379862016",
+              "start": 10,
+              "url": "https://t.co/Xb754yenbF"
+            },
+            {
+              "display_url": "pic.x.com/Xb754yenbF",
+              "end": 33,
+              "expanded_url": "https://x.com/lolitesapphire/status/2125911743029514442/photo/2",
+              "media_key": "3_2125911689740910592",
+              "start": 10,
+              "url": "https://t.co/Xb754yenbF"
+            },
+            {
+              "display_url": "pic.x.com/Xb754yenbF",
+              "end": 33,
+              "expanded_url": "https://x.com/lolitesapphire/status/2125911743029514442/photo/3",
+              "media_key": "3_2125911698314022913",
+              "start": 10,
+              "url": "https://t.co/Xb754yenbF"
+            },
+            {
+              "display_url": "pic.x.com/Xb754yenbF",
+              "end": 33,
+              "expanded_url": "https://x.com/lolitesapphire/status/2125911743029514442/photo/4",
+              "media_key": "3_2125911708288143360",
+              "start": 10,
+              "url": "https://t.co/Xb754yenbF"
+            },
+            {
+              "display_url": "pic.x.com/Xb754yenbF",
+              "end": 33,
+              "expanded_url": "https://x.com/lolitesapphire/status/2125911743029514442/photo/5",
+              "media_key": "3_2125911714306945025",
+              "start": 10,
+              "url": "https://t.co/Xb754yenbF"
+            },
+            {
+              "display_url": "pic.x.com/Xb754yenbF",
+              "end": 33,
+              "expanded_url": "https://x.com/lolitesapphire/status/2125911743029514442/photo/6",
+              "media_key": "3_2125911720971661312",
+              "start": 10,
+              "url": "https://t.co/Xb754yenbF"
+            },
+            {
+              "display_url": "pic.x.com/Xb754yenbF",
+              "end": 33,
+              "expanded_url": "https://x.com/lolitesapphire/status/2125911743029514442/photo/7",
+              "media_key": "3_2125911727485435904",
+              "start": 10,
+              "url": "https://t.co/Xb754yenbF"
+            },
+            {
+              "display_url": "pic.x.com/Xb754yenbF",
+              "end": 33,
+              "expanded_url": "https://x.com/lolitesapphire/status/2125911743029514442/photo/8",
+              "media_key": "3_2125911735379152896",
+              "start": 10,
+              "url": "https://t.co/Xb754yenbF"
+            },
+            {
+              "display_url": "x.com/lolitesapphire…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/lolitesapphire/status/2125530479327924337",
+              "start": 34,
+              "url": "https://t.co/WL8qd78N0U"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125911743029514442",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125911682379862016"
+          },
+          {
+            "media_key": "3_2125911689740910592"
+          },
+          {
+            "media_key": "3_2125911698314022913"
+          },
+          {
+            "media_key": "3_2125911708288143360"
+          },
+          {
+            "media_key": "3_2125911714306945025"
+          },
+          {
+            "media_key": "3_2125911720971661312"
+          },
+          {
+            "media_key": "3_2125911727485435904"
+          },
+          {
+            "media_key": "3_2125911735379152896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 125,
+          "impression_count": 14594,
+          "like_count": 663,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 44
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125530479327924337",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "委托朋友进行了翻译 https://t.co/Xb754yenbF https://t.co/WL8qd78N0U"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2126240636395524435",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 796,
+          "following_count": 825,
+          "like_count": 16506,
+          "listed_count": 0,
+          "media_count": 195,
+          "tweet_count": 5904
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-27T05:57:20.000Z",
+        "description": "20↑｜中文&Eng🆗｜日本語が苦手です｜🩵豊川祥子🔝｜Hetalia🇧🇪領🇧🇾領｜汎東亞&低地&中東欧｜雑食",
+        "id": "1409027984506372097",
+        "is_identity_verified": false,
+        "location": "Kanagawa-ken, Japan",
+        "most_recent_tweet_id": "2126218558682337467",
+        "name": "塵",
+        "pinned_tweet_id": "1987986975832633405",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1409027984506372097/1646721522",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1501084479321899010/x4oTV8eK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2168,
+          "following_count": 376,
+          "like_count": 3282,
+          "listed_count": 4,
+          "media_count": 191,
+          "tweet_count": 1155
+        },
+        "url": "",
+        "username": "lolitesapphire",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

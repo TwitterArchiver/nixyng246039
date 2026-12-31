@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2125890913473794194",
+    "created_at": "2026-11-26T09:54:25.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T10:54:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125890913473794194"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2110795386269159424",
+          "start": 3,
+          "username": "MiisGOAT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125890913473794194",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 203
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125681852946231462",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MiisGOAT: 很难想象在一个X被封禁的国家，中国人还会专门翻墙出来，创作这么多惊世骇俗好笑的推文。外国人你们真的有福了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2125890913473794194",
+        "created_at": "2026-11-26T09:54:25.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T10:54:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125890913473794194"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2110795386269159424",
+              "start": 3,
+              "username": "MiisGOAT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125890913473794194",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 203
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125681852946231462",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MiisGOAT: 很难想象在一个X被封禁的国家，中国人还会专门翻墙出来，创作这么多惊世骇俗好笑的推文。外国人你们真的有福了。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2110795386269159424",
+        "conversation_id": "2125681852946231462",
+        "created_at": "2026-11-25T20:03:41.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T21:03:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125681852946231462"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125681852946231462",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 75,
+          "impression_count": 247827,
+          "like_count": 4631,
+          "quote_count": 6,
+          "reply_count": 157,
+          "retweet_count": 203
+        },
+        "reply_settings": "everyone",
+        "text": "很难想象在一个X被封禁的国家，中国人还会专门翻墙出来，创作这么多惊世骇俗好笑的推文。外国人你们真的有福了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2125890913473794194",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 788,
+          "following_count": 818,
+          "like_count": 16315,
+          "listed_count": 0,
+          "media_count": 192,
+          "tweet_count": 5830
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-15T18:10:54.000Z",
+        "description": "08｜🇭🇰｜biotech｜ai｜IB｜trading",
+        "id": "2110795386269159424",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2125887388866302135",
+        "name": "YING米",
+        "pinned_tweet_id": "2125681852946231462",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110795386269159424/1792093666",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110811035301265408/ShELGYIC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6879,
+          "following_count": 6608,
+          "like_count": 49158,
+          "listed_count": 5,
+          "media_count": 511,
+          "tweet_count": 35500
+        },
+        "url": "",
+        "username": "MiisGOAT",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720098116601532416",
+    "conversation_id": "2130393789923783144",
+    "created_at": "2026-12-08T20:07:14.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T21:07:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130393789923783144"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 51,
+          "id": "1720665183188922368",
+          "start": 46,
+          "username": "grok"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/yuki_asukai/st…",
+          "end": 75,
+          "expanded_url": "https://twitter.com/yuki_asukai/status/2130391247609356664",
+          "start": 52,
+          "url": "https://t.co/TvDCpH2iRB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130393789923783144",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130391247609356664",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "根据我的所有帖子，请告诉我一个在与你长时间交谈中，最像我的二次元人物。只需说出他的名字即可。@grok https://t.co/TvDCpH2iRB"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720098116601532416",
+        "conversation_id": "2130393789923783144",
+        "created_at": "2026-12-08T20:07:14.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T21:07:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130393789923783144"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 51,
+              "id": "1720665183188922368",
+              "start": 46,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/yuki_asukai/st…",
+              "end": 75,
+              "expanded_url": "https://twitter.com/yuki_asukai/status/2130391247609356664",
+              "start": 52,
+              "url": "https://t.co/TvDCpH2iRB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130393789923783144",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130391247609356664",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "根据我的所有帖子，请告诉我一个在与你长时间交谈中，最像我的二次元人物。只需说出他的名字即可。@grok https://t.co/TvDCpH2iRB"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033502740002000898",
+        "conversation_id": "2130391247609356664",
+        "created_at": "2026-12-08T19:57:08.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T20:57:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130391247609356664"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 51,
+              "id": "1720665183188922368",
+              "start": 46,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/qwqkawqyi/stat…",
+              "end": 75,
+              "expanded_url": "https://twitter.com/qwqkawqyi/status/2130357027314569657",
+              "start": 52,
+              "url": "https://t.co/Lr0ddG73Jk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130391247609356664",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130357027314569657",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "根据我的所有帖子，请告诉我一个在与你长时间交谈中，最像我的二次元人物。只需说出他的名字即可。@grok https://t.co/Lr0ddG73Jk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2130393789923783144",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 910,
+          "following_count": 870,
+          "like_count": 17812,
+          "listed_count": 0,
+          "media_count": 221,
+          "tweet_count": 6531
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-16T11:16:56.000Z",
+        "description": "＝飞鸟井郁希| enby | 餐券女 | 🎸🎨 | 🚪15 | oc相关@Sunset_rock_ | 只在乎我oc，你愿意了解我oc的话我会很开心 | 精神父亲：Damon albarn，其他滚男都是我和我爹的杯子，他也是我的杯子",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 36,
+                "username": "Sunset_rock_"
+              }
+            ]
+          }
+        },
+        "id": "2033502740002000898",
+        "is_identity_verified": false,
+        "location": "Tokyo",
+        "most_recent_tweet_id": "2130393529591726446",
+        "name": "郁希",
+        "pinned_tweet_id": "2108535203434299901",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033502740002000898/1790004973",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088887521216446465/XxVZnA1W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 593,
+          "following_count": 273,
+          "like_count": 319,
+          "listed_count": 0,
+          "media_count": 162,
+          "tweet_count": 1872
+        },
+        "url": "",
+        "username": "Yuki_asukai",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130393805681467735",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9500917,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 8388,
+          "media_count": 4144371,
+          "tweet_count": 155690323
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125553295813177344"
+      ],
+      "media_source_tweet_id": [
+        "2125553438679560295"
+      ]
+    },
+    "author_id": "1720098116601532416",
+    "conversation_id": "2125563892512456879",
+    "created_at": "2026-11-25T12:14:57.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T13:14:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125563892512456879"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "980148853306417152",
+          "start": 3,
+          "username": "arukuremu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/GWIbjxmkT0",
+          "end": 38,
+          "expanded_url": "https://x.com/arukuremu/status/2125553438679560295/photo/1",
+          "media_key": "3_2125553295813177344",
+          "start": 15,
+          "url": "https://t.co/GWIbjxmkT0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125563892512456879",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2125553295813177344"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 201
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125553438679560295",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @arukuremu: https://t.co/GWIbjxmkT0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2125553295813177344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX97dfwa8AAmxec.jpg",
+        "width": 824
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125553295813177344"
+          ],
+          "media_source_tweet_id": [
+            "2125553438679560295"
+          ]
+        },
+        "author_id": "1720098116601532416",
+        "conversation_id": "2125563892512456879",
+        "created_at": "2026-11-25T12:14:57.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T13:14:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125563892512456879"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "980148853306417152",
+              "start": 3,
+              "username": "arukuremu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GWIbjxmkT0",
+              "end": 38,
+              "expanded_url": "https://x.com/arukuremu/status/2125553438679560295/photo/1",
+              "media_key": "3_2125553295813177344",
+              "start": 15,
+              "url": "https://t.co/GWIbjxmkT0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125563892512456879",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2125553295813177344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 201
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125553438679560295",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @arukuremu: https://t.co/GWIbjxmkT0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125553295813177344"
+          ]
+        },
+        "author_id": "980148853306417152",
+        "conversation_id": "2125553438679560295",
+        "created_at": "2026-11-25T11:33:25.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T12:33:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125553438679560295"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GWIbjxmkT0",
+              "end": 23,
+              "expanded_url": "https://x.com/arukuremu/status/2125553438679560295/photo/1",
+              "media_key": "3_2125553295813177344",
+              "start": 0,
+              "url": "https://t.co/GWIbjxmkT0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125553438679560295",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2125553295813177344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 42,
+          "impression_count": 12155,
+          "like_count": 1432,
+          "quote_count": 4,
+          "reply_count": 1,
+          "retweet_count": 201
+        },
+        "reply_settings": "following",
+        "text": "https://t.co/GWIbjxmkT0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-02T15:19:10.000Z",
+        "description": "哔哔，外星人降临//西北二号机西南//四号机：@xsxnxb7  //互fo会查成分男的大概率不过（友跨），直fo是喜欢你呀，不加私讯",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "xsxnxb7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaosun2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaosun2",
+                "start": 0,
+                "url": "https://t.co/vmOxudORrX"
+              }
+            ]
+          }
+        },
+        "id": "1720098116601532416",
+        "is_identity_verified": false,
+        "location": "至高天 原动天",
+        "most_recent_tweet_id": "2125563892512456879",
+        "name": "西南全球加速器",
+        "pinned_tweet_id": "2125563454111293440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720098116601532416/1771095417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100988245613969408/qR5hbN4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 777,
+          "following_count": 807,
+          "like_count": 16094,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 5773
+        },
+        "url": "https://t.co/vmOxudORrX",
+        "username": "nixyng246039",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-03-31T18:24:31.000Z",
+        "description": "https://t.co/pUmOAg3Q08 | #art_906",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 34,
+                "start": 26,
+                "tag": "art_906"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "youtube.com/@r-906",
+                "end": 23,
+                "expanded_url": "http://youtube.com/@r-906",
+                "start": 0,
+                "url": "https://t.co/pUmOAg3Q08"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "nicovideo.jp/mylist/62414278",
+                "end": 23,
+                "expanded_url": "http://nicovideo.jp/mylist/62414278",
+                "start": 0,
+                "url": "https://t.co/cUqNRdsGK7"
+              }
+            ]
+          }
+        },
+        "id": "980148853306417152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125563323261550937",
+        "name": "r-906",
+        "pinned_tweet_id": "2108526102956351783",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/980148853306417152/1729513656",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1981589439945060352/2Vj7iP2Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 115164,
+          "following_count": 1074,
+          "like_count": 9325,
+          "listed_count": 505,
+          "media_count": 466,
+          "tweet_count": 3627
+        },
+        "url": "https://t.co/cUqNRdsGK7",
+        "username": "arukuremu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
